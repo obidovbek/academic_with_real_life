@@ -1,6 +1,6 @@
 # Germany: how education and research careers weave companies into academic life
 
-> Stream 06 | researched 24 December 2026 | status: partially verified 24 December 2026 (29 claims, checked from search-result snippets only because the source pages could not be opened; see Verification log)
+> Stream 06 | researched 24 December 2026 | status: verified 24 December 2026 (independent spot-check in two passes: 29 key claims against search results, then 28 read on the opened source pages, 4 of them corrected; what could not be confirmed is marked [unverified] or listed in the Verification log)
 
 Reading note. [unverified] marks an item seen only in search results. Lines marked Interpretation are my reading, not a finding. A mark of the form [unverified: check ...] was added by the independent check of 24 December 2026 and means the checker could not confirm the item; see the Verification log. Fraunhofer and contract research are in stream 05, the China comparison in stream 07, Uzbekistan's dual-training projects in stream 09.
 
@@ -188,14 +188,14 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 ## 6. What this could mean for Uzbekistan
 
-Everything in this section is interpretation. It assumes a rough picture of Uzbekistan that streams 08 and 09 check: a young population of about 37 to 38 million, academy institutes separate from teaching universities and enterprises, R&D of about 0.1% of GDP (0.08-0.09% in 2025 by stream 08's calculation), strong state enterprises, and fast university growth since 2017.
+Everything in this section is interpretation. It assumes a rough picture of Uzbekistan that streams 08 and 09 check: a young population of about 39 million (after the census revision, see stream 12), academy institutes separate from teaching universities and enterprises, R&D of about 0.1% of GDP (0.08-0.09% in 2025 by stream 08's calculation), strong state enterprises, and fast university growth since 2017.
 
 **What could transfer, cheapest first**
 
 1. A practice rule for professors in applied fields. Germany's strongest link costs nothing to legislate: new professors in applied programmes must have worked outside academia. The precondition is enough experienced engineers who would accept a professor's pay. Germany itself struggles to fill such posts [25][26], so a first version could be a part-time professor of practice shared with an enterprise, like the German tandem routes.
 2. A compulsory practice semester and a thesis written in an enterprise, each under a three-way agreement between student, enterprise and university supervisor. The precondition is a list of enterprises able to supervise, starting with state enterprises and foreign investors.
 3. Salaried doctorates on enterprise projects. The doctoral student is hired on a project contract paid by an enterprise or a ministry, as in the German assistant model [35]. The TU9 safeguards belong in the contract from the first day: the faculty admits, professor and candidate agree the topic, and results can be published [36].
-4. Professor-led transfer units with their own accounts, on the Steinbeis pattern [54]. This needs a legal change (universities may earn and keep contract income, and professors may share in it), not a budget.
+4. Professor-led transfer units with their own accounts, on the Steinbeis pattern [54]. Uzbek law already lets universities earn and keep contract income; the 41 financially independent ones set staff pay from it themselves, while ordinary budget organisations may spend at most 25% of the surplus on staff incentives (see stream 12).
 5. One dual-study pilot. Stuttgart began with 122 students and 35 companies [12]. A local version could be about 100 students with 20 to 30 employers in one sector. Pay, study time and any binding clause should be regulated from the start, because Germany left them loose [17].
 6. A working-student rule: lower social contributions for enrolled students who work up to 20 hours a week [53].
 

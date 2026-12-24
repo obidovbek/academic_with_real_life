@@ -1,6 +1,6 @@
 # Three pilot anchors under the microscope: the Turin-Tashkent automotive corridor, the industrial doctorate, and a rural science backyard
 
-> Stream 14 | researched 24 December 2026 | status: draft, not yet independently verified
+> Stream 14 | researched 24 December 2026 | status: verified 24 December 2026 (independent check: 35 key claims read on the opened source pages, 11 of them corrected; what could not be confirmed is marked [unverified] or listed in the Verification log)
 
 **How to read this.** Bracketed numbers point to section 8. "Opened" means the passage was read in this session; "search only" means it was seen only in search results, and claims resting on it carry `[unverified]`. *Interpretation:* marks my own reading. Dossiers 04, 09, 10 and 12 are referred to, not repeated.
 

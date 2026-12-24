@@ -1,6 +1,6 @@
 # Institutes paid by client income where industry is weak: what happened elsewhere
 
-> Stream 13 | researched 24 December 2026 | status: draft, not yet independently verified
+> Stream 13 | researched 24 December 2026 | status: verified 24 December 2026 (independent check: 31 key claims read on the opened source pages, 7 of them corrected; what could not be confirmed is marked [unverified] or listed in the Verification log)
 
 **How to read this.** Bracketed numbers point to the sources in section 9. Each source ends with "opened 24 December 2026" (passage read in the fetched text) or "search only" (seen in search results only: weak evidence). `[unverified]` marks important claims resting on search results, one secondary source or my inference; *Interpretation:* marks my reading. The file tests proposal (a), base money tied to client income, in settings that resemble Uzbekistan.
 
@@ -31,7 +31,7 @@
 
 **How teams hold shares.** In a team-controlled institute the government supplies premises and equipment and keeps their ownership; the team, the local government and JITRI pay cash into an operating company that the team controls and that keeps the R&D income [1]. In one institute the team had to put in 6 million yuan [1] (7 million in Changshu, 02 §2.1).
 
-**Grant converted to equity: a failure count now exists.** Dossier 02 §5 lists it as missing. Science and Technology Daily printed one on 21 December 2026 [2]:
+**Grant converted to equity: a failure count now exists.** Science and Technology Daily printed one on 21 December 2026 [2]:
 
 | Grant-then-equity projects (拨投结合), December 2026 | Number | Money |
 |---|---|---|

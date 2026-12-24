@@ -1,6 +1,6 @@
 # China: science applied to everyday life and the real economy - concrete cases
 
-> Stream 04 | researched 24 December 2026 | status: partially verified 24 December 2026 (33 claims, mostly search-result evidence because source pages could not be opened; see Verification log)
+> Stream 04 | researched 24 December 2026 | status: verified 24 December 2026 (independent spot-check in two passes: 33 key claims against search results, then 36 read on the opened source pages, 5 of them corrected; what could not be confirmed is marked [unverified] or listed in the Verification log)
 
 Reading notes. 1 mu = 1/15 ha; yuan figures are nominal. In section 8, (F) = page opened and read in this session; (S) = search-result summary only (page blocked or not opened), so less certain. University-side rules are covered in streams 01-03, Uzbekistan's own system in streams 08-09.
 

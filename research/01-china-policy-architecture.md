@@ -1,6 +1,6 @@
 # China: strategy, laws and governance that push science into the economy
 
-> Stream 01 | researched 24 December 2026 | status: partially verified 24 December 2026 (36 claims, search-result evidence only, no source page could be opened; see Verification log)
+> Stream 01 | researched 24 December 2026 | status: verified 24 December 2026 (independent spot-check in two passes: 36 key claims against search results, then 33 read on the opened source pages, 2 of them corrected; what could not be confirmed is marked [unverified] or listed in the Verification log)
 
 Reading note. Yuan figures are converted from official 亿元 values (1 亿元 = 100 million yuan). **[unverified]** marks an item not confirmed in a page opened in this session. Lines marked Interpretation are my reading, not a finding. Institutions and deal structures are in stream 02, education, evaluation and talent in stream 03, cases in stream 04, Germany in streams 05-06, the comparison in stream 07.
 
@@ -204,11 +204,11 @@ Where sources disagree:
 
 ## 6. What this could mean for Uzbekistan
 
-Everything in this section is interpretation. The background on Uzbekistan (about 37-38 million people, a young population, lower-middle income, Academy institutes separate from teaching universities and enterprises, R&D of about 0.1% of GDP (0.08-0.09% in 2025 by stream 08's calculation), a strong state and SOE role, rapid university expansion since 2017, growing Chinese investment) was given to this stream as a working assumption and was not verified here; stream 08 gives the R&D figure (0.08-0.09% of GDP in 2025, its own calculation from official spending and GDP; the PF-21 strategy states a 2025 baseline of 0.16% for "funds allocated to science", a measure it does not define) and no population figure.
+Everything in this section is interpretation. The background on Uzbekistan (about 39 million people after the census revision, see stream 12; a young population, lower-middle income, Academy institutes separate from teaching universities and enterprises, R&D of about 0.1% of GDP (0.08-0.09% in 2025 by stream 08's calculation), a strong state and SOE role, rapid university expansion since 2017, growing Chinese investment) was given to this stream as a working assumption and was not verified here; stream 08 gives the R&D figure (0.08-0.09% of GDP in 2025, its own calculation from official spending and GDP; the PF-21 strategy states a 2025 baseline of 0.16% for "funds allocated to science", a measure it does not define) and no population figure.
 
 **What could transfer**
 
-1. The 2015-2016 legal package: the institution decides, no ministry approval, income stays, a statutory inventor share, a publicity period, an annual public report [26][27]. It costs a statute and model internal rules.
+1. The 2015-2016 legal package: the institution decides, no ministry approval, income stays, a statutory inventor share, a publicity period, an annual public report [26][27]. Uzbekistan already has part of this: institutions keep the income, and authors get 40% and the team 30% of commercialisation income (PQ-3855, see stream 12). The rest costs a statute and model internal rules.
 2. Personal-risk rules written jointly with the finance ministry, the state-asset agency, audit and prosecution bodies from the start: a separate ledger, assessment of equity as a whole, exemption for decisions that followed procedure [17][16]. China has needed from 2015 to 2026 to reach this point and has not finished.
 3. The SOE scorecard: count contract research bought from domestic universities and institutes as profit [34][14], and have a few large state enterprises publish open-bid problem lists with payment on delivery [39]. In China, firm-commissioned development and services carry most of the money, not licensing [4].
 4. A standard deferred-payment licence for small firms [17].

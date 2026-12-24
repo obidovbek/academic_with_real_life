@@ -1,5 +1,5 @@
 # Uzbekistan: who pays for research, and what a state laboratory may do with the money
-> Stream 12 | researched 24 December 2026 | status: draft, not yet independently verified
+> Stream 12 | researched 24 December 2026 | status: verified 24 December 2026 (independent check: 42 key claims read on the opened source pages, 11 of them corrected; what could not be confirmed is marked [unverified] or listed in the Verification log)
 
 **How to read this.** A bracketed number points to the sources list; each source says "opened 24 December 2026" (the passage was read in this session) or "search only". `[unverified]` marks an important claim resting on search results, one secondary source or my inference; *Interpretation:* marks my reading. Acts appear in the Uzbek form, with the Russian form in brackets at first mention. The file fills gaps left by 08 and 09: who pays laboratories, what the law lets them do with the money, technical services, the 2027-2028 calendar, and basic numbers and terms.
 

@@ -1,6 +1,6 @@
 # China: education, evaluation and talent - the human bridge between campus and factory
 
-> Stream 03 | researched 24 December 2026 | status: partially verified 24 December 2026 (34 claims; see Verification log)
+> Stream 03 | researched 24 December 2026 | status: verified 24 December 2026 (independent spot-check in two passes: 34 key claims against search results, then 42 read on the opened source pages, 2 of them corrected; what could not be confirmed is marked [unverified] or listed in the Verification log)
 
 Reading notes. In section 8 every source is tagged [F] (page opened and read in this session) or [S] (known only from search-result text; page not opened or blocked - medium or low confidence). "My calculation" marks arithmetic done here. Most Chinese figures are official self-reports. Interpretation appears only where labelled and in section 6.
 
@@ -161,7 +161,7 @@ Reading notes. In section 8 every source is tagged [F] (page opened and read in 
 
 ## 6. What this could mean for Uzbekistan
 
-*Interpretation by this stream, not sourced fact. Working assumptions supplied to the stream (approximate, not researched here): 37-38 million people, very young population, lower-middle income, Academy institutes separate from teaching universities and enterprises, R&D of about 0.1% of GDP (0.08-0.09% in 2025 by stream 08's calculation), strong state-enterprise role, rapid university expansion since 2017, growing Chinese investment. Uzbekistan's system today: see stream 08; its partners: see stream 09.*
+*Interpretation by this stream, not sourced fact. Working assumptions supplied to the stream (approximate, not researched here): about 39 million people after the census revision (see stream 12), very young population, lower-middle income, Academy institutes separate from teaching universities and enterprises, R&D of about 0.1% of GDP (0.08-0.09% in 2025 by stream 08's calculation), strong state-enterprise role, rapid university expansion since 2017, growing Chinese investment. Uzbekistan's system today: see stream 08; its partners: see stream 09.*
 
 **What could transfer (rules, not buildings).**
 
