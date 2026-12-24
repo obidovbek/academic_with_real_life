@@ -1,21 +1,22 @@
 # Uzbekistan: who pays for research, and what a state laboratory may do with the money
 > Stream 12 | researched 24 December 2026 | status: draft, not yet independently verified
 
-**How to read this.** A bracketed number points to the sources list at the end. Each source ends with "opened 24 December 2026" (the passage was read in the fetched text in this session) or "search only" (seen in search results, page not opened). `[unverified]` marks an important claim that rests on search results, one secondary source or my inference. A sentence that starts with *Interpretation:* is my reading, not sourced fact. Acts are written in the Uzbek form with the Russian form in brackets at first mention. This file answers gaps 1, 2, 8, 10 and 12 of the completeness critique: who pays laboratories, what the law lets them do with the money, which technical services firms already buy, the decision dates of 2027-2028, and the basic numbers and terms for later guides.
-
-**Save state.** This file is written in stages. Sections 2 and 3 hold what was established by the first save; sections marked "not yet researched" are filled in later saves.
+**How to read this.** A bracketed number points to the sources list; each source says "opened 24 December 2026" (the passage was read in this session) or "search only". `[unverified]` marks an important claim resting on search results, one secondary source or my inference; *Interpretation:* marks my reading. Acts appear in the Uzbek form, with the Russian form in brackets at first mention. The file fills gaps left by 08 and 09: who pays laboratories, what the law lets them do with the money, technical services, the 2027-2028 calendar, and basic numbers and terms.
 
 ## 1. Bottom line
 
-- **The statistics office publishes who performs research, not who pays for it.** In 2025 government-sector organisations spent 982.4 bn UZS on R&D (58.5%), business-sector organisations 464.5 bn (27.6%) and higher education 233.7 bn (13.9%), of a total of 1,680.6 bn UZS; the split by source of funds is collected on form 1-fan but is not in the release [1].
-- **Higher-education R&D fell by 17.1% in 2025** (282.0 to 233.7 bn UZS) while the national total rose 6.8% [1].
-- **Universities report about 170 bn UZS of contract income.** The National Ranking data give 1,037.7 bn UZS attracted for research in 2025: 717.7 bn foreign grants (69%) and 170.2 bn from economic contracts (16%) [7] [unverified: breakdown seen in search results only]; three opened articles confirm "over 1 trillion", "718 bn foreign grants" and "27 universities attracted nothing" [5][6].
-- **A state university with financial independence may found companies, set pay by KPI and decide how its off-budget development fund is spent** (PQ-60 point 1, PQ-61 points 2 and 6) [10][11]. The list holds 41 universities after the April 2026 amendment [11].
-- **For other budget organisations the Budget Code decides:** only the positive difference between sales revenue and cost enters the Development Fund (Article 60), and the Cabinet of Ministers sets the split between equipment and staff incentives (Article 81) [9].
+- **Who pays is not published.** The statistics office shows who performs R&D (2025: government sector 58.5%, business 27.6%, higher education 13.9% of 1,680.6 bn UZS), not the source-of-funds table it collects [1].
+- **Universities report about 170 bn UZS a year of contract income:** 16% of the 1,037.7 bn UZS "attracted" for research in 2025, against 69% from foreign grants [7] [unverified: search only]; 27 of 153 universities attracted nothing [5][6].
+- **Contract research is legal; the staff share is the binding limit.** An ordinary budget organisation may pass at most 25% of net contract income to staff (Cabinet Resolution No. 325) [30]; the 41 financially independent universities decide themselves (PQ-61 (PP-61)) [11]; authors and teams get 70% of commercialisation income (PQ-3855 (PP-3855)) [18].
+- **Budget-paid results belong to the state through the institution** [19]; an employer owns an employee's invention only if their contract says so [20].
+- **A state-owned buyer has no research exception:** a tender above 11 bn UZS and an announced selection above 44 million UZS [22][31]. A private firm signs freely.
+- **Tax.** Any firm already deducts 200% of research spending (Tax Code, Art. 312) [23]; the 150% of PF-98 (UP-98) is smaller and not in the Code [26]. The laboratory's exemption ends on 1 January 2027 unless the extension to 2040, passed by parliament on 21-22 December 2026, is signed [37].
+- **Routine testing is not an open door:** state bodies may not open laboratories where two accredited private providers exist (PF-25 (UP-25)) [38]; no count of accredited laboratories was found.
+- **Dates:** 1 January 2027 ranking money, April 2027 project call, November 2027 first U10 selection [12][43]; no successor to the innovation strategy was found.
 
 ## 2. Who pays Uzbek laboratories today (Q1)
 
-**Short answer.** Official statistics show who performs R&D and how much they spend; they do not show who paid. The only published figure for firms paying universities is about 170 bn UZS of economic contracts in 2025, seen in search results only.
+**Short answer.** Official statistics show who performs R&D and how much they spend, not who paid. The only published figure for firms paying universities is about 170 bn UZS of economic contracts in 2025, seen in search results only.
 
 ### 2.1 R&D expenditure by sector of performance
 
@@ -29,122 +30,184 @@
 
 Source: National Statistics Committee, release of 30 July 2026 [1]; shares are my calculation.
 
-- The business sector counted 83 R&D-performing organisations in 2021 and 55 in 2025 [1].
-- Tashkent city spent 1,224.6 bn UZS in 2025 (72.9% of the total, my calculation), Navoi region 185.0 bn and Tashkent region 70.7 bn; Jizzakh spent 2.7 bn and Namangan 5.3 bn [1].
-- For comparison, the 2019 release gave 602.3 bn UZS: government 304.4, business 191.0, higher education 104.1, private non-profit 2.8 [3].
-- A regional release for Navoi, seen in search results only, puts business-sector R&D there at 1.5 bn UZS and higher education at 16.5 bn of the 185.0 bn [15] [unverified]. *Interpretation:* if so, almost all Navoi R&D is booked in the government sector, although the region's economy is one mining company.
+- Business-sector performers fell from 83 organisations in 2021 to 55 in 2025; higher-education R&D fell 17.1% in 2025 while the total rose 6.8% (my calculations) [1].
+- Tashkent city spent 1,224.6 bn UZS in 2025 (72.9%, my calculation), Navoi region 185.0 bn and Jizzakh 2.7 bn [1]. A regional release, seen in search results only, puts business-sector R&D in Navoi at 1.5 bn UZS of the 185.0 bn [15] [unverified].
 
 ### 2.2 What is not published
 
-- The release says the annual questionnaire 1-fan collects "the volume of research performed, costs and their sources of financing" [1]. No table by source of funds appears in the 2025-data release [1], the 2024-data release [2] or the indicator list on the statistics site [4].
-- The indicator list does include "volume of scientific and technical services performed" and "volume of research work performed" [4]; the tables sit on a host (api.siat.stat.uz) that could not be opened in this session, and the yearbooks sit on another (module.stat.uz).
-- The last breakdown of work types I could read is for 2019: of 724.6 bn UZS of work done with own forces, research was 438.9 bn, design and technological work 91.8 bn, prototypes 4.9 bn, design for construction 50.4 bn and scientific-technical services 140.1 bn [3].
+- The questionnaire 1-fan behind the release collects "the volume of research and development performed, costs and sources of their financing" [1]. No table by source of funds appears in the release on 2025 [1], the release on 2024 [2] or the indicator list on the statistics site [4], whose tables and yearbooks sit on hosts that could not be opened (api.siat.stat.uz, module.stat.uz). The share of enterprise-funded R&D performed in universities and institutes therefore cannot be stated.
+- The last breakdown by type of work that could be read is for 2019: of 724.6 bn UZS of work done by R&D organisations with their own forces, research was 438.9 bn, design and technological work 91.8 bn, design for construction 50.4 bn, prototypes 4.9 bn and scientific-technical services 140.1 bn [3].
+- Official targets do not help: the 2025 target for "private-sector investment in research and development" is 6,000 million UZS (PF-54 (UP-54) of 4 April 2026, annex) [8], against 464.5 bn UZS of recorded business-sector R&D [1]. *Interpretation:* the two series cannot measure the same thing.
 
 ### 2.3 What universities report
 
 - The 2026 National Ranking covers 153 universities. In 2025 they attracted more than 1 trillion UZS, of which 718 bn UZS were foreign grants; 27 universities attracted nothing through grants or economic contracts [5][6].
-- One education news site, citing the ranking agency, gives the breakdown: 1,037.7 bn UZS in total, 717.7 bn foreign grants (69%), 170.2 bn from economic contracts (xoʻjalik shartnomalari; 16%), and 126 of 153 universities with some such income [7] [unverified]. The remaining 149.8 bn (my subtraction) would be domestic grants.
-- State universities' total income in 2025 was about 12.0 trillion UZS against expenditure of 12.3 trillion [14] [unverified: search only]. Contract income of 170 bn UZS would be about 1.4% of that income (my calculation).
-- *Interpretation:* the two official pictures do not reconcile. Universities report 1,037.7 bn UZS "attracted" for research, yet the statistics office records 233.7 bn UZS of R&D spending in the whole higher-education sector [1][7]. Likely reasons are multi-year grants counted at award, foreign grants that pay for teaching and mobility, and universities that do not file form 1-fan. Any funding rule tied to "client income" needs its own audited definition first.
-
-### 2.4 What the state's own targets imply
-
-- The target table of the Innovation Development Strategy 2022-2026, as restated in April 2026 by PF-54 (UP-54), sets "private-sector investment in research and development" at 6,000 million UZS for 2025 and 8,250 million UZS for 2026 [8]. That is 6 bn and 8.25 bn UZS, against 464.5 bn UZS of business-sector R&D recorded by the statistics office for 2025 [1]. *Interpretation:* the two series cannot measure the same thing, or the unit in the decree is wrong.
-- The same table targets foreign R&D grants of 141 bn UZS (2025) and 224 bn UZS (2026) [8]; universities alone report 717.7 bn UZS of foreign grants in 2025 [7] [unverified].
+- One education news site, citing the ranking agency, gives the breakdown: 1,037.7 bn UZS in total, 717.7 bn foreign grants (69%) and 170.2 bn from economic contracts (xoʻjalik shartnomalari; 16%) [7] [unverified]. The remaining 149.8 bn (my subtraction) would be domestic grants; 09 §2 put the two together at "roughly 300 billion".
+- Contract income of 170 bn UZS would be about 1.4% (my calculation) of state universities' total income of about 12.0 trillion UZS in 2025 [14] [unverified: search only].
+- *Interpretation:* the two official pictures do not reconcile: universities report 1,037.7 bn UZS "attracted" for research, the statistics office 233.7 bn UZS of R&D spending in all higher education [1][7]. A funding rule tied to "client income" needs its own audited definition first.
 
 ## 3. What a state university or research institute may legally do (Q2)
 
-**Short answer.** The law already allows what a contract-research laboratory needs: research contracts, keeping the income, rewarding inventors, founding companies. The real limits are narrower. An ordinary budget organisation may give staff at most 25% of net contract income; a state-owned buyer must tender above a threshold; the head answers personally; and the tax exemption on such income ends on 1 January 2027 unless it is prolonged.
+**Short answer.** Almost everything a contract-research laboratory needs is already legal. The binding limits are the 25% staff share in ordinary budget organisations, procurement rules for state-owned buyers, the personal liability of the head, and a tax exemption that expires on 1 January 2027 unless extended.
 
-| Question | Answer in law | Main rule | Practice |
-|---|---|---|---|
-| (i) Sign and price a contract alone | Yes | Civil Code Arts. 693-702; Resolution 414 pt 3 | not documented |
-| (ii) Keep the income | Yes, in an off-budget fund | Budget Code Arts. 44, 60, 81; PQ-61 pts 2-3 | not documented |
-| (iii) Pay staff from it | At most 25% in a budget organisation; own decision in 41 universities; 40% + 30% of commercialisation income | Resolution 325 pt 12; PQ-61 pt 6; PQ-3855 pt 5 | not documented |
-| (iv) Who owns budget-paid results | The state, through the institution | Resolution 979, Annex 1 pt 37 | 0.5% of patents used a year (2018) |
-| (v) Found a spin-off | Yes, simplified since 1 May 2026 | PF-54 pt 3; Resolution 554 | number registered not found |
-| (vi) Must a state-owned buyer tender | Yes above 25,000 base units; no research exception | Procurement law Arts. 19, 56, 64, 71 | not documented |
-| (vii) Who is liable | The head, personally | Resolution 325 pt 18; Criminal Code Art. 184-1 | no cases searched |
-| (viii) Tax | Buyer deducts 200%; laboratory exempt until 1 January 2027 | Tax Code Arts. 312, 337, 483 | not documented |
+| Question | Answer in law | Main rule |
+|---|---|---|
+| (i) Sign and price a contract alone | Yes | Civil Code, Arts. 693-702; Resolution 414, point 3 |
+| (ii) Keep the income | Yes, in an off-budget fund | Budget Code, Arts. 44, 60; PQ-61, point 3 |
+| (iii) Pay staff from it | At most 25% in a budget organisation; own decision in 41 universities; 70% of commercialisation income | Resolution 325, point 12; PQ-61, point 6; PQ-3855, point 5 |
+| (iv) Who owns budget-paid results | The state, through the institution | Resolution 979, Annex 1, point 37 |
+| (v) Found a spin-off | Yes, simplified since 1 May 2026 | PF-54, point 3; Resolution 554 |
+| (vi) Must a state-owned buyer tender | Above 25,000 base units; lighter procedures below; no research exception | Procurement law, Arts. 19, 51-1, 56, 64, 71 |
+| (vii) Who is liable | The head, personally | Resolution 325, point 18; Criminal Code, Art. 184-1 |
+| (viii) Tax | Buyer deducts 200%; laboratory exempt until 1 January 2027 | Tax Code, Arts. 312, 337, 483 |
+
+Practice is undocumented in anything I opened, except the 2018 figure in 3.3; audit and court cases were not searched.
 
 ### 3.1 Contracts and prices (i)
 
-- The Civil Code has ten articles on contracts for research, development and technological work [21]. The contractor does the research to the customer's assignment and the customer pays (Art. 693). The default terms favour the customer: unless the contract says otherwise, the contractor may not publish without consent and must give the customer an exclusive licence on protected results used in the work (Art. 698), and needs written consent to patent (Art. 695) [21].
-- Risk is split. If a research result proves unattainable for reasons outside the contractor's control, the customer still pays for the work done (Art. 699); the contractor's liability is limited to actual damage within the contract price unless agreed otherwise (Art. 701) [21].
-- Budget organisations with legal personality may earn from "production and sale of goods (works, services) in the profile of activity" (Cabinet Resolution No. 414 of 3 September 1999, point 3) [29], and the science law names "economic entities" among the funders of research projects (Law O'RQ-576 (ZRU-576) of 29 October 2019, Art. 36) [16].
-- I found no rule in the opened texts that fixes or approves the price of a research contract. The Ministry of Finance procedure on goods and services of budget organisations, ordered by Resolution 414 point 8 [29], was not opened.
+- Yes. The Civil Code has ten articles on contracts for research, development and technological work (Arts. 693-702) [21], and budget organisations may earn from "production and sale of goods (works, services) in the profile of activity" (Cabinet Resolution No. 414 of 3 September 1999 on financing budget organisations, point 3) [29]. No opened text fixes the price; the Ministry of Finance procedure ordered by point 8 was not opened [29].
+- Defaults favour the customer: unless agreed otherwise, the contractor may not publish without consent, must license protected results used in the work (Art. 698) and needs written consent to patent (Art. 695) [21]. Risk is shared: if a result proves unattainable through no fault of the contractor, the customer pays for the work done (Art. 699), and the contractor's liability stops at actual damage within the contract price (Art. 701) [21].
 
 ### 3.2 Keeping the income and paying staff (ii, iii)
 
-- **Ordinary budget organisation** (most Academy and branch institutes). Off-budget money sits in the Development Fund of the budget organisation (Budget Code, Art. 44) [9]. Sales income enters only as "the positive difference between sales revenue and the costs of production" (Art. 60) [9]. After sick-pay and overdue debts, at least 75% of receipts go to the material and technical base and at most 25% to social protection and material incentives of staff (Cabinet Resolution No. 325 of 21 May 2025, Annex 1, point 12, as amended on 17 September 2026) [30]. The point lists exceptions for named bodies, such as medical institutions; research institutes and universities are not among them [30].
-- **Commercialisation income has its own rule.** Authors get 40% and the research team 30% of money that reaches the institution from commercialising results (PQ-3855 (PP-3855) of 14 July 2018, point 5) [18], counted after taxes and paid for each year of use (Cabinet Resolution No. 979 of 3 December 2018, reward regulation, point 9) [19]. Authors of a patent get a one-off 10 base calculation units from off-budget funds [18]. *Interpretation:* for a budget institute the 25% cap and the 70% reward collide; the texts do not say which governs a research contract as opposed to a licence.
-- **State university with financial independence.** PQ-61 (PP-61) of 24 December 2021 moves listed universities to per-student financing; the money goes to an off-budget treasury account and the year-end balance stays (point 3) [11]. The university sets pay and incentives by KPI, approves its own income and expenditure parameters and decides how the development fund is used (point 2, as amended by PF-58 (UP-58) of 10 April 2026); the supervisory board sets "the share of distribution" of that fund (point 6) [11]. The list held 35 universities in December 2021 and holds 41 now [11].
-- PQ-60 (PP-60) of the same day lets these universities create "structural units, commercial and non-commercial organisations" for education, science and commercialisation without budget money, and set their own structure and staff numbers (point 1 b) [10].
+- **Ordinary budget organisation.** Off-budget money sits in its Development Fund (Budget Code, Art. 44); sales income enters only as "the positive difference between sales revenue and the costs of production" (Art. 60) [9]. At least 75% of receipts go to the material and technical base and at most 25% to social protection and material incentives of staff (Cabinet Resolution No. 325 of 21 May 2025 on off-budget funds, Annex 1, point 12, as amended on 17 September 2026); the listed exceptions do not include research institutes or universities [30].
+- **Commercialisation income.** Authors get 40% and the research team 30% of money reaching the institution from commercialising results (PQ-3855 of 14 July 2018, point 5) [18], counted after taxes for each year of use (Cabinet Resolution No. 979 of 3 December 2018 on promoting research results, Annex 2, point 9) [19]. *Interpretation:* in a budget institute the 25% cap and the 70% reward collide; no opened text says which governs a research contract as opposed to a licence.
+- **Financially independent university.** PQ-61 of 24 December 2021 moved listed universities to per-student financing through an off-budget account whose year-end balance stays (point 3) [11]. The university sets pay by KPI and decides how its development fund is used (point 2, as amended by PF-58 (UP-58) of 10 April 2026); the supervisory board sets "the share of distribution" of that fund (point 6) [11]. The list held 35 universities in December 2021 and holds 41 now [11].
 
 ### 3.3 Who owns the results (iv)
 
-- Rights to intellectual property from work paid by the State budget belong "to the state in the person of its scientific and higher education institutions", unless a contract with the author says otherwise; income from using the results goes "to the independent disposal" of the institution; the rights may be put into a company's charter capital (Resolution 979, Annex 1, points 37, 41 and 38) [19]. The act is shown as in force, last amended in December 2019; whether the fund this annex regulates still operates was not checked.
-- Results of the state order for innovation paid from the budget "belong to the state" (Law O'RQ-630 (ZRU-630) of 24 July 2020 on innovation activity, Art. 12) [17].
-- **The inventor.** The employer gets the right to a patent on an employee's invention only "if this is provided in the contract between them"; otherwise the author may file in his own name, and may also file if the employer does nothing for four months after written notice (Law on inventions, utility models and industrial designs, edition of 29 August 2002, Art. 10) [20]. Remuneration is set by agreement, failing that by a court; where contributions cannot be weighed, the author has the right to half of the benefit the employer received or should have received (Civil Code, Art. 1087) [21].
-- **Duty to use.** Results of budget-funded programmes, except in the humanities and social sciences, "are subject to commercialisation" once the project ends (PQ-3855, point 6, as amended on 27 December 2025) [18].
-- **Practice.** In 2018 the president's resolution put commercialisation at 0.5% a year of the budget-funded inventions patented in the previous five years [18]. In December 2025 a system for valuing intellectual property was still to be introduced "within three months" (PQ-390 (PP-390), point 20) [13].
+- The state, through the institution. Rights to intellectual property from budget-paid work belong "to the state in the person of its scientific and higher education institutions" unless a contract with the author says otherwise; income from use goes "to the independent disposal" of the institution (Resolution 979, Annex 1, points 37 and 41) [19].
+- **The inventor.** The employer gets the right to a patent on an employee's invention only "if this is provided in the contract between them"; otherwise the author may file himself (Law on inventions, utility models and industrial designs, Art. 10) [20]. Remuneration is set by agreement, failing that by a court; where contributions cannot be weighed, the author may claim half the employer's benefit (Civil Code, Art. 1087) [21].
+- **Practice.** PQ-3855 itself put commercialisation at 0.5% a year of the budget-funded inventions patented in the previous five years (2018) [18].
 
 ### 3.4 Spin-off companies (v)
 
-- Universities and institutes could already found commercialisation companies (science law, Arts. 16-17; Resolution 979, Annex 1, point 36; PQ-60, point 1 b) [16][19][10]. PF-54 (UP-54) of 4 April 2026 adds a simplified regime from 1 May 2026 [8].
-- Founders put in at least 25% of the charter fund from off-budget money and manage the state share themselves; no decision of the State Assets Management Agency and no prior consent of the competition authority is needed; the share may not be privatised for five years without an opinion of the Innovation Development Agency (point 3 a) [8]. Net profit may be reinvested without dividends on the state share, and a loss-making company "is not subject to liquidation" (point 3 b) [8].
-- Cabinet Resolution No. 554 of 9 October 2026 gives the procedure [28]. The development must come from research, a dissertation or an economic contract done at the founder (Annex 1, point 7). At least one professor, researcher, student or doctoral candidate of the founder must work in the company (point 24). The founder may hand over empty buildings free of charge and lend off-budget money for three years (point 26). The registry certificate is valid for five years (point 21) [28].
-- State bodies and companies with a state share of 50% or more are to buy registered spin-off products through the "Producers' ecosystem portal" (PF-54, point 5 b) [8], but by "the procurement methods provided for in legislation" (Resolution 554, Annex 1, point 43) [28]. *Interpretation:* the portal is a showcase, not an exemption from tendering.
-- Pilot work before production can get a grant from the science fund through one call a year of the Agency: at most two years, aimed at a producer's production problem, with the author, the institution and the producing firm all taking part (Resolution 554, Annex 2, points 14, 48, 49 and 51) [28].
+- Yes. Institutions could found companies before (Law O'RQ-576 (ZRU-576) of 29 October 2019 on science, Arts. 16-17; PQ-60 (PP-60) of 24 December 2021, point 1 b) [16][10]; since 1 May 2026 a simplified regime applies (see 08 §3, item 16). Its strongest clauses: no decision of the State Assets Management Agency is needed, profit may be reinvested without dividends on the state share, and a loss-making company "is not subject to liquidation" (PF-54 of 4 April 2026, point 3) [8].
+- State bodies and companies with a state share of 50% or more are to buy registered spin-off products through the "Producers' ecosystem portal" (PF-54, point 5 b) [8], but by "the procurement methods provided for in legislation" (Cabinet Resolution No. 554 of 9 October 2026 on spin-off companies, Annex 1, point 43) [28]. *Interpretation:* the portal is a showcase, not an exemption from procurement rules.
 
 ### 3.5 Must a state-owned buyer run a tender? (vi)
 
-- Legal entities with a state share of 50% or more are "corporate customers" (Law O'RQ-684 (ZRU-684) of 22 April 2021 on public procurement, Art. 19), and the law covers purchases made "in the economic activity of state customers" (Art. 2) [22].
-- A corporate customer may buy services up to 100 base calculation units in the electronic shop (Art. 49) and up to 25,000 units per contract by "selection of the best offers" (Art. 56); above that a tender is required (Art. 64). For budget customers the limits are 50 and 6,000 units [22]. The unit is 440,000 UZS since 1 September 2026 [31], so the tender line is 11 bn UZS for a state-owned company and 2.64 bn UZS for a budget body (my calculation).
-- There is no research exception: the words for research and development do not occur in the law [22]. Of the 22 cases for a direct contract (Art. 71), three could fit: a presidential or Cabinet act that names the contract (item 2); purchase from the author or sole right-holder of a result of intellectual activity (item 5); a supplier in the Registry of single suppliers, for "technically complex" items "with no analogue on the market" (item 1; Art. 72) [22]. A direct contract not posted on the portal within five working days is not paid (Art. 71) [22].
-- Choosing a direct contract where a competitive method is required costs the official a fine of 15 to 20 base units (Code on Administrative Liability, Art. 175-8) [24].
-- PQ-390 gives the Council for Integration of Science and Industry the power to set "state-guaranteed orders with the sources of their financing" for Academy institutes (points 2-3) [13]. *Interpretation:* an order named in a government act is the legal route round a tender (Art. 71, item 2). A private firm is not a state customer and signs freely.
+- Yes above a threshold, with a lighter procedure below it. Legal entities with a state share of 50% or more are "corporate customers" (Law O'RQ-684 (ZRU-684) of 22 April 2021 on public procurement, Art. 19) [22]. For services: up to 50 base calculation units per contract and 1,000 a year, three price quotes without a notice (Art. 51-1); up to 100 units, the electronic shop (Art. 49); up to 25,000 units, an announced "selection of the best offers" (Art. 56); above that, a tender (Art. 64) [22]. At 440,000 UZS a unit [31] the lines are 22 million, 44 million and 11 bn UZS (my calculation).
+- There is no research exception: the words for research and development do not occur in the law [22]. Three of the 22 grounds for a direct contract could fit (Art. 71): a presidential or Cabinet act naming the contract; purchase from the author or sole right-holder of a result of intellectual activity; a registered single supplier of "technically complex" items "with no analogue on the market" (Art. 72) [22]. An act that only allows purchase "without a tender" leads to a selection whatever the amount (Art. 56) [22].
+- PQ-390 (PP-390) of 27 December 2025 on the Academy of Sciences lets a Council for Integration of Science and Industry set "state-guaranteed orders with the sources of their financing" for Academy institutes (points 2-3) [13]. *Interpretation:* a direct contract named in a government act is the legal route round a competition; a private firm signs freely.
 
 ### 3.6 Who answers if money is lost (vii)
 
-- Heads of budget organisations answer "personally", under budget, labour, administrative and criminal law, for breaches of budget and estimate discipline (Resolution 325, Annex 1, point 18) [30]. Spending off-budget funds "for purposes that do not match the conditions of their receipt" is such a breach (Budget Code, Art. 187), as is not following the rules on off-budget funds (Art. 188) [9].
-- Sanctions: a fine of 3 to 10 base units on officials (Code on Administrative Liability, Art. 175-2) [24]; in a large amount, a fine of up to 50 units or corrective labour; in an especially large amount (500 units or more, i.e. 220 million UZS), up to one year of imprisonment (Criminal Code, Art. 184-1 and Section VIII) [25].
-- Controllers are the State Financial Control Inspectorate, the Ministry of Economy and Finance, the Treasury and the ministries' internal audit (Resolution 325, Annex 1, point 16) [30]. In a financially independent university, responsibility lies on the head, and an internal audit service reports quarterly to the parent ministry (PQ-61, point 4) [11].
-- A science-fund grant must be returned in full if the estimate is not followed or the planned result is missed, through a court if necessary (Resolution 554, Annex 2, points 43-44) [28].
-- *Interpretation:* a contract that loses money is not an offence in itself. The exposure arises when its costs were paid from budget lines, when incentives exceeded the cap, or when a state-owned buyer skipped the tender. I did not search for audit or court cases.
+- The head, personally: heads of budget organisations answer for breaches of budget and estimate discipline (Resolution 325, Annex 1, point 18) [30], and spending off-budget funds "for purposes that do not match the conditions of their receipt" is such a breach (Budget Code, Art. 187) [9].
+- Sanctions run from a fine of 3 to 10 base units (Code on Administrative Liability, Art. 175-2) [24] to criminal liability from 300 units (132 million UZS) and up to one year of imprisonment from 500 units (220 million UZS) (Criminal Code, Art. 184-1 and Section VIII) [25]. A science-fund grant must be returned in full if the estimate is not followed or the planned result is missed (Resolution 554, Annex 2, points 43-44) [28].
+- *Interpretation:* a contract that loses money is not an offence in itself. Exposure arises when its costs were paid from budget lines, when incentives exceeded the cap, or when a state-owned buyer skipped the procedure.
 
 ### 3.7 Tax (viii)
 
-- **The buyer.** A firm deducts its spending on research and development, other than depreciable assets, "with a coefficient of 2", whatever the result, once the work or a stage is finished or the acceptance act is signed (Tax Code, Art. 312) [23]. The article does not apply to the party that performs the work under contract [23].
-- **The 150% rule.** PF-98 (UP-98) of 26 May 2026 says firms "with a high sustainability rating" deduct 150% of the money they spend on scientific projects as an industrial partner, and that profit from goods created as a result of research is exempt from profit tax for three years (point 11 b, c) [26]. A high rating means categories AAA, AA and A (PQ-39 (PP-39) of 23 January 2024, point 2) [27]; that resolution keeps its own incentives away from state enterprises and companies with a state share of 50% or more (point 5) [27]. The words of the 150% rule are not in the Tax Code text dated 12 December 2026 [23]. *Interpretation:* the 150% is lower than the 200% every taxpayer already has; the two probably cover different payments (own or ordered research against co-financing of a university project), but no opened text says so.
-- **The laboratory.** Until 1 January 2027 budget organisations are exempt from all taxes except the social tax on income from goods and services (Tax Code, Art. 483, part 38), provided the freed money goes to the material base and staff incentives (Art. 337; Resolution 414, point 4) [23][29]. No prolongation is in the text dated 12 December 2026 [23].
-- Science done by organisations accredited by the science authority counts as "social sphere" and is taxed at 0% profit tax if such income is at least 90% of the total (Arts. 59 and 337) [23]. The list of supplies exempt from value added tax names education, not research (Art. 243); the standard rate is 12% (Art. 258) [23].
-- PQ-61 states that "in accordance with the Tax Code state higher education institutions are exempt from taxes" (point 10) [11].
+- **The buyer** deducts spending on research and development, other than depreciable assets, "with a coefficient of 2", whatever the result, once the work or a stage is accepted (Tax Code, Art. 312); the party that performs the work is not covered [23].
+- **The 150% rule.** PF-98 of 26 May 2026 promises firms "with a high sustainability rating" a deduction of 150% of what they spend on scientific projects as an industrial partner (point 11 b) [26]. It is not in the Tax Code text of 12 December 2026 [23], and the rating resolution keeps its own incentives away from companies with a state share of 50% or more (PQ-39 (PP-39) of 23 January 2024, point 5) [27]; see also dossier 14.
+- **The laboratory.** Until 1 January 2027 budget organisations pay no tax except social tax on income from goods and services (Tax Code, Art. 483, part 38), provided the freed money goes to the material base and staff incentives (Art. 337; Resolution 414, point 4) [23][29]. A law passed by both chambers on 21-22 December 2026 and sent to the president would extend this to 1 January 2040; its text is not public [37] [unverified: one newspaper report]. It would also let startups registered in 2027-2035 deduct research costs threefold for five years [37].
+- Research is not on the list of supplies exempt from value added tax, whose standard rate is 12% (Arts. 243 and 258) [23].
 
 ## 4. Technical services that firms already buy (Q3)
 
-Not yet researched at the time of this save.
+**Short answer.** Testing, certification and calibration are a paid market run by the technical-regulation system and private laboratories, not by universities. I found no count of accredited laboratories and no figure for what universities or institutes earn from such services.
+
+- **Who runs it.** The Uzbek Agency for Technical Regulation (Oʻzbekiston texnik jihatdan tartibga solish agentligi) sets policy. In February 2026 the Uzbek Centre for Accreditation moved from the Agency to the Cabinet of Ministers and the Agency lost its accreditation powers (PF-25 of 16 February 2026 on technical regulation, points 3 and 15) [38].
+- **A rule that limits state laboratories.** From 1 April 2026 state bodies and organisations may not create testing laboratories or certification bodies in a field where businesses already offer two or more accredited conformity-assessment services (PF-25, point 7 b) [38]. Since 2020, once two private laboratories master the test programme for a product, laboratories of the state system test it only for state monitoring (PQ-4419 (PP-4419) of 15 August 2019 on testing laboratories, point 11) [39]. *Interpretation:* a university laboratory can sell routine testing only where private laboratories are absent; its opening is non-routine measurement and problem-solving.
+- **Dates.** From 1 January 2027 measuring instruments used in industry move to calibration (PF-25, point 13), and the 2026 target is at least 80% of accreditation services recognised internationally (point 2) [38].
+- **Universities: one documented case.** PQ-135 (PP-135) of 11 April 2026 orders the ecophysiology laboratory of Tashkent State Agrarian University to be accredited to ISO/IEC 17025:2017 in 2026/2027, with grants sought for "establishing the provision of services" (point 31) [40]. The same act creates an Agro-engineering School that sells paid services such as soil analysis, does research "on the basis of a portfolio of problems presented by production organisations" and is co-financed by those organisations and the science fund (point 15) [40].
+- **Scale.** In 2019, the last year published, scientific-technical services were 19% of the work of R&D organisations (my calculation from 2.2) [3]. Two searches found no count of laboratories accredited to ISO/IEC 17025.
 
 ## 5. Funding vehicles and decision dates in 2027-2028 (Q4)
 
-*First save, from PF-58 only.*
+**Short answer.** The first real decisions fall between January and November 2027; no successor to the innovation strategy and no second MUNIS phase was found. PF-58 and the new ministry are described in 08 §2 and §3 (item 17).
 
-- **Research universities.** The status of national research university goes to ten universities that win a competition of the Innovation Development Agency for a "scientific cluster project"; a cluster joins the university, other domestic universities, a prestigious foreign university, a research organisation and sector organisations; the project is financed with up to 150 bn UZS from the Fund for Financing Science and Supporting Innovation (PF-58, point 3) [12].
-- **Selection criteria:** potential of the professors and researchers involved; ranking positions of the domestic and foreign universities; research capacity and infrastructure; the partners' share in co-financing. The competition is run together with a prestigious foreign organisation or a top-300 foreign university, and the applicant chooses its own partners (point 3) [12].
-- **Project grants from 2027:** at least 50% of project money goes to priority directions; each project needs an expert review by a scientific-technical council with a positive opinion of a leading sector enterprise, and a positive opinion of a prestigious foreign organisation or top-300 university; financing follows one competition each April and continues only if yearly KPIs are met (point 7) [12]. Financing without a competition and spending science money on construction are banned (point 8) [12].
-- **Drafts the roadmap ordered:** the financing procedure for cluster projects (September 2026); additional powers for financially independent universities, including venture funds and investing free money in shares and bonds (August 2026); an act on endowment funds with a state top-up of 10% of money raised (October 2026); a new system of state orders for research with Technology Readiness Levels and one call a year (December 2026) (Annex 5, items 22, 35, 30 and 26) [12]. Whether these were adopted is not yet checked.
+| When | What is decided | Rule |
+|---|---|---|
+| 1 January 2027 | Ranking top-up starts: 20% or 10% on per-student grant financing for financially independent universities at levels 1 and 2; 10% or 5% for the others | PF-58, points 4-5, Annex 1 [12] |
+| 1 January 2027 | Tax exemption on budget organisations' sales income ends unless extended (see 3.7) | [23][37] |
+| About 19 January 2027 | The ministry's proposals to change legislation are due | PQ-380 (PP-380) of 19 October 2026 on the ministry's organisation, point 13 [41] |
+| April 2027 | The single yearly competition for research projects | PF-58, point 7 [12] |
+| Yearly | Agency competition for "Degree within a project" projects of up to three years | PF-98, points 4-5 [26] |
+| Yearly | Call for projects that prepare developments for commercialisation: at most two years, built on a producer's problem, with author, institution and producer taking part | Resolution 554, Annex 2, points 14, 48, 49, 51 [28] |
+| November 2027, then yearly | U10 selection | PF-242 (UP-242) of 10 November 2026 on national programmes, item 6 [43] |
+| 2027; 2030 | Targets of 100, then 400 applied projects co-financed by sectors (see 08 §3, item 15) | PF-21 (UP-21) of 16 February 2026, Annex 1, indicator 40 [32] |
+| 1 May 2029 | End of the halved profit-tax rate for registered spin-offs that produce from unpatented developments | PF-54, point 5 a [8] |
+
+- **How U10 winners are chosen.** Criteria are the people involved, the ranking positions of the domestic and foreign universities, research capacity and infrastructure, and the partners' share of co-financing; the applicant picks its own partners (PF-58, point 3) [12].
+- **Size of the pots.** For the science fund and the Academy Fund see 08 §4. The Fund for Development of Higher Education Institutions gets 70 bn UZS a year from 2027 (PF-58, point 14) [12].
+- **The new ministry.** PF-213 (UP-213) of 3 October 2026 created the Ministry of Education and Science [42]. PQ-380 keeps the Innovation Development Agency and the science fund in its structure (Annexes 3-4) and has a working group under the Presidential Administration draft a strategy for human capital and lifelong education, with no date given (points 7-9) [41]. Neither act contains a statute or a budget of the Agency.
+- **Drafts ordered by PF-58, adoption not confirmed:** the financing procedure for cluster projects (due September 2026); extra powers for financially independent universities, including venture funds (August 2026); an act on endowment funds with a 10% state top-up (October 2026); a state-order system with Technology Readiness Levels (December 2026) (Annex 5, items 22, 35, 30, 26) [12]. One search found no act on cluster financing; the other three were not searched.
+- **Not found.** A successor to the Innovation Development Strategy 2022-2026: one search, and PF-54, PF-58 and PQ-380 do not order one [8][12][41]. A second MUNIS phase: one search, no approval after the talks of February 2026 (see 09).
 
 ## 6. Basics and term base (Q5)
 
-Not yet researched at the time of this save.
+**Short answer.** About 39 million people [34] and a GDP of about US$169 bn after the November 2026 revision [33]; the terms below are the official ones in the acts named.
+
+| Item | Value | Year | Source |
+|---|---|---|---|
+| Population | 39.02 million (census-based revision, +786,900) | 1 January 2026 | [34] |
+| GDP | 2,126.8 trillion UZS (US$169 bn) after the November 2026 revision; 1,849.7 trillion UZS (US$147 bn) before | 2025 | [33] |
+| GDP per head | 55 million UZS (US$4,373); 48.8 million UZS (US$3,881) before | 2025 | [33] |
+| Exchange rate implied | about 12,600 UZS per US$ (my division) | 2025 | [33] |
+| World Bank class | lower-middle income; Atlas GNI per head US$3,700 against a threshold of about US$4,600 for the next class [unverified: search only; predates the GDP revision] | 2025 | [35] |
+| State-owned enterprises | about half of GDP in the OECD's 2023 review (see 08 §6); a 2026 article claims a fall from 55% to "almost 30%" of GDP and from 3,200 to 1,700 enterprises [unverified: one secondary source] | 2023; 2026 | [36] |
+| Base calculation unit; minimum wage | 440,000 UZS; 1,360,000 UZS a month | from 1 September 2026 | [31] |
+
+**Term base.** Uzbek forms are copied from the Uzbek texts, Russian forms from the Russian texts of the acts named.
+
+| English | Uzbek (official) | Russian | Where |
+|---|---|---|---|
+| national research university | milliy tadqiqot universiteti | национальный исследовательский университет | PF-58, point 3 [12] |
+| scientific cluster | ilmiy klaster | научный кластер | PF-58, point 3 [12] |
+| applied doctorate | "Amaliy doktorantura (PhD)" | «Прикладная докторантура (PhD)» | PF-98, point 11 [26] |
+| degree within a project | "Loyiha doirasida ilmiy daraja" | «Ученая степень в рамках проекта» | PF-98, point 4 [26] |
+| industrial partner | sanoat hamkori | промышленный партнер | PF-98, point 11 [26] |
+| spin-off company | "spin-off" korxonasi | предприятие «спин-офф» | Resolution 554 [28]; PF-54 [8] |
+| national office for innovation and technology transfer | Innovatsiyalarni joriy qilish va texnologiyalar transferi milliy ofisi | Национальный офис внедрения инноваций и трансфера технологий | PF-58, point 11 [12] |
+| dual education | dual taʼlim | дуальное образование | PF-209 (UP-209) of 29 September 2026 [44] |
+| technopark | texnopark | технопарк | PF-58, annexes [12]; PF-54 [8] |
+| economic contract | xoʻjalik shartnomasi | хозяйственный договор | Resolution 554, Annex 1, point 7 [28]; [5] |
+| commercialisation | tijoratlashtirish | коммерциализация | Resolution 554 [28]; PQ-3855 [18] |
+| off-budget funds | budjetdan tashqari mablagʻlar | внебюджетные средства | PF-58 [12]; PQ-3855 [18] |
+| Development Fund of a budget organisation | Budjet tashkilotining rivojlantirish jamgʻarmasi | Фонд развития бюджетной организации | Resolution 325 [30]; Budget Code, Art. 44 [9] |
+| financial independence | moliyaviy mustaqillik | финансовая самостоятельность | PF-58 [12]; PQ-61 [11] |
+| science fund | Ilm-fanni moliyalashtirish va innovatsiyalarni qoʻllab-quvvatlash jamgʻarmasi | Фонд финансирования науки и поддержки инноваций | PQ-380, Annex 3 [41]; innovation law, Art. 32 [17] |
+| Innovation Development Agency | Innovatsion rivojlanish agentligi | Агентство инновационного развития | PQ-380, Annexes 3-4 [41]; PF-98, point 5 [26] |
+| Ministry of Education and Science | Taʼlim va ilm-fan vazirligi | Russian text not opened | PF-213 [42]; PQ-380 [41] |
+| endowment fund | endaument jamgʻarmasi | фонд целевого капитала | PF-58, Annex 5 [12]; PQ-61, point 6 [11] |
+| state order | davlat buyurtmasi | государственный заказ | PF-58, point 6 [12]; innovation law, Art. 12 [17] |
+| base calculation unit | bazaviy hisoblash miqdori | базовая расчетная величина | budget law for 2026 [45]; procurement law [22] |
 
 ## 7. What this means for the three proposals
 
-Not yet written at the time of this save.
+*Interpretation:* everything in this section is my reading of the facts cited above.
+
+**(a) The institute-builder: an income-linked funding rule for existing laboratories** (foreign evidence in 13).
+
+- The legal parts exist: research contracts, retained income, spin-offs and, from 2027, a first formula that pays universities by ranking [12].
+- Three things are missing. No audited measure of client income exists (section 2.3). In an ordinary institute at most 25% of net contract income can reach staff, so a bonus paid to the institute does not reach the people who win contracts [30]. The largest buyers are state-owned (see 08 §6), and above 44 million UZS they may buy a service only by announced selection or tender unless a direct-contract ground applies [22].
+- The base is small enough to test: matching all reported university contract income one to one would cost about 170 bn UZS, roughly a fifth of the science fund's 2026 spending (see 08 §4) [7] [unverified].
+
+**(b) The bottom-up pilot: one department, one enterprise, one sector** (candidate anchors in 14).
+
+- It needs no new law if the university is one of the 41 with financial independence, which decide the staff share themselves [11], and if the firm is private or the contract stays under a procurement line [22].
+- Usable vehicles: the applied doctorate, whose topic comes from the industrial partner [26]; the yearly commercialisation-readiness call, built around a producer's problem [28]; and the Agro-engineering School model of a "portfolio of problems" with co-financing [40].
+- The selling point to the firm is the 200% deduction that is already law [23], not the 150% rule.
+- The contract must settle what the defaults leave open: publication, patent ownership and the inventor's reward (sections 3.1 and 3.3) [21][20].
+
+**(c) The sceptic.**
+
+- What will not work: a rule keyed to self-reported "attracted funds"; routine testing as the entry market (section 4); counting on state-owned buyers without a procurement route; counting on the 150% deduction.
+- Cheapest first step: a written request to the National Statistics Committee for the form 1-fan table by source of funds, and a two-page model contract checked against the articles above.
+- Personal career risk: whoever signs for off-budget money answers personally, with criminal liability from 132 million UZS [30][25], and a science-fund grant is repaid in full if the planned result is missed [28]. A returning researcher should lead the project, not hold the signature, until the incentive rule is confirmed in writing.
 
 ## 8. Open questions
 
-- R&D expenditure by source of funds (budget, own funds, customers, foreign): collected on form 1-fan [1], not found in any release that could be opened. The tables on api.siat.stat.uz and the yearbook on module.stat.uz would answer it; so would a written request to the National Statistics Committee.
+- **R&D by source of funds.** Collected on form 1-fan [1]; the tables on api.siat.stat.uz and the yearbook on module.stat.uz could not be opened. A written request to the National Statistics Committee would settle it.
+- **Staff pay from a research contract in a budget institute:** does the 25% cap of Resolution 325 or the 40% + 30% of PQ-3855 govern? No opened text decides, and practice is unknown.
+- **Is the 2027 tax law signed,** and does its text extend the exemption of budget organisations to 2040? Only a newspaper report was read [37].
+- **Does the 150% deduction enter the Tax Code,** may companies with a state share of 50% or more use it, and how does it relate to Article 312?
+- **How state-owned firms actually buy research:** procurement-portal data were not searched.
+- **Counts not found:** registered spin-offs; contracts under the commercialisation call; laboratories accredited to ISO/IEC 17025 and how many belong to universities or institutes (two searches).
+- **Not confirmed:** adoption of the drafts ordered by PF-58; the rules of the first U10 call; a successor to the innovation strategy; a second MUNIS phase.
+- **Not opened or checked:** the Ministry of Finance procedure under Resolution 414, point 8; whether the commercialisation fund regulated by Resolution 979 still operates.
 
 ## 9. Sources
 
@@ -159,7 +222,7 @@ Not yet written at the time of this save.
 9. Budget Code of the Republic of Uzbekistan (Russian text, version with amendments to 12 September 2026), lex.uz. https://lex.uz/docs/2304140 (opened 24 December 2026)
 10. Presidential Resolution PQ-60 (PP-60) of 24 December 2021 on academic and organisational-managerial independence of state higher education institutions, lex.uz. https://lex.uz/acts/5793264 (opened 24 December 2026)
 11. Presidential Resolution PQ-61 (PP-61) of 24 December 2021 on financial independence of state higher education institutions, lex.uz. Current version with Annex 1 (41 institutions): https://lex.uz/ru/docs/5793256 ; version of 25 December 2021 (35 institutions): https://lex.uz/ru/docs/5793256?ONDATE=25.12.2021 (both opened 24 December 2026)
-12. Presidential Decree PF-58 (UP-58) of 10 April 2026 on additional measures to improve higher education, science and innovation, with annexes 1-7 (Uzbek text), lex.uz. https://lex.uz/uz/docs/-8129755 (opened 24 December 2026)
+12. Presidential Decree PF-58 (UP-58) of 10 April 2026 on additional measures to improve higher education, science and innovation, lex.uz. Uzbek text with annexes 1-7: https://lex.uz/uz/docs/-8129755 ; Russian text: https://lex.uz/ru/docs/8129848 (both opened 24 December 2026)
 13. Presidential Resolution PQ-390 (PP-390) of 27 December 2025 on the Academy of Sciences, lex.uz. https://lex.uz/ru/docs/7954087 (opened 24 December 2026)
 14. "Доходы и расходы государственных вузов Узбекистана за 2025 год стали известны", Ta'lim xabarlari, 26 March 2026. https://talimxabarlari.uz/ru-uz/69485/ (search only)
 15. Press release on science in Navoi region for 2025, Navoi regional statistics department, 30 July 2026. https://navstat.uz/images/Nashrlar/Press-relizlar/2025/Ijtimoiy%20soha/Fan.pdf (search only)
@@ -173,9 +236,23 @@ Not yet written at the time of this save.
 23. Tax Code of the Republic of Uzbekistan (version of 12 December 2026), Articles 59, 243, 258, 312, 337 and 483, lex.uz. https://lex.uz/docs/4674893 (opened 24 December 2026)
 24. Code of the Republic of Uzbekistan on Administrative Liability (version of 11 December 2026), Articles 175-2 and 175-8, lex.uz. https://lex.uz/docs/97661 (opened 24 December 2026)
 25. Criminal Code of the Republic of Uzbekistan (version of 3 November 2026), Article 184-1 and Section VIII, lex.uz. https://lex.uz/docs/111457 (opened 24 December 2026)
-26. Presidential Decree PF-98 (UP-98) of 26 May 2026 on training and certification of new-generation scientific personnel, lex.uz. https://lex.uz/ru/docs/8236688 (opened 24 December 2026)
+26. Presidential Decree PF-98 (UP-98) of 26 May 2026 on training and certification of new-generation scientific personnel, lex.uz. Russian text: https://lex.uz/ru/docs/8236688 ; Uzbek text: https://lex.uz/uz/docs/-8236683 (both opened 24 December 2026)
 27. Presidential Resolution PQ-39 (PP-39) of 23 January 2024 on the sustainability rating of business entities, lex.uz. https://lex.uz/ru/docs/6773346 (opened 24 December 2026)
 28. Cabinet Resolution No. 554 of 9 October 2026 on spin-off companies based on new developments and on financing projects that prepare developments for commercialisation, with annexes 1-2 (Uzbek text), lex.uz. https://lex.uz/uz/docs/-8529433 (opened 24 December 2026)
 29. Cabinet Resolution No. 414 of 3 September 1999 on financing of budget organisations (version of 22 May 2025), lex.uz. https://lex.uz/ru/docs/320189 (opened 24 December 2026)
 30. Cabinet Resolution No. 325 of 21 May 2025 on financing the expenditure of budget organisations and forming off-budget funds, Annex 1 (Uzbek text, version of 18 September 2026), lex.uz. https://lex.uz/uz/docs/-7535648 (opened 24 December 2026)
 31. Presidential Decree PF-115 (UP-115) of 23 June 2026 on raising wages, pensions, stipends and benefits (base calculation unit 440,000 UZS from 1 September 2026), lex.uz. https://lex.uz/ru/docs/8283680 (opened 24 December 2026)
+32. Presidential Decree PF-21 (UP-21) of 16 February 2026 on continuing reforms within the country's development priorities until 2030, Annex 1 ("Uzbekistan-2030" strategy, indicators 35-41; Uzbek text), lex.uz. https://lex.uz/uz/docs/-8050769 (opened 24 December 2026)
+33. "Oʻzbekistonning 2025-yilgi YAIM koʻrsatkichi $147 mlrddan $169 mlrdgacha qayta hisoblandi. Nima oʻzgardi va nega?", Gazeta.uz, 14 November 2026. https://www.gazeta.uz/oz/2026/11/14/recalculation-gdp-uzbekistan/ ; first estimate: "Uzbekistan's GDP grew by 7.7 % in 2025", National Statistics Committee, 27 January 2026. https://stat.uz/en/press-center/news-of-committee/66556-2025-jilda-zbekiston-yalpi-ichki-ma-suloti-azhmi-7-7-foizga-sdi-4 (both opened 24 December 2026)
+34. "Uzbekistan's population revised upward to 39 million after census, life expectancy reaches 76.4 years", Kun.uz, 17 November 2026. https://kun.uz/en/news/2026/11/17/uzbekistans-population-revised-upward-to-39-million-after-census-life-expectancy-reaches-764-years-60999 (opened 24 December 2026)
+35. "Uzbekistan records $3,700 per capita GNI as Kazakhstan reaches $13,700, World Bank says", Daryo, 9 September 2026. https://daryo.uz/en/2026/09/09/uzbekistan-records-3700-per-capita-gni-as-kazakhstan-reaches-13700-world-bank-says/ (search only)
+36. "В Узбекистане расширяют возможности для конкуренции", UzDaily.uz, 12 September 2026. https://www.uzdaily.uz/ru/v-uzbekistane-rasshiriaiut-vozmozhnosti-dlia-konkurentsii/ (opened 24 December 2026)
+37. "Какие налоги повысят, снизят и оставят без изменений в Узбекистане в 2027 году", Gazeta.uz, 22 December 2026. https://www.gazeta.uz/ru/2026/12/22/taxes-2027/ (opened 24 December 2026)
+38. Presidential Decree PF-25 (UP-25) of 16 February 2026 on accelerating reforms in technical regulation on the basis of advanced international practice, lex.uz. https://lex.uz/ru/docs/8053042 (opened 24 December 2026)
+39. Presidential Resolution PQ-4419 (PP-4419) of 15 August 2019 on improving the conformity assessment system and developing the complex of testing laboratories (version with the amendment of 16 February 2026), lex.uz. https://lex.uz/docs/4476580 (opened 24 December 2026)
+40. Presidential Resolution PQ-135 (PP-135) of 11 April 2026 on additional measures to improve the activity of Tashkent State Agrarian University, lex.uz. https://lex.uz/ru/docs/8130297 (opened 24 December 2026)
+41. Presidential Resolution PQ-380 (PP-380) of 19 October 2026 on organising the activity of the Ministry of Education and Science, with annexes 1-4 (Uzbek text), lex.uz. https://lex.uz/ru/docs/-8547582 (opened 24 December 2026)
+42. Presidential Decree PF-213 (UP-213) of 3 October 2026 on establishing the Ministry of Education and Science (Uzbek text), lex.uz. https://lex.uz/en/docs/-8519155 (opened 24 December 2026)
+43. Presidential Decree PF-242 (UP-242) of 10 November 2026 on implementing national programmes aimed at raising human dignity (Uzbek text), lex.uz. https://lex.uz/uz/docs/-8582037 (opened 24 December 2026)
+44. Presidential Decree PF-209 (UP-209) of 29 September 2026 on improving the training of personnel in the form of dual education in higher education, lex.uz. Uzbek text: https://lex.uz/uz/docs/-8516565 ; Russian text: https://lex.uz/ru/docs/8516570 (both opened 24 December 2026)
+45. Law O'RQ-1105 (ZRU-1105) of 25 December 2025 "On the State budget of the Republic of Uzbekistan for 2026" (Uzbek text), lex.uz. https://lex.uz/uz/docs/-7949060 (opened 24 December 2026)
