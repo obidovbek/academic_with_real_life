@@ -1,0 +1,292 @@
+# Comparison and transfer: China versus Germany, and how latecomer countries built or failed to build the bridge
+
+> Stream 07 | researched 24 December 2026 | status: draft, not yet independently verified
+
+How to read this file: bracketed numbers refer to section 8. Every source there is tagged **R** (the page or PDF was read in this session) or **S** (only a search-result snippet was seen; lower confidence). A claim that rests only on an S source should be treated as unverified until re-checked. Every figure carries its year; currency conversions are the sources' own. China is treated in depth in streams 01-04, Germany in 05-06, Uzbekistan in 08-09, theory and reading in 11.
+
+## 1. Bottom line
+
+- **Both systems are business-led in spending but steered differently.** China spent 2.80% of GDP on R&D in 2025, 77.4% of it performed by firms and 8.7% by universities [1]. Germany spent 3.17% in 2024; business performed EUR 92.5 bn of EUR 137.1 bn (67.5%, my calculation) and universities EUR 24.1 bn [2]. In China the party-state sets direction and lower levels compete to amplify it [11]; Germany works through self-governing research organisations with federal and state co-funding [3].
+- **The intermediaries converge on one rule: public base money follows money earned from clients.** Fraunhofer's industrial revenue share was 31.0% in 2025 against base funding of about 30% of contract research [3]; Jiangsu's JITRI allocates fiscal support according to its institutes' market income [5]; in Brazil's EMBRAPII firms pay about half of each project [50].
+- **China buys speed at the price of waste; Germany buys stability at the price of slow transfer.** By the end of 2021 only 34% of China's 1,849 government guidance funds had made a single investment [8]. In 2026 Germany's own expert commission again named knowledge transfer a central challenge [12].
+- **Each borrowed forms, not systems.** China imported German colleges, dual training and the Fraunhofer benchmark [6][16][19]. German analysts want China's decision speed and dense supplier networks but reject its policy model as a blueprint [13][14].
+- **The latecomers that succeeded began with one applied institute that absorbed foreign technology, not with university commercialisation.** KIST (1966), ITRI (1973) and Embrapa (1973) were created by central government decision, built on returnees or heavy staff training, and needed roughly one to two decades to show results [24][32][47].
+- **People carried the technology.** ITRI aimed for about 15% staff turnover a year into firms [32]; Embrapa spent 20% of its budget on staff training in 1974-82 [47]; Korea has 391 employer-contracted university departments (2026) [30].
+- **The most frequent failure is building supply before demand.** Kazakhstan created 10 regional technoparks from 2004 and had 5 left by 2019 [66]. Korea's Daedeok science town absorbed over 30% of government R&D spending, yet four decades after its 1973 plan it had not linked its institutes to local firms [26].
+- **Foreign-partner and consortium models are fragile.** Skoltech lost MIT in February 2022 [73]; Finland ended its industry-led SHOK centres in 2015 after a critical evaluation and budget cuts [42][43]; Chile's international-centres programme closed in 2023 [53].
+- **Moving institutes between an academy, universities or a ministry does not create an industry bridge.** Uzbekistan, which kept a strong academy, spent 0.13% of GDP on R&D in 2018; Kazakhstan, which moved its academy's institutes out, spent 0.12% [44].
+- **Instrument evidence is sobering.** Technology-transfer offices lose money at 84-87% of US universities [84]; successful parks in emerging countries are exceptions [83]; innovation-voucher effects fade within a year [86]; supplier-development programmes around foreign investors have the strongest firm-level evidence [34][87].
+- **The binding precondition is firm capability.** The World Bank's *Innovation Paradox* and Keun Lee's catch-up research both find that R&D subsidies and science infrastructure achieve little where firms lack managerial and technological capability [79][80][81].
+
+## 2. China and Germany compared
+
+### 2.1 Dimension by dimension
+
+| Dimension | China | Germany |
+|---|---|---|
+| Who steers | The Communist Party holds the central planning role; provinces, cities and firms are expected to take up central targets and reinforce them with their own measures, and officials have career incentives to do so [11]. Local governments supplied 66.1% of fiscal science and technology spending in 2025 [1]. | Federal and state governments co-fund; research organisations govern themselves. Fraunhofer's base funding is split 90:10 between federation and states [3]. An independent commission (Expertenkommission Forschung und Innovation, EFI) reviews the system every year [12]. |
+| Where demand comes from | Firms perform 77.4% of R&D, but 81.5% of all R&D is experimental development and 7.21% basic research (2025) [1]. The state adds demand through megaprojects and innovation-oriented public procurement, used since 2006 at the latest [11]. A survey cited by MERICS found that innovation ideas in China come mainly from sales teams (76%) and competitor benchmarking (71%), ahead of R&D centres (55%) [10]. | Firms that already do R&D buy more of it. Fraunhofer's industrial revenue was EUR 966 m in 2025 (EUR 768 m contracts, EUR 198 m licence fees), up 11% [3]. |
+| Intermediaries | New-type R&D institutes (新型研发机构). JITRI (江苏省产业技术研究院, founded 2013) has a headquarters that does no research itself, 77 institutes and over 370 project managers (2024) [4]. Under contract research (合同科研) fiscal money follows the income institutes earn from the market; institutes' actual receipts rose from 550 m yuan (2017) to 1.52 bn yuan (2020) [5]. Research teams hold controlling stakes (团队控股) [4]. | Fraunhofer-Gesellschaft: 75 institutes [6], business volume EUR 3.6 bn, of which contract research EUR 3.2 bn (2025). About 30% is base funding; the rest is earned from industry and from public projects (EUR 1,254 m) [3]. |
+| Human bridge | Project managers recruited to assemble teams [4]; graduate students trained on firms' problems (over 7,000 since 2019 through JITRI's sister centre for the Yangtze Delta) [6]; in 2014 the education ministry announced that 600-plus local colleges would turn to applied training [23]. | Professors lead Fraunhofer institutes and their graduate students move into firms; JITRI's head names this the feature most worth copying [6]. Dual training is run with the chambers (stream 06). |
+| Finance | Government guidance funds (政府引导基金) since 2005: 1,849 by end-2021 with a combined target of 10.18 trn yuan [8]. Grant-then-equity (拨投结合): a project grant converts into shares when outside investors arrive [4][6]. A national venture guidance fund targeting 1 trn yuan began operating in December 2025 [9]. | Institutional funding plus competitive project grants and firms' own money. Federal project revenue at Fraunhofer fell 11% in 2025 [3]. |
+| Speed versus stability | Short, direct links between actors in dense clusters; China had 26 of WIPO's top 100 science and technology clusters in 2024 [10]. | Predictable rules and long-lived organisations. A 2020 study for EFI recommended reviewing German project funding for speed, pointing to China's 2014-17 funding reform [11]. |
+| Failure modes | Idle capital: 26% of guidance funds had reached target size and 34% had invested by end-2021; private money was 15% in a 2016 audit sample; eastern provinces held 52% of active funds [8]. Overcapacity and shrinking margins [10]. | Transfer gap: fewer patents than publications in four of six key technologies, falling patent filings by universities and institutes, weakness in AI and microelectronics (EFI report 2026) [12]. |
+
+### 2.2 What the table shows (facts)
+
+Chinese universities perform a much smaller share of national R&D (8.7%) than German higher education (17.6%, my calculation from [2]). China's bridge is therefore built mostly inside firms and local-government platforms, Germany's between public institutes and firms [1][2]. A 2021 Chinese analysis argued that the applied-research layer between universities and industry is what China lacks most, and judged the provincial industrial technology institutes (Shanghai 2012, Jiangsu 2013, Shandong 2019) still far behind Fraunhofer [7]. The study for EFI found the interlocking of party, government, science and industry far closer in China than in Europe [11].
+
+### 2.3 How each learned from the other
+
+**China from Germany**
+
+- *Tongji colleges.* The Chinesisch-Deutsches Hochschulkolleg (CDHK) was founded in 1998 [17] as a joint institution of the German Academic Exchange Service (DAAD) and Tongji University with Federal Foreign Office support. It offers double master's degrees with TU München, Ruhr-Universität Bochum, TU Braunschweig and TU Berlin; companies from both countries pay most of the cost of its endowed chairs; it had over 1,500 graduates by 2018 [16]. Tongji's applied-sciences college (CDHAW) awards double bachelor's degrees with a German consortium and requires a practical semester of at least three months in a company [18].
+- *Dual training.* The German chamber abroad (AHK) brought dual training to China in 2001 [20]. Its current page lists 19 partner vocational institutes, 12 partner enterprises and a 1,500 m2 academy in Taicang [19]. Taicang hosts over 560 German firms (the first arrived in 1993), and state media credit its dual-training park with over 10,000 trained people (February 2026) [21].
+- *Fraunhofer as benchmark.* JITRI's head said in October 2025 that Fraunhofer's way of training graduate students inside industry projects is worth adopting [6]. The EFI study noted that Guangdong's subsidy rules for new-type institutes recall Fraunhofer's base-funding share [11]. That JITRI's founding design was formally modelled on Fraunhofer is **[unverified]**: none of the Chinese sources read says so.
+- *Applied universities.* On 22 March 2014 the vice-minister of education announced the applied turn for 600-plus local colleges; an alliance of 35 colleges had formed in June 2013 [23]. A German Fachhochschule inspiration is often asserted but is **[unverified]**: the article read does not mention Germany. Hefei University's partnership with Lower Saxony dates from 1985 [22].
+- *Industrie 4.0.* The two economics ministries signed a memorandum on intelligent manufacturing in July 2015, the year Made in China 2025 appeared. The implementing GIZ project ran from April 2017 to August 2023 with a working group of 80 experts; the results it lists are dialogue channels and recommendations for smaller firms [15].
+
+**Germany from China**
+
+- The 2020 study for EFI drew five lessons: stronger joint European missions, legal certainty for data transfer, innovation-oriented procurement, faster project funding and more China competence. None copies Chinese governance [11].
+- MERICS (June 2025) explains *China speed* by shorter, more direct links between actors in the industrial ecosystem and lists the costs: inefficient allocation and overcapacity [10].
+- In 2026 two China scholars argued that the speed comes from fast communication, pragmatic decisions, fluid supplier relations and tolerance of risk, not from long working hours [13]. The ifo Institute (September 2025) called China's past innovation policy "keine geeignete Blaupause" (no suitable blueprint) for Germany and argued for mission-oriented support [14]. EFI's 2026 report recommends making transfer a core task of universities, with protected transfer time [12].
+
+## 3. Latecomer cases
+
+### South Korea
+KIST was agreed in a Korea-US presidential statement on 18 May 1965 and founded on 10 February 1966 [24]. Battelle designed it as a contract-research institute and its first researchers were repatriated Koreans [25]. Daedeok Science Town (master plan December 1973) held 1,266 organisations by 2010, but a 2012 study concluded that it had not connected its institutes to local firms [26]. University programmes came much later: LINC 3.0 (2022-27; 135 institutions; about 0.4 trn won in 2022) [27], folded in 2025 into the regionally devolved RISE scheme of about 2 trn won [29]. A 2025 study found no significant effect of LINC 3.0 on graduate employment [28]. Contract departments (계약학과), in which an employer commissions a degree programme, numbered 391 with 14,379 students in 2026 [30]. The OECD notes that most academia-industry collaboration involves subsidised small firms [31]. Time to results: about two decades from KIST to large firms' own laboratories (my reading).
+
+### Taiwan
+ITRI was formed in 1973 from three laboratories with NT$210 m and 400 staff. It licensed mature chip technology from RCA in the mid-1970s for about US$10 m, reached a 70% yield in its 1977 demonstration plant against RCA's 50%, spun out UMC in 1980 and TSMC in 1987 [32]. More than 30 engineers trained at RCA; Philips took 27.5% of TSMC [33]. ITRI aimed for about 15% annual staff turnover; about 85% of leavers joined Taiwanese firms, and by the late 1990s some 40% of managers in Hsinchu science park firms were ITRI alumni [32]. It worked because the technology was proven and licensed, a pilot plant demonstrated it, and people and firms were deliberately pushed out. Time: 14 years to TSMC.
+
+### Singapore
+The state brokered between multinationals and local firms. An evaluation of the Local Industry Upgrading Programme found supplier productivity up 17% by the mid-1990s; by 1999 it covered 670 vendors and 30 multinationals [34]. T-Up (since 2003) seconds public researchers into local firms; a ministry article (2025) reports 65.4% higher R&D spending and 44.3% higher revenue than a control group, without showing the method on the page read [35]. Work-study programmes reached about 16,000 people and 4,000 firms in 2015-25 [36]. The 2026-30 research plan is S$37 bn, about 1% of GDP [37]. Cost and administrative capacity are far above what most latecomers can match.
+
+### Israel
+Yozma (1993-97) used US$100 m of public money: US$80 m as minority stakes (US$8 m each, at most 40% of a fund) in ten private funds and US$20 m invested directly. Partners could buy out the state within five years at cost; about US$150 m of additional capital followed; privatisation was completed in 1998. An earlier guarantee scheme (Inbal) failed. Preconditions were R&D grants since 1969, engineers released by the defence industry and Soviet immigration [38]. MAGNET funds pre-competitive consortia with grants of up to 66% [39]. University commercialisation companies earned NIS 1,834 m in 2009, 92.1% of it from life sciences [40], and less later (NIS 1.36 bn in 2016) [41]: licence income rests on a few drugs.
+
+### Finland
+Six SHOK centres (launched 2006-08) were private companies owned by firms, universities and institutes. The agency Tekes paid about 60% and firms 40%: EUR 343 m of Tekes money in 2008-September 2012 and EUR 88 m in 2014 [42][43]. The 2013 evaluation found contradictory objectives, a pull toward incumbents' short-term interests and weak internationalisation [42]. In 2015 the government cut EUR 130 m from Tekes' annual budget and ended SHOK funding; two of the six continued as clusters [43].
+
+### Estonia
+Estonia was a radical reformer: in the early 1990s the academy became a learned society and institutes joined universities [44], after a Swedish evaluation completed in 1992 criticised the academy's poor cooperation with universities [45]. Over 80% of indexed publications now have a university author [44]. The merger did not settle the industry link: the state founded an applied research centre at Metrosert only in 2023 and added EUR 11 m of capital in April 2025 [46].
+
+### Brazil
+Embrapa (1973, created by the military government) spent 20% of its budget on staff training in 1974-82, has 2,051 researchers (90% with doctorates) in 43 centres, and is credited with opening the Cerrado, now about 60% of Brazilian farm output; agribusiness exports were US$164.4 bn in 2024 [47]. EMBRAPII (2013) co-funds firm projects in accredited research units: 700 new projects in 2025 [49]; 4,160 projects with 2,838 firms worth R$8.40 bn by March 2026, financed 50.0% by firms, 34.5% by EMBRAPII and 15.5% by the units [50] **[unverified]**: these cumulative figures were seen only in a search snippet of a Senate presentation. Its first broad evaluation (179 firms) found that 68.2% of projects produced innovations, yet Brazil ranked 75th of 133 countries for university-industry collaboration in 2024 [48]. SENAI's innovation institutes, built with Fraunhofer IPK from 2012, numbered 26 by 2024; IPK's own 2025 study credits them with 0.66% of GDP, a self-assessment [51].
+
+### Chile
+Fundación Chile (1976), a non-profit created by the government and ITT, is best known for demonstrating salmon farming [52]; its finances and export effects were not confirmed here. The international centres of excellence programme (2009-2023) paid foreign institutes to set up in Chile; Fraunhofer Chile (October 2010) was the first [54]. Executed spending fell from 7.5 bn pesos (2019) to 2.8 bn (2021, in 2022 pesos), the state monitor recorded a worse result indicator for 2021, and the programme ended in 2023 [53]. Fraunhofer Chile still operates [54].
+
+### Malaysia
+Hewlett-Packard, Intel and Motorola created the Penang Skills Development Centre with the state development corporation in 1989; 24 electronics investors donated equipment and lent executives as teachers. Penang now has over 250 branch plants and more than 250,000 workers [34]. On research the result is weaker: the World Bank found little progress in commercialisation by public research organisations, careers still tied to publications, and R&D peaking at 1.44% of GDP in 2016 [55]. The industry-led R&D body CREST (2012) reports inconsistent totals on its own pages (191 or 161 projects) [56].
+
+### Vietnam
+Large firms built their own bridges. FPT Corporation founded FPT University in 2006; it has about 50,000 students and a compulsory internship (sponsored source) [59]. Viettel, the military-owned operator, planned over 2,000 Open RAN 5G stations of its own design for 2025 [60]. Politburo Resolution 57 (22 December 2024) targets R&D of 2% of GDP and 12 researchers per 10,000 people by 2030 [57], from a base reported between 0.4% and 0.67% of GDP [58]. No evaluation exists yet.
+
+### India
+IIT Madras Research Park makes tenancy conditional on joint work with the institute, counted in collaboration credits; credits worth US$34 m had accrued by fiscal year 2025 [61]. Its incubator reports 511 start-ups (December 2025) [62]. It remains a single-institute exception.
+
+### Türkiye
+Law 4691 (adopted 26 June 2001) created technology development zones with tax exemptions [63]. At end-2025 there were 113 declared zones, 95 active, with 12,408 firms (115 declared and 97 active by September 2026), and R&D tax incentives exceeded 169 bn lira in 2025 [64]. A separate scheme (SAYP), started at Middle East Technical University with the defence procurement agency's support, turns graduate theses into defence-industry projects [65]. Rigorous impact evaluations of the zones were not found.
+
+### Kazakhstan
+Of 10 regional technoparks created with state funds from 2004, 5 remained by 2019, mainly because of low efficiency [66]. World Bank-supported grant programmes did better by the Bank's own account: 30% of projects in the first (2008-15) reached commercialisation, and teams in its successor were under 2% of the country's researchers but filed 25% of its international patent applications in 2020 [67]. Nazarbayev University is 97% budget-funded; the state audit of December 2024 cited insufficient commercialisation and 73 bn tenge of ineffective planning [68], and until 2023 it received about 60 bn tenge a year, reportedly one-third of the state higher-education budget [69]. Astana Hub's tax regime produced IT-service exports of US$633 m in 2025, of a national US$1.142 bn [70]. In March 2025 the old public academy dissolved itself in favour of a state academy under the President [71]; in April 2025 the President said science had been neglected and the number of scientists had fallen threefold [72].
+
+### Russia
+Skoltech, the university of the Skolkovo project, was built on a partnership that MIT ended on 26 February 2022. Of 51 foreign staff 37 left; international agreements fell from 54 (2021) to 31 (April 2026), 17 of them with Chinese universities and none Western; in March 2026 the state development bank took over with a strategy centred on technological sovereignty [73]. The 2013 academy reform (Law 253-FZ) moved institutes to a federal agency [74].
+
+### Georgia
+Decrees of 2010 moved institutes into universities; by 2015 about 80% sat under state universities [75]. R&D was 0.30% of GDP in 2018 [44]. The World Bank's GENIE project (2016-23; loan of US$40 m, snippet-level) financed 138 start-ups, mobilised US$105 m of private investment and created 2,127 jobs; its stated lesson is that matching grants would not have lasted without mentoring and acceleration [76].
+
+### Azerbaijan
+A decree of 28 July 2022 created a Ministry of Science and Education and transferred the academy's institutes to it [77]: a ministerial rather than university solution. No evaluation was found.
+
+### Kyrgyzstan
+The academy was retained [44]. The High Technology Park, a tax regime rather than a site, had 463 resident firms in 2025 with revenue of 17.1 bn som (US$195.4 m, up 50%), 95.3% of it exported, and about 3,000 jobs [78]. It shows that IT-service exports can grow without any link to research.
+
+## 4. The post-Soviet legacy problem and how different countries handled it
+
+**The legacy (facts).** The Soviet model placed research in academy and branch institutes and teaching in universities. A comparative study of the successor states [44] distinguishes two paths:
+
+- *Radical reformers:* Estonia, Latvia and Lithuania in the early 1990s (each after a Nordic evaluation), Georgia and Kazakhstan in the 2000s. Academies became learned societies; institutes joined universities or became independent.
+- *Academy retainers:* Armenia, Azerbaijan, Belarus, Kyrgyzstan, Moldova, Russia, Tajikistan, Turkmenistan, Ukraine and Uzbekistan.
+
+**Measured outcomes [44].** More than 80% of indexed publications have a university-based author in Georgia, Kazakhstan and the Baltic states, against 40-50% in Uzbekistan, Moldova, Azerbaijan and Tajikistan and 36% in Armenia. Money did not follow structure: R&D in 2018 was 0.13% of GDP in Uzbekistan (PPP$9 per person), 0.12% in Kazakhstan, 0.11% in Kyrgyzstan, 0.10% in Tajikistan, 0.30% in Georgia, 0.99% in Russia and 1.43% in Estonia. The authors add that in Kazakhstan the university share of R&D spending stayed small, doctoral training was left unsettled, and dividing scarce funds between two sectors risks mediocrity in both.
+
+**Four ways of handling it**
+
+| Approach | Example | What followed |
+|---|---|---|
+| Merge into universities and fund | Estonia | National R&D of 1.43% of GDP (2018) [44]; an applied research centre still had to be added in 2023 [46] |
+| Merge with little money | Georgia, Kazakhstan | Formal integration at 0.12-0.30% of GDP [44]; Kazakhstan rebuilt a state academy in 2022-25 [71][72] |
+| Transfer to a ministry or agency | Russia 2013 [74], Azerbaijan 2022 [77] | Administrative control changed; no evidence of a new industry link |
+| Retain the academy | Uzbekistan, Kyrgyzstan and others [44] | Research and teaching stay apart; in Kyrgyzstan export growth came from a tax regime outside science [78] |
+
+**Interpretation.** Where institutes sit is second-order. No post-Soviet case reviewed here built an industry bridge by reorganising the academy. The visible successes (Astana Hub, the Kyrgyz park, Georgian start-up grants) bypassed the research system, and the one programme shown to raise research commercialisation, Kazakhstan's World Bank-backed grants, did so by funding selected teams through an independent international board [67].
+
+## 5. Cross-cutting evidence
+
+- **Capabilities before R&D.** Cirera and Maloney (World Bank, 2017) ask why poor countries invest so little in innovation when the returns to catch-up should be high; their answer is missing complements, above all firm management and technological capability [79]. Maloney's summary: R&D subsidies and tax breaks do not bite without capabilities, and more instruments are not better. The *capabilities escalator* runs from market reforms through management and technology extension to science parks, R&D centres and university links last, and policy complexity should match government capability. A consulting experiment in Indian textile plants raised productivity by 11% [80].
+- **Catch-up sequencing.** Keun Lee names the latecomer's problem *capability failure* rather than market failure: subsidies do nothing where firms cannot do R&D. His sequence is to assimilate foreign technology through licensing, foreign investment and public research institutes; to move to co-development and public-private consortia once firms have laboratories; and to attempt leapfrogging last [81]. Three *detours* mark the successes: imitation under utility-model protection, joining global value chains before raising domestic value added, and entering short-cycle technologies before long-cycle ones [82].
+- **Science and technology parks.** A review across emerging regions concludes that successes are the exception and that most parks fall short of their promises [83]. Kazakhstan and Daedeok fit the pattern [66][26].
+- **Technology-transfer offices.** Of 155 US universities reporting in 2012, 130 did not cover their office's staff and patent costs; over twenty years 87% failed to break even on average; the top 5% took half of all licensing income [84]. Israel's high income was 92.1% life sciences [40].
+- **Matching grants.** World Bank matching-grant schemes spanned over 60 projects and US$1.2 bn, yet seven attempted randomised evaluations in Africa all failed because of delays, politics and low take-up; in one, 377 invited firms yielded 18 sign-ups [85]. Georgia's results depended on bundled support [76].
+- **Innovation vouchers.** A randomised trial of 150 vouchers of GBP 4,000 in Manchester made firms at least 84% more likely to start a new collaboration and raised innovation and sales after six months; after twelve months the differences had disappeared [86].
+- **Supplier development around foreign investors.** The Czech pilot (2000-02) trained 45 suppliers for about a dozen multinationals and produced US$46 m of new contracts; sales rose for about a third of participants [34]. In Costa Rica, firms that began supplying a multinational had 26% more employees, 20% higher sales to other buyers and 6-9% higher productivity four years later (2019 working-paper figures) [87].
+- **Diaspora.** Saxenian's *brain circulation* describes returnees linking Hsinchu to Silicon Valley [88]. Kuznetsov's World Bank volume treats diaspora members as the link between home-country insiders and foreign know-how and capital [89]. KIST, ITRI and Yozma all drew on people trained abroad [25][32][38].
+- **Pockets of effectiveness.** Research on high-performing agencies in weak states finds that performance is political: rulers build such agencies through alliances with senior officials, and support can be withdrawn when political survival is at stake [90].
+- **Smart specialisation.** A study of European regional strategies found too many priorities, weak connection to regional economies and imitation of neighbours, worst where the quality of government is lowest [91].
+
+## 6. Synthesis for a country like Uzbekistan
+
+*Everything in this section is interpretation. Uzbekistan's current facts belong to streams 08 and 09; the only Uzbek data used here are from [44], plus the working picture given to this stream (strong state-enterprise role, fast growth in enrolment, large Chinese investment), which stream 08 must confirm.*
+
+### 6.1 Checklist of preconditions
+
+1. **Firms able to specify and absorb a technical project.** Without them grants, parks and institutes have no customer [79][80][81]. Test: can the ten largest industrial enterprises each name an engineering problem they would pay to have solved?
+2. **A paying demand side.** Every durable intermediary earns a large share from clients: Fraunhofer 31% [3], EMBRAPII projects 50% [50], JITRI's market-linked budget [5]. In a state-enterprise economy the equivalent is an obligation on state firms to buy applied R&D, plus procurement, as in China [11].
+3. **One protected, professionally staffed organisation** rather than many weak ones [90]. KIST, ITRI and Embrapa each had a single mandate [24][32][47].
+4. **A people pipeline before buildings:** foreign-trained staff, training budgets and planned mobility into firms [32][47].
+5. **Stable money for a decade or more.** SHOK lasted about eight years and Chile's centres fourteen [43][53]; ITRI needed fourteen to reach TSMC [32].
+6. **A research base large enough to supply projects.** At 0.13% of GDP (2018) [44] the constraint is volume before structure.
+
+### 6.2 Interventions ordered from cheapest to most demanding
+
+1. Employer-commissioned programmes and compulsory industry semesters (Korean contract departments, CDHAW, FPT University) [30][18][59]: mostly regulation.
+2. Industry-governed skills centres around existing foreign and state plants (Penang, Taicang) [34][21].
+3. Supplier-development programmes tied to foreign investors [34][87].
+4. Management and technology extension, and secondment of researchers into firms (T-Up) [80][35].
+5. Small vouchers and matching grants with coaching, expecting temporary effects [86][85][76].
+6. Competitive applied-research grants for selected teams, chosen by an independent international board (Kazakhstan) [67].
+7. Co-funded units inside the best existing institutes or universities on a shared-cost rule (EMBRAPII) [50][48].
+8. A sector institute of the ITRI or Embrapa type that licenses foreign technology and runs pilot plants [32][47].
+9. Venture co-investment of the Yozma type, only once a flow of investable firms exists [38][8].
+10. Parks, technology-transfer offices with income targets, and guidance funds: last, if at all [83][84][8].
+
+### 6.3 Suggested sequence
+
+- **Years 1-2:** steps 1-4, together with a measurement of firm capability. These need rules and people rather than capital, and they create the demand that later steps depend on [80].
+- **Years 2-5:** steps 5-7 in two or three sectors where firms already export or supply foreign investors; keep priorities few [91]; use diaspora and foreign-trained researchers as project leaders [89].
+- **Years 5-10:** step 8 in one sector with proven demand, starting from mature licensed technology [81][82]; step 9 afterwards.
+- **In parallel:** settle the academy-university question through funding and doctoral training rather than transfers of ownership [44].
+
+### 6.4 Most common mistakes
+
+- Building parks and zones first (Kazakhstan, Daedeok) [66][26].
+- Expecting universities to earn money from patents [84].
+- Supplying capital without projects: two-thirds of Chinese guidance funds had not invested by 2021 [8].
+- Copying an organisation without its funding rule and its customers; Chinese commentators say this of their own Fraunhofer-style institutes [7].
+- Reorganising the academy instead of funding research [44][72].
+- Depending on one foreign partner or one political sponsor [73][90].
+- Letting incumbents set a consortium's agenda [42].
+- Counting a tax-driven IT cluster as a science-industry bridge [70][78].
+- Importing China's speed without its conditions: dense supplier clusters, a very large home market and local governments that fund two-thirds of public science spending [10][1].
+
+## 7. Open questions
+
+- National number and performance distribution of China's new-type R&D institutes: only provincial figures were found.
+- Whether JITRI's design drew formally on Fraunhofer, and what share of JITRI institutes is financially self-sustaining.
+- Independent impact evaluations of Turkish technology zones, Astana Hub (beyond export totals) and Vietnam's firm-owned universities.
+- Results of Nazarbayev University per unit of public money, compared with ordinary Kazakh universities.
+- Evidence on supplier development around Chinese investors specifically; the rigorous studies concern Western and Japanese multinationals.
+- How state-owned enterprises have been turned into paying R&D customers anywhere outside China.
+- Current R&D intensity in Central Asia: [44] uses 2018 data.
+- Fundación Chile's funding and the size of its effect on salmon exports.
+- First evaluations of Korea's RISE scheme and of Kazakhstan's 2025 science reforms.
+
+## 8. Sources
+
+Tags: **R** = read in this session; **S** = search-result snippet only. Where the exact title was not captured, a description is given in square brackets.
+
+1. National Bureau of Statistics, Ministry of Science and Technology, Ministry of Finance (China), 2025年全国科技经费投入统计公报, 16 Oct 2026. https://www.stats.gov.cn/zwfwck/sjfb/202610/t20261016_1965512.html (R)
+2. Statistisches Bundesamt (Destatis), Pressemitteilung Nr. 107 [R&D expenditure 2024], 27 Mar 2026. https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_107_218.html (R)
+3. Fraunhofer-Gesellschaft, [Finances: facts and figures for 2025], 2026. https://www.fraunhofer.de/en/about-fraunhofer/profile-structure/facts-and-figures/finances.html (R)
+4. 科技日报 (Science and Technology Daily), [report on JITRI's reform mechanisms], 14 Mar 2024. https://www.stdaily.com/web/gdxw/2024-03/14/content_1954312.html (R)
+5. 人民政协网, [report on JITRI's contract-research model], 23 Jun 2021. https://www.rmzxw.com.cn/c/2021-06-23/2887765.shtml (R)
+6. 解放日报 via 网易, 长三角国创中心主任刘庆专访：推动科技与产业深度融合，探索人才培养新模式, 9 Oct 2025. https://www.163.com/dy/article/KBDIL29M05568W0A.html (R)
+7. 李平、丁威旭, 中国需要什么样的"产学研"体系？, 虎嗅, 14 Oct 2021. https://www.huxiu.com/article/463821.html (R)
+8. Wei, Ang and Jia, The Promise and Pitfalls of Government Guidance Funds in China, The China Quarterly 256, 2023, pp. 939-959. https://www.cambridge.org/core/product/9211F2954E797A29E82B540DA6D9A714/core-reader (R)
+9. Yicai Global, [China launches CNY 1 trillion venture capital guidance fund], Dec 2025. https://www.yicaiglobal.com/news/china-launches-cny1-trillion-venture-capital-guidance-fund-to-back-hard-technology (S)
+10. Groenewegen-Lau and Gunter, The trade-offs of innovating in China in times of global technology rivalry, MERICS Report, June 2025. https://merics.org/sites/default/files/2025-06/MERICS%20Innovation%20Report_250619_WEB_1.pdf (R)
+11. Heinrichs et al., Vergleich der Innovationssysteme China und Deutschland, Studien zum deutschen Innovationssystem Nr. 9-2020, DLR Projektträger for EFI, Feb 2020. https://www.e-fi.de/fileadmin/Assets/Studien/2020/StuDIS_09_2020.pdf (R)
+12. Das Parlament, Wissenstransfer bleibt zentrale Herausforderung, 5 Mar 2026. https://www.das-parlament.de/wirtschaft/technologie/wissenstransfer-bleibt-zentrale-herausforderung (R)
+13. Kirsch and Mühlhahn, Was Deutschland von "China Speed" lernen kann, diplo.news, 2026. https://www.diplo.news/en/articles/was-deutschland-von-china-speed-lernen-kann (R)
+14. Weckbrodt, Ifo für neue Innovationspolitik: weg von Großprojekten, hin zu Missionen, Oiger, 16 Sep 2025. https://oiger.de/2025/09/16/ifo-fuer-neue-innovationspolitik-weg-von-grossprojekten-hin-zu-missionen/195248 (R)
+15. GIZ, Sino-German Industry 4.0 Cooperation [project page]. https://www.giz.de/en/projects/sino-german-industry-4-0-cooperation (R)
+16. deutschland.de, 20 Jahre Chinesisch-Deutsches Hochschulkolleg, 15 May 2018. https://www.deutschland.de/de/topic/wissen/20-jahre-chinesisch-deutsches-hochschulkolleg (R)
+17. DAAD, press release, 20 Jahre Chinesisch-Deutsches Hochschulkolleg, 2018. https://www2.daad.de/presse/pressemitteilungen/de/62620-0-jahre-chinesisch-deutsches-hochschulkolleg/ (S; redirected when fetched)
+18. Technische Hochschule Mannheim, Chinesisch-Deutsche Hochschule für Angewandte Wissenschaften (CDHAW). https://www.wing.hs-mannheim.de/en/internationales/global-partners/chinesisch-deutsche-hochschule-fuer-angewandte-wissenschaften-cdhaw-3.html (R)
+19. AHK Greater China, [Vocational Education and Training page]. https://china.ahk.de/en/market-expansion/vocational-education-training (R)
+20. AHK Greater China, [news item: German dual system lands in Taicang], 2024. https://china.ahk.de/en/news/vocational-education-training-german-dual-system-lands-in-taicang-to-train-high-quality-skilled-talents (S)
+21. Xinhua via People's Daily Online, Small city in E China gathers over 560 German enterprises with new investment heights, 26 Feb 2026. https://en.people.cn/n3/2026/0226/c90000-20428324.html (R)
+22. 中国日报网, 相约安徽・交辉世界 双向赋能・校城共生, 1 Dec 2026. https://cn.chinadaily.com.cn/a/202612/01/WS6b0e8cc9e4b0e14252fceb65.html (S)
+23. 张惠娟, 人民政协报, [article on the applied turn of local colleges], 23 Apr 2014. https://www.rmzxw.com.cn/c/2014-04-23/318819.shtml (R)
+24. Korea Institute of Science and Technology, History. https://kist.re.kr/eng/aboutus/history.do (R)
+25. 전자신문 (etnews), [article on KIST's founding and Battelle], 17 Jun 1999. https://www.etnews.com/199906170089 (S)
+26. Kim and An, A Comparison of Daedeok Innopolis Cluster with the San Diego Biotechnology Cluster, World Technopolis Review 1, 2012, pp. 118-128. https://koreascience.kr/article/JAKO201235540449722.pdf (R)
+27. 대학저널 (dhnews), [article on LINC 3.0 selection and budget], 2022. https://dhnews.co.kr/news/view/179524199689410 (S)
+28. Kyobo Scholar, [2025 study of LINC 3.0 effects on graduate employment]. https://scholar.kyobobook.co.kr/article/detail/4010071797831 (S)
+29. Korea JoongAng Daily, Seoul universities form committees to drive RISE projects, 10 Feb 2025. https://www.koreajoongangdaily.com/news/2025-02-10/national/kcampus/Seoul-universities-form-committees-to-drive-RISE-projects/2238994 (S)
+30. 헤럴드경제 (Herald Economy), [article on contract departments 2026], 28 Jun 2026. https://www.heraldk.com/article/2026062823450081698 (R)
+31. OECD, OECD Reviews of Innovation Policy: Korea 2023. https://www.oecd.org/en/publications/oecd-reviews-of-innovation-policy-korea-2023_bdcf9685-en/full-report.html (S)
+32. Tadepalli, The Institute Behind Taiwan's Chip Dominance, Asterisk, issue 13, March 2026. https://asteriskmag.com/issues/13/the-institute-behind-taiwan-s-chip-dominance (R)
+33. Taiwan Insight, A short history of semiconductor technology in Taiwan during the 1970s and the 1980s, 10 May 2024. https://taiwaninsight.org/2024/05/10/a-short-history-of-semiconductor-technology-in-taiwan-during-the-1970s-and-the-1980s/ (R)
+34. Sabha, Liu and Douw, Investment Linkages and Incentives: Promoting Technology Transfer and Productivity Spillovers from Foreign Direct Investment, World Bank, 2020. https://documents1.worldbank.org/curated/en/354781589316916550/pdf/Investment-Linkages-and-Incentives-Promoting-Technology-Transfer-and-Productivity-Spillovers-from-Foreign-Direct-Investment-FDI.pdf (R)
+35. Ministry of Trade and Industry Singapore, Impact Evaluation of A*STAR's Technology for Enterprise Capability Upgrading (T-Up) Programme, 14 Feb 2025. https://www.meti.gov.sg/resources/economic-survey-of-singapore/economic-survey-of-singapore-and-feature-articles/impact-evaluation-of-a-star-s-technology-for-enterprise-capability-upgrading--t-up--programme (R)
+36. SkillsFuture Singapore, Work-Study Fair 2025 celebrates 10 years of SkillsFuture Work-Study Programmes, 2025. https://www.ssg.gov.sg/newsroom/work-study-fair-2025-celebrates-10-years-of-skillsfuture-work-study-programmes/ (S; page not found when fetched)
+37. Singapore Economic Development Board, Singapore invests S$37 billion in RIE2030 research plan, Dec 2025. https://www.edb.gov.sg/en/news-and-insights/insights/singapore-invests-s37-billion-in-rie2030-research-plan-semiconductors-ageing-among-focus-areas (S)
+38. Avnimelech and Teubal, Creating venture capital industries that co-evolve with high tech: Insights from an extended industry life cycle perspective of the Israeli experience, Research Policy 35, 2006, pp. 1477-1498. https://myweb.rollins.edu/tlairson/pek/ventcapcoev.pdf (R)
+39. Israel Innovation Authority, MAGNET Consortiums. https://innovationisrael.org.il/en/programs/magnet-consortiums/ (S)
+40. Hayadan, [report on the Central Bureau of Statistics survey of university commercialisation companies], 2 Feb 2012. https://hayadan.com/survey-of-commercialization-companies-by-the-research-universities-020212 (R)
+41. Globes, [article on falling university commercialisation income]. https://en.globes.co.il/en/article-1001299678 (S)
+42. Lähteenmäki-Smith et al., "Licence to SHOK?" External Evaluation of the Strategic Centres for Science, Technology and Innovation, Publications of the Ministry of Employment and the Economy, Innovation 1/2013. https://repository.fteval.at/id/eprint/102/1/Licence%20to%20SHOK.pdf (R)
+43. Halme et al., Case study on the policy mix for science-industry knowledge transfer in Finland: Contribution to the OECD TIP Knowledge Transfer and Policies project, undated (about 2018-19). https://stip.oecd.org/assets/TKKT/CaseStudies/2.pdf (R)
+44. Chankseliani, Fedyukin and Froumin, Building Research Capacity at Universities: Imagining, Strategizing, and Ordering, book chapter, Palgrave Macmillan, 2022. https://ora.ox.ac.uk/objects/uuid:20874536-f8cd-47ef-aa14-5c714fe570d1/files/rbr86b423c (R)
+45. Estonian Academy of Sciences, History. https://www.akadeemia.ee/en/academy/history/ (R)
+46. Ministry of Economic Affairs and Communications (Estonia), Government decision launches drones, hydrogen and autonomous vehicles applied research center, 2025. https://mkm.ee/en/news/government-decision-launches-drones-hydrogen-and-autonomous-vehicles-applied-research-center (S)
+47. SOAS Development Leadership Dialogue, Embrapa's Tropical Revolution: How State-Led Agricultural Research and Innovation Helped Brazil Become an Agricultural Superpower, 2025. https://www.soas.ac.uk/sites/default/files/2025-07/SOAS%20DLD%20Embrapa%20case%20study.pdf (R)
+48. Falcini et al., The Role of Commitments to Get There: A Pathway for Fostering Collaborative Technological Innovation, Journal of Technology Management and Innovation 20(4), 2025. https://www.jotmi.org/index.php/GT/article/download/4841/1645/11952 (R)
+49. TI Inside, Embrapii closes 2025 with 700 new contracts, 19 Dec 2025. https://www.tiinside.com.br/en/19/12/2025/Embrapii-closes-2025-with-700-new-contracts./ (S)
+50. Senado Federal (Brazil), [EMBRAPII presentation with cumulative results to March 2026]. https://legis.senado.leg.br/sdleg-getter/documento/download/344e09f4-372e-4d12-98fc-69167591e4ae (S)
+51. Fraunhofer IPK, [SENAI macro impact study page], 2025. https://www.ipk.fraunhofer.de/en/media/studies/senai-macro-impact-study.html (R)
+52. Wikipedia, Fundación Chile. https://en.wikipedia.org/wiki/Fundaci%C3%B3n_Chile (R; weak source)
+53. Dirección de Presupuestos (Chile), Monitoreo y Seguimiento Oferta Pública 2021: Centros de Excelencia Internacional para la Competitividad. https://www.dipres.gob.cl/597/articles-275602_doc_pdf.pdf (R)
+54. Fraunhofer-Gesellschaft, [Fraunhofer Chile page]. https://www.fraunhofer.de/en/institutes/international/north-southamerica/fraunhofer-chile.html (R)
+55. World Bank, Assessing the Effectiveness of Public Research Institutions in Fostering Knowledge Linkages and Transferring Technology in Malaysia, 28 May 2021. https://www.worldbank.org/en/country/malaysia/publication/assessing-the-effectiveness-of-public-research-institutions-in-fostering-knowledge-linkages-and-transferring-technology- (R)
+56. CREST Malaysia, About us; Research and Development. https://crest.my/about-us/ and https://crest.my/research-development (S)
+57. Nhan Dan, Politburo Resolution No. 57-NQ/TW dated December 22, 2024 [special page]. https://en.nhandan.vn/special/politburo-resolution-no-57-nq-tw-dated-december-22-2024-on-breakthroughs-in-the-development-of-science-technology-innovation-and-national-digital-transformation/index.html (R)
+58. VietNamNet, Vietnam bets big on R&D for tech-driven future. https://vietnamnet.vn/en/vietnam-bets-big-on-r-d-for-tech-driven-future-2424154.html ; VnEconomy, 29 Dec 2024. https://en.vneconomy.vn/politburos-resolution-on-science-and-technology-innovation-and-digital-transformation.htm (S)
+59. Nikkei Asia partner content, [profile of FPT University], 2026. https://ps.asia.nikkei.com/ssss_hanoi_review/p5.html (R; sponsored)
+60. VietnamPlus, Viettel to deploy over 2,000 5G Open RAN stations in 2025. https://en.vietnamplus.vn/viettel-to-deploy-over-2000-5g-open-ran-stations-in-2025-post324653.vnp (S)
+61. IIT Madras Research Park, R&D collaboration. https://respark.iitm.ac.in/R&D-collaboration (R)
+62. IIT Madras, IIT Madras Incubation Cell crosses 500 startup milestone, Dec 2025. https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-incubation-cell-crosses-500-startup-milestone (S)
+63. WIPO Lex, Türkiye, Law No. 4691 on Technology Development Zones. https://www.wipo.int/wipolex/en/text/499235 (S)
+64. Dünya, Ar-Ge teşviklerinde büyük artış: 169 milyar TL'yi aştı, 2026. https://www.dunya.com/ekonomik-veriler/ar-ge-tesviklerinde-buyuk-artis-169-milyar-tlyi-asti-haberi-838709 ; Anadolu Ajansı via Foreks, Türkiye'nin teknoloji üretimine teknoparklardan tam destek, Oct 2026. https://www.foreks.com/haber/detay/6addf198422c786f3f7a9822/AA/tr/turkiye-nin-teknoloji-uretimine-teknoparklardan-tam-destek-25-10-26/ (S; which of several snippets carried each figure was not recorded)
+65. Middle East Technical University, [SAYP programme page]. https://ak.metu.edu.tr/en/node/13 (S)
+66. Satpayeva, [article on Kazakhstan's technoparks], Bulletin of Karaganda University, Economy series, 4(96), 2019. https://bbr.buketov.edu.kz/index.php/economy-vestnik/article/download/296/266/513 (R; English abstract only)
+67. World Bank, [feature: modernising Kazakhstan's innovation ecosystem through technology commercialisation], 4 Sep 2023. https://www.worldbank.org/en/news/feature/2023/09/04/modernizing-kazakhstan-s-innovation-ecosystem-through-technology-commercialization (R)
+68. Orda.kz, Financial Irregularities and Total Budget Dependence: SAC Inspected Nazarbayev University, 11 Dec 2024. https://en.orda.kz/financial-irregularities-and-total-budget-dependence-sac-inspected-nazarbayev-university-4109/ (R)
+69. Vlast.kz, The myths about Nazarbayev University and budget spending, 2024. https://vlast.kz/english/59380-the-myths-about-nazarbayev-university-and-budget-spending.html (S)
+70. Ministry of Artificial Intelligence and Digital Development (Kazakhstan), Kazakhstan Becomes a Net Technology Exporter: IT Service Exports Exceed $1.1 Billion in 2025, 10 Apr 2026. https://www.gov.kz/memleket/entities/maidd/press/news/details/1198462?lang=en (R)
+71. Orda.kz, Kazakhstan's Academy of Sciences votes to dissolve, paving way for unified national body, 28 Mar 2025. https://en.orda.kz/kazakhstans-academy-of-sciences-votes-to-dissolve-paving-way-for-unified-national-body-5694/ (R)
+72. Orda.kz, Toqayev acknowledges setbacks in science, highlights reforms, 10 Apr 2025. https://en.orda.kz/toqayev-acknowledges-setbacks-in-science-highlights-reforms-5908/ (R)
+73. T-invariant, From boutique research institute to science strike force: how Igor Shuvalov is relaunching Skoltech, April 2026. https://t-invariant.org/2026/04/from-boutique-research-institute-to-science-strike-force-how-igor-shuvalov-is-relaunching-skoltech/ (R)
+74. Gazeta.ru, [article on the Russian Academy of Sciences reform], 30 Oct 2014. https://www.gazeta.ru/science/2014/10/30_a_6283029.shtml (S)
+75. Shota Rustaveli National Science Foundation, [keynote presentation on Georgia's science system], 12 Mar 2015. https://old.rustaveli.org.ge/upload/editor/file/2015%20weli/Elsevier(prezentaciebi)/20150312_GeorgiaSDF_keyNote_Georgia.pdf (S)
+76. World Bank, [results brief: advancing innovation in Georgia], 6 Nov 2025. https://www.worldbank.org/en/results/2025/11/06/advancing-innovation-in-georgia-through-job-creation-and-women-s-empowerment (R)
+77. Turan, Institutes of ANAS are transferred to the newly created Ministry of Science and Education, 28 Jul 2022. https://turan.az/en/politics/institutes-of-anas-are-transferred-to-the-newly-created-ministry-of-science-and-education (R; text partly paywalled)
+78. Kabar, High-Tech Park residents' revenue reaches 17 bln soms in 2025, 11 Feb 2026. https://en.kabar.kg/news/high-tech-park-residents-revenue-reaches-17-bln-soms-in-2025/ (R)
+79. Cirera and Maloney, The Innovation Paradox: Developing-Country Capabilities and the Unrealized Promise of Technological Catch-Up, World Bank, 2017 [abstract page]. https://econpapers.repec.org/RePEc:wbk:wbpubs:28341 (R)
+80. Cirera and Maloney, The Innovation Paradox [slides, Harvard Kennedy School, Oct 2018]. https://pidswebs.pids.gov.ph/CDN/EVENTS/maloney_pids_rethinking_regulations_in_the_era_of_fire_jan_18.pdf (R)
+81. Lee, Capability Failure and Industrial Policy to Move beyond the Middle-Income Trap, 2013, MPRA Paper 109774. https://mpra.ub.uni-muenchen.de/109774/1/MPRA_paper_109774.pdf (R)
+82. Lee, Economics of Technological Leapfrogging, MPRA Paper 111034 (UNIDO working paper 2019; OUP chapter 2021). https://mpra.ub.uni-muenchen.de/111034/8/MPRA_paper_111034.pdf (R)
+83. Rodríguez-Pose and Hardy, Technology and Industrial Parks in Emerging Countries, Springer, 2014 [chapter 1 abstract]. https://econpapers.repec.org/RePEc:spr:sbrchp:978-3-319-07992-9_1 (R)
+84. Valdivia, University Start-Ups: Critical for Improving Technology Transfer, Brookings Institution, Nov 2013. https://www.brookings.edu/wp-content/uploads/2016/06/Valdivia_Tech-Transfer_v29_No-Embargo.pdf (R)
+85. McKenzie and Goldstein, [Learning from the experiments that didn't happen, part I], World Bank Development Impact blog, 7 Jan 2013. https://blogs.worldbank.org/en/impactevaluations/learning-from-the-experiments-that-didn-t-happen-part-i (R)
+86. Nesta, Creative Credits. https://www.nesta.org.uk/feature/measuring-our-impact/creative-credits/ (R)
+87. Alfaro-Ureña, Manelici and Vasquez, The Effects of Joining Multinational Supply Chains: New Evidence from Firm-to-Firm Linkages, Becker Friedman Institute working paper, 6 Apr 2019 (later in the Quarterly Journal of Economics, 2022). https://bfi.uchicago.edu/working-paper/the-effects-of-joining-multinational-supply-chains-new-evidence-from-firm-to-firm-linkages/ (R)
+88. Saxenian, Brain Circulation: How High-Skill Immigration Makes Everyone Better Off, Brookings Institution. https://www.brookings.edu/articles/brain-circulation-how-high-skill-immigration-makes-everyone-better-off (S)
+89. Kuznetsov, Diaspora Networks and the International Migration of Skills: How Countries Can Draw on their Talent Abroad, World Bank, 2006 [abstract page]. https://econpapers.repec.org/RePEc:wbk:wbpubs:7008 (R)
+90. Hickey (ed.), [volume on pockets of effectiveness and the politics of state-building in Africa], Oxford University Press, 2023. https://library.oapen.org/handle/20.500.12657/75205 (S)
+91. Di Cataldo, Monastiriotis and Rodríguez-Pose, How 'smart' are smart specialisation strategies?, Journal of Common Market Studies 60(5), 2022, pp. 1272-1298. https://researchonline.lse.ac.uk/id/eprint/107085 (R)

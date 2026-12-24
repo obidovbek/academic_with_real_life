@@ -1,0 +1,331 @@
+# China: strategy, laws and governance that push science into the economy
+
+> Stream 01 | researched 24 December 2026 | status: draft, not yet independently verified
+
+Reading note. Yuan figures are converted from official 亿元 values (1 亿元 = 100 million yuan). **[unverified]** marks an item not confirmed in a page opened in this session. Lines marked Interpretation are my reading, not a finding. Institutions and deal structures are in stream 02, education, evaluation and talent in stream 03, cases in stream 04, Germany in streams 05-06, the comparison in stream 07.
+
+## 1. Bottom line
+
+- **Firm-centred by spending.** China spent 3.93 trillion yuan on R&D in 2025, 2.80% of GDP, above the OECD average (2.72%) for the first time. Enterprises performed 77.4%, government institutes 11.6%, universities 8.7% [1][2].
+- **Development-heavy.** Experimental development took 81.5%, applied research 11.3%, basic research 7.21%. The 14th Five-Year Plan target for basic research (above 8% by 2025) was missed [1][73].
+- **The legal core took a decade.** The 2015 revision of the Transformation Law let public universities and institutes dispose of results and keep the income, with a default inventor share of at least 50% [26]. State Council rules of 2016 removed ministry approval and allowed leave to found companies [27]. A 2020 pilot let 40 institutions give researchers ownership or use rights of 10 years or more, endorsed by the 2021 Science and Technology Progress Law [28][29].
+- **Measured change is real but starts from a low base.** The industrialisation rate of university invention patents rose from 3.9% (2022) to 10.1% (end-2025); enterprises stand at 54.0% [59][60][61]. The 40 pilot units doubled their annual deal value [4].
+- **Contract research, not licensing, carries the money.** Universities and institutes signed 226.9 bn yuan of contracts in 2024; firm-commissioned development, consulting and services were 201.1 bn [4] (comparability of the two figures not confirmed). The 226.9 bn is about 3.3% of national technology-contract turnover of 6.84 trillion yuan (my calculation from [4]).
+- **Universities depend on firms for money more than German or US ones.** Business funded 26.56% of higher-education R&D in 2018 (Germany 13.50%, US 5.42%); no newer verified figure was found [63].
+- **Enterprise incentives are tax entitlements.** An extra 100% deduction of R&D costs (a standing rule since 2023; 120% for chip and machine-tool makers) and a 15% income-tax rate for certified high-tech enterprises [32][4][31]. For tax year 2023, 629,000 firms claimed 3.45 trillion yuan of extra deductions [33].
+- **Since 2024 project leadership is being moved to firms.** The October 2026 Opinions say national projects with clear industrial goals are in principle led by enterprises, open the National Natural Science Foundation to private firms as a pilot, and give state-owned enterprises (SOEs) R&D reserve funds exempt from asset-preservation assessment [14].
+- **Governance is Party-led, locally financed and pilot-based.** A Central Science and Technology Commission was created in 2023 [52]; local governments paid 66.1% of fiscal science spending in 2025 [1]; reforms travel from local pilot to national pilot to statute [57][28][29].
+- **The official verdict is critical, and outside evidence shows gaming and waste.** The State Council's December 2025 report lists too few high-quality results, a weak enterprise role in conversion, evaluation that underweights conversion, thin professional services and too little early-stage capital [4]. Tax records show that 24.2% of the R&D response to the high-tech threshold was relabelling [64]; the IMF puts the cost of industrial policy at about 4% of GDP a year [65].
+- **New in 2025-2026:** "AI+" Opinions and the Private Economy Promotion Law (2025), the 15th Five-Year Plan outline (March 2026), two central opinions (October 2026), an accounting rule for job-related results (December 2026), revised Jiangsu and Shanghai regulations [22][21][9][12][14][16][75][76]. No amendment of the national Transformation Law and no notice raising the general super-deduction rate was found **[unverified: absence in searches up to 24 December 2026]**.
+
+## 2. How it works
+
+### 2.1 Legal backbone: the Transformation Law and its 2016 rules
+
+- **What, since when.** Law on Promoting the Transformation of Scientific and Technological Achievements (促进科技成果转化法): adopted 15 May 1996, amended 29 August 2015, in force 1 October 2015 [26]. Implementing provisions: State Council document 国发〔2016〕16号 of 26 February 2016 [27]. Framework statute: Science and Technology Progress Law (科学技术进步法) of 1993, revised 2007 and 24 December 2021 (117 articles, in force 1 January 2022) [29].
+- **Who runs it.** Each institution decides its own transactions. The State Council reports to the legislature on implementation, most recently on 22 December 2025 [4].
+- **Exact rules.** Art. 18: state-established institutes and universities decide by themselves to transfer, license or invest results, at a price set by agreement, listed trading or auction. Art. 43: income stays with the institution. Art. 45 defaults, where no internal rule or agreement exists: at least 50% of net income from transfer or licensing; at least 50% of shares received for a result; at least 5% of annual operating profit for 3 to 5 years if the institution implements the result itself; rewards fall outside the wage-bill cap [26]. The 2016 rules add: no approval or filing with supervising or finance departments (state secrets excepted); publicity of at least 15 days; part-time posts in firms or leave to found a firm, with the personnel relationship kept for up to 3 years; heads of institutions may take cash rewards but in principle not equity; leaders who acted diligently without illegal gain are not liable for later price changes; an annual report is due by 30 March [27].
+- **Scale and results.** Transfer institutions at universities and institutes: 2,364 at end-2024 (1,953 in 2020). Contracts transforming their results: 226.9 bn yuan in 2024 (125.4 bn in 2020) [4]. An econometric study finds that devolving the "three rights" (use, disposal, income) raised licensing without changing patent quantity or quality [66].
+- **Why it works (interpretation).** It removed the approval queue and made the inventor's share a legal default.
+- **Limits.** Results stayed state assets, so managers feared liability for "loss of state assets" [4][40]. A 2007 rule vesting intellectual property from publicly funded projects in the performing unit is often named as the starting point **[unverified: 2007 text not checked]**.
+
+### 2.2 Ownership or long-term use rights for researchers (赋权)
+
+- **What, since when.** Giving researchers ownership (所有权) or long-term use rights (长期使用权) in job-related results (职务科技成果). Southwest Jiaotong University's "nine articles" of January 2016 split ownership 30:70 between university and inventors, after Sichuan became one of eight comprehensive innovation reform regions in September 2015 [57]. National pilot: 国科发区〔2020〕128号 of 9 May 2020, issued by nine departments after approval by the Central Comprehensively Deepening Reform Commission [28]. Art. 33 of the 2021 Progress Law says the state "explores" such a system [29].
+- **Exact rules (2020 pilot).** 40 universities and institutes for 3 years; co-ownership by written agreement, with publicity of at least 15 days; use rights of not less than 10 years; results touching national security excluded; no approval by supervising or finance departments; no valuation for transfers to wholly state-owned firms [28].
+- **Scale and results.** The 40 units' transfer, licensing and equity contracts averaged 4.06 bn yuan a year in total since 2020, double the pre-pilot level; provincial pilots cover 700+ units in 30 provinces [4]. In Sichuan, 2,407 results had been divided by 2024, with 732 firms and about 22 bn yuan of investment reported in connection with them [57]. Jiangsu's revised regulation (reported in force from 1 January 2026) writes the reform into local law with an inventor reward floor of 70% [75].
+- **Why it works (interpretation).** An after-the-fact reward becomes a property right held before the deal, so the inventor can negotiate with investors directly.
+- **Limits.** Mixed ownership raised patent sales and applications but shifted work toward less creative R&D [66]. Sichuan later reported a shortage of mature results [57]. The official figures have no control group, and nationally the rule is still a pilot.
+
+### 2.3 Taking results out of state-asset logic: separate management (单列管理), accounting, liability exemption (尽职免责)
+
+- **What, since when.** The Third Plenum Decision (18 July 2024) ordered a separate asset management system for job-related results (职务科技成果资产单列管理制度) [53]. Ten universities and institutes were piloting it at end-2025 [4]. The 15th Plan outline and both October 2026 opinions repeat the order [9][12][14]. No national operating rule was found. Provinces issue their own, for example Hubei's guide of 22 April 2026, signed by its science, education, finance and state-asset departments [17]. The finance ministry's accounting Interpretation No. 8 (财会〔2026〕16号, effective 1 January 2027) fixes the bookkeeping: registration costs capitalised as intangible assets, write-off of results with no service potential, conversion income booked as operating income [16].
+- **Exact rules (Hubei version).** A separate ledger records each result. Separate management does not change its state-asset nature. Equity obtained by investing results is excluded from the value-preservation assessment (保值增值考核) and judged as a whole, not deal by deal. The institution decides on valuation and on reduction, exit, impairment or liquidation of such equity, except for state secrets and key core technologies. Leaders who followed procedure and took no improper gain are exempt from responsibility for later value changes [17].
+- **Liability exemption elsewhere.** The 2016 rules [27]; 国办发〔2021〕26号, which asked universities, institutes and SOEs to write negative lists and exemption rules [42]; Art. 68 of the Progress Law for high-risk exploratory projects [29]; the October 2026 Opinions, which extend exemption to venture investment [14].
+- **Why it matters.** The State Council names incomplete exemption and error tolerance, unclear internal responsibility and the low weight of conversion in evaluation as the institutional obstacles [4].
+- **Limits.** Eleven years after the 2015 revision this is a 10-unit pilot; fear of state-asset loss was still cited in November 2026 [40]. Interpretation: the binding constraint is agreement among finance, state-asset, audit and discipline bodies, not science policy.
+
+### 2.4 Use first, pay later (先使用后付费)
+
+- **What, since when.** Universities and institutes license results to micro, small and medium firms and collect payment only after use or revenue. Zhejiang created the model as "use first, transfer later" (先用后转) in 2021 [40]; the 2024 Third Plenum Decision, the 15th Plan outline and the October 2026 opinions endorse it nationally [53][9][12][14].
+- **Exact rule (Hubei 2026 guide).** Fee models: zero entry fee plus milestone payments plus revenue share, or a deferred fee. Payment generally starts one year or more after the contract takes effect, or once the licensee earns revenue. The contract sets a free trial period and risk sharing; financial institutions may provide guarantees; good-faith losses are exempt from liability [17].
+- **Scale.** Zhejiang: 19 result pools, more than 10,000 results, 3,000+ free trials [40]. A related national campaign in 2023-2025 inventoried 1.349 million patents at 2,700+ universities and institutes, screened 680,000, matched them to 460,000 firms and industrialised about 80,000 [59]. No national count of such licences was found.
+- **Why it works (interpretation).** It moves technical risk from a small firm to the public owner of an otherwise idle patent.
+- **Limits.** Pricing, default risk and state-asset fears; authors call for insurance and guarantees [40].
+
+### 2.5 Making enterprises the main body, part 1: tax rules
+
+- **Super deduction (研发费用加计扣除).** Announcement 2023 No. 7 of the finance ministry and tax administration: from 1 January 2023 expensed R&D gets an extra 100% deduction and capitalised R&D is amortised at 200%, as a long-term arrangement (previously 75%) [32]. Integrated-circuit and industrial machine-tool firms get 120% [4]. The rule covers resident enterprises generally, minus an industry negative list [77].
+- **High-tech enterprise status (高新技术企业, HTE).** 国科发火〔2016〕32号: registered for at least one year; science and technology staff at least 10% of employees; R&D-to-sales over three years at least 5% (sales up to 50 million yuan), 4% (50-200 million) or 3% (above 200 million); at least 60% of R&D spent in China; high-tech products at least 60% of revenue; valid three years [30]. Holders pay enterprise income tax at 15% [31].
+- **Who runs and pays.** The cost is forgone tax revenue. Tax bureaux administer; science, finance and tax authorities certify [30].
+- **Scale.** Tax year 2023: 629,000 firms claimed 3.45 trillion yuan of extra deductions, of which HTEs 2.83 trillion and private firms 2.59 trillion [33]. First half of 2026: 659.6 bn yuan of relief under the deduction and related innovation measures [13][77]. HTEs: over 500,000 in 2024 (+83% on 2020) [6]; 504,000 valid certificates reported in December 2026 [7].
+- **Evidence.** Firms raise reported R&D to reach the HTE threshold; 24.2% of the increase is relabelled administrative cost; doubling R&D raises productivity by about 9% [64].
+- **Why it works (interpretation).** Entitlement by rule: no project selection, and the benefit grows with the firm's own spending. It presupposes profitable taxpaying firms and a tax service able to audit R&D ledgers.
+- **Limits.** 5,453 certificates were revoked in 2025 [67]. The reported HTE count has stopped growing since 2024 [6][7]. A higher deduction rate was promised in October 2025, March 2026 and October 2026, but no implementing notice was found [11][9][12][13].
+
+### 2.6 Making enterprises the main body, part 2: project leadership, open bidding, consortia
+
+- **What, since when.** "Main-body status of enterprises in science and technology innovation" (企业科技创新主体地位) in four roles: technology decisions, R&D investment, research organisation, conversion of results [72][9]. The idea was in the 2006 supporting policies for the Medium- and Long-Term Plan [48] and is Art. 39 of the Progress Law [29].
+- **Current rules.** Third Plenum Decision (2024): enterprise-led deep integration of industry, universities and research institutes (产学研深度融合) and an enterprise R&D reserve system (研发准备金制度) [53]. 15th Plan outline, Art. 10: concentrate projects, platforms, data and talent in firms; lead firms choose the technical route, partners and fund allocation [9]. October 2026 Opinions: projects with clear industrial goals are in principle led by enterprises; more experts from firms and venture capital in guidelines, review and acceptance; applications assess the technology and the market assesses the product (应用考核技术、市场考核产品); the National Natural Science Foundation pilots opening to private firms [14]. Private Economy Promotion Law (in force 20 May 2025), Art. 28: capable private firms may lead major national technology tasks and use major research infrastructure [21].
+- **Open bidding (揭榜挂帅).** A need and a reward are published and any capable team may take the task, regardless of rank or affiliation. The 2021 Government Work Report extended it [39]; the 2026 outline keeps it with parallel "horse-race" teams (赛马) and after-the-fact subsidies [9]. Origin and national scale are **[unverified: no statistics found]**.
+- **Innovation consortia (创新联合体).** A lead firm with universities, institutes and suppliers. 27 central SOEs lead 32 consortia with 1,200+ members and 1,600+ tasks (December 2026) [38]. No national total was found.
+- **Scale.** Enterprises take part in or lead "close to 60%" of national key R&D programme projects (2024) [4]; a vice-minister said "close to 80%" in February 2023 [72]. The later figure comes from a formal report to the legislature and is preferable; definitions probably differ. Firm-commissioned contracts with universities and institutes reached 201.1 bn yuan in 2024, which the report describes as growth of 1.9 times on 2020 (增长1.9倍) [4]. In the 2025 patent survey 43.8% of enterprises cooperate with universities or institutes (33.4% of micro firms, 78.8% of large ones), mainly through commissioned technical services (45.7%) and joint research (40.5%) [61].
+- **Why it works (interpretation).** The buyer of the technology defines the problem and pays on delivery.
+- **Limits.** The State Council says the enterprise role in conversion is not sufficiently exercised [4]. Analysts at the science ministry's strategy academy say demand-driven innovation is not established and firms lack pilot-scale capacity [70].
+
+### 2.7 SOE assessment rules
+
+- **What, since when.** The state-asset regulator (国资委, SASAC) rates SOE leaders by formula. Its 2019 measures treat R&D investment as profit, adding it back in net profit and economic value added [34]. Since January 2023 the "one profit, five ratios" set (一利五率) includes R&D intensity [35]. Art. 46 of the Progress Law requires assessment of innovation input, capability and results [29]. October 2026 Opinions: SOE R&D reserve funds that are separately accounted, exempt from value-preservation assessment and error-tolerant; a larger share of joint R&D spending with universities and institutes counted back as profit [14].
+- **Scale.** Central SOE R&D was 1.1 trillion yuan in 2025, above 1 trillion for the fourth year running, with intensity of 2.86% and 1.44 million R&D staff [36][37]. Central SOE basic research of 102.4 bn yuan in 2025, with a goal to double by 2030, is **[unverified: seen only in a search summary]**.
+- **Why it works (interpretation).** Where the state owns the large firms, the manager's scorecard is a more direct lever than tax.
+- **Limits.** Spending targets invite reclassification, by analogy with [64] (interpretation). RAND observes a shift from subsidies to mandates as fiscal room shrinks [69].
+
+### 2.8 Plans, targets and campaign concepts
+
+- **Sequence.** 1985 Decision: the economy must rely on science and science must serve the economy; funding reform, a technology market, part-time work allowed [44]. 2006 Medium- and Long-Term Plan: by 2020 R&D at 2.5% of GDP and dependence on foreign technology at or below 30% [47]. Innovation-driven development strategy outline (2016): 2.5% by 2020, 2.8% by 2030, a world science power by 2050 [49]. Made in China 2025 (国发〔2015〕28号): ten sectors; manufacturing R&D to revenue of 1.68% by 2025; 70% self-supply of core basic components and key basic materials by 2025 [50]. 14th Plan: R&D growth above 7% a year, basic research above 8% of R&D [73]. 15th Plan outline (March 2026): R&D growth above 7% a year at constant prices (9.1% in 2025); high-value invention patents per 10,000 people from 16 to 22; no R&D-intensity target in the indicator table [9].
+- **New quality productive forces (新质生产力).** First used by Xi Jinping in September 2023 [54]; defined on 31 January 2024 with total factor productivity as the core marker [55]. The Opinions of 9 October 2026 (19 measures, no numerical targets) restate enterprise main-body status, ownership reform and use-first-pay-later, warn against "involution-style" competition (内卷式竞争) and provide accountability for rushed, blind investment [12].
+- **AI+.** State Council Opinions 国发〔2025〕11号 (21 August 2025): penetration of new-generation intelligent terminals and agents above 70% by 2027 and above 90% by 2030 [22].
+- **Results.** Intensity reached 2.80% in 2025 [1], five years ahead of the 2030 figure in the 2016 outline (my comparison with [49]). Rhodium on Made in China 2025: the label was dropped by 2018 but the goals were pursued; import dependence fell; gaps persist in advanced chips, high-end machine tools, aircraft and biomedicine; productivity growth stagnated [51].
+- **Limits.** Numerical targets get gamed: the patent office ordered an end to application-stage patent subsidies by June 2021 and to all grant subsidies by 2025 [43].
+
+### 2.9 Governance and central-local experimentation
+
+- **Structure.** Central Science and Technology Commission (中央科技委员会), a Party decision and coordination body created in March 2023; the reorganised Ministry of Science and Technology (MOST) is its office. MOST lost agricultural science, social-development science, high-tech industrialisation, high-tech zones and technology markets (the last three to the industry ministry MIIT) and foreign-talent work; its project-management centres moved to the National Natural Science Foundation, which MOST still supervises [52]. Other levers sit elsewhere: finance ministry and tax administration (tax, assets, accounting) [16][32]; the planning commission NDRC (plans, venture guidance fund) [20]; SASAC [34]; the patent office CNIPA [59]. The Chinese Academy of Sciences' transfer system is in stream 02.
+- **Money.** Fiscal science spending in 2025 was 1.32 trillion yuan: central 33.9%, local 66.1% [1]. Beijing-Tianjin-Hebei, the Yangtze Delta and Guangdong together performed 58.8% of national R&D [2]. The 179 national high-tech zones produced 20.4 trillion yuan, 14.5% of GDP (2025) [7].
+- **Pilot first, law later.** September 2015: eight reform regions. January 2016: one university's ownership rule [57]. September 2017: 国办发〔2017〕80号 extends 13 reform measures nationwide [58]. 2020: national pilot [28]. 2021: statute [29]. 2024: Third Plenum [53]. 2026: provincial regulations in Jiangsu and Shanghai, the latter in force 1 December with a chapter on the supply of results, proof-of-concept and pilot-scale platforms and reward rights for technology managers [75][76]. The October 2026 Opinions again authorise local reform pilots [14].
+- **Limits.** RAND warns that centralisation may suppress local experimentation [69]. MERICS notes that local incentives, cheap finance and local protectionism drive duplication [68].
+
+### 2.10 Evaluation, finance and intermediaries (details in streams 03 and 02)
+
+- **Evaluation.** Clean-up of the "four onlys" (papers, titles, degrees, awards; 破四唯) by five departments in October 2018 [41]. 国办发〔2021〕26号: basic research judged mainly by peer review, applied research mainly by industry users and society, technology development by users, market test and third parties [42]. The October 2026 Opinions make industry cooperation and conversion results important content in assessing research universities, institutes and researchers [14].
+- **Finance.** National Science and Technology Achievement Transformation Guidance Fund: 36 sub-funds, 62.4 bn yuan [3]. National Venture Capital Guidance Fund: launched by NDRC on 26 December 2025, 20-year life, three regional funds, intended to mobilise about one trillion yuan [20]. A guarantee plan backed over 290 bn yuan of loans to 60,000+ science-based SMEs in the first half of 2026 [19].
+- **Intermediaries.** 200+ proof-of-concept centres under construction, 2,400+ pilot-scale platforms on a reserve list, 110,000+ transfer staff trained, and "technology manager" recognised as an occupation [4].
+
+### 2.11 Interpretation: which levers changed behaviour
+
+This subsection is my inference from the evidence above.
+
+1. Tax entitlements have the strongest evidence: a measurable response in enterprise R&D, part real and part relabelled [64][33].
+2. Devolving disposal and income rights (2015) raised licensing [66]. Ownership pilots doubled deal value in pilot units, without a control group [4].
+3. The 2023-2025 inventory-and-matching campaign coincides with the rise in university patent industrialisation from 3.9% to 10.1% [59][60]. A change in survey method cannot be excluded **[unverified]**.
+4. SOE scorecards moved spending [36]; the effect on output is unknown.
+5. Evaluation of universities and researchers is the weakest lever so far, by the government's own account [4].
+6. Common pattern: each lever that worked removed a veto or a personal risk for a named decision-maker (ministry approval, asset-loss liability, profit target). None was a new funding programme.
+
+## 3. Key numbers
+
+| Metric | Value | Year | Source |
+|---|---|---|---|
+| R&D expenditure | 3.93 trillion yuan (39,288.2 亿元), +8.2% nominal; +9.1% at constant prices in the plan table | 2025 | [1][9] |
+| R&D intensity | 2.80% of GDP (2.69% in 2024, derived); OECD average 2.72%; US 3.44%, Japan 3.62%, Germany 3.13% | 2025; comparators as quoted 2026 | [1][2][10] |
+| R&D performed by enterprises | 77.4% (3.04 trillion yuan); US 77.6%, Japan 78.9%, Germany 68.2%, France 66.0% | 2025; comparators latest | [1][2] |
+| R&D performed by government institutes; universities | 11.6% (457.2 bn yuan); 8.7% (340.7 bn yuan) | 2025 | [1] |
+| Basic; applied; experimental development | 7.21%; 11.3%; 81.5% | 2025 | [1] |
+| Basic research share, target and comparators | target above 8% by 2025; 6.9% in 2024; US 14.4%, Japan 11.6%, France 20.6% | 2021-2025 | [73][4][10] |
+| Fiscal science and technology spending | 1.32 trillion yuan; central 33.9%, local 66.1% | 2025 | [1] |
+| Technology contract turnover (技术合同成交额) | 7.57 trillion yuan, 1.04 million contracts (6.84 trillion in 2024; 2.83 trillion in 2020) | 2025 | [3][4] |
+| Contracts transforming results of universities and institutes | 226.9 bn yuan (125.4 bn in 2020) | 2024 | [4] |
+| Firm-commissioned contracts with universities and institutes | 201.1 bn yuan | 2024 | [4] |
+| Business-funded share of higher-education R&D | 26.56% (Germany 13.50%, South Korea 14.25%, US 5.42%, Japan 3.25%) | 2018 | [63] |
+| Invention-patent industrialisation rate, universities; institutes | 10.1%; 17.2% (universities 3.9% in 2022) | end-2025 | [59][60] |
+| Invention-patent industrialisation rate, enterprises | 54.0% (HTEs 60.2%) | 2025 survey | [61][62] |
+| Enterprises cooperating with universities or institutes | 43.8% | 2025 survey | [61] |
+| Valid HTE certificates | 504,000 (over 500,000 in 2024) | reported December 2026 | [7][6] |
+| Science-based SMEs; "little giant" firms | over 600,000; over 19,000 | 2026 | [7][8] |
+| Super deduction claimed | 629,000 firms, 3.45 trillion yuan | tax year 2023 | [33] |
+| Innovation-related tax and fee relief | 659.6 bn yuan | first half of 2026 | [13][77] |
+| Central SOE R&D | 1.1 trillion yuan, intensity 2.86% | 2025 | [36][37] |
+| Enterprise involvement in national key R&D programme projects | "close to 60%"; earlier statement "close to 80%" | 2024; February 2023 | [4][72] |
+| HTE certificates revoked | 5,453 (889 in 2021) | 2025 | [67] |
+| Global Innovation Index rank | 10th of 139 (10th in 2025, first time in the top 10) | 2026 | [24][23] |
+| 15th Plan targets | R&D growth above 7% a year; high-value invention patents per 10,000 people from 16 to 22 | 2026-2030 | [9] |
+
+Where sources disagree:
+
+- **2025 R&D.** The preliminary communiqué of February 2026 gave 39,262 亿元 and basic research at 7.08% [3]; the final bulletin of October 2026 gives 39,288.2 亿元 and 7.21% [1]. The bulletin is the completed annual survey and is more reliable.
+- **2024 intensity.** 2.68% at the September 2025 press conference [6]; 2.69% implied by the final bulletin [1].
+- **Business-funded share of university R&D.** Only the 2018 OECD-based figure was verified, and China's components in that table do not sum to 100% [63]. A 32.61% figure for 2023 on a commercial data site is **[unverified]**.
+
+## 4. Timeline
+
+| Date | Event | Source |
+|---|---|---|
+| 13 March 1985 | Party Central Committee Decision on reform of the science and technology system | [44] |
+| August 1988 | Torch programme launched; Torch Centre set up October 1989 | [45] |
+| 2 July 1993 | Science and Technology Progress Law adopted (revised 2007, 2021) | [29] |
+| 6 May 1995 | "Revitalising the country through science and education" (科教兴国) first proposed; in the 9th Plan from March 1996 | [46] |
+| 15 May 1996 | Transformation Law adopted | [26] |
+| 7 February 2006 | Supporting policies for the Medium- and Long-Term Plan 2006-2020: enterprises to become the main body of technological innovation | [48][47] |
+| 2012 | 18th Party Congress proposes the innovation-driven development strategy | [49] |
+| 9 June 2014 | Xi Jinping's speech to academicians on blocked conversion of results | [56] |
+| 8 May 2015 | Made in China 2025 signed | [50] |
+| 29 August 2015 | Transformation Law amended, in force 1 October 2015 | [26] |
+| September 2015 | Eight comprehensive innovation reform regions named | [57] |
+| January 2016 | Southwest Jiaotong University "nine articles" on shared ownership | [57] |
+| 26 February 2016 | State Council implementing provisions (国发〔2016〕16号) | [27] |
+| May 2016 | Outline of the innovation-driven development strategy | [49] |
+| 7 September 2017 | 国办发〔2017〕80号 extends 13 reform measures nationwide | [58] |
+| 23 October 2018 | Five departments start the clean-up of the "four onlys" | [41] |
+| March 2019; January 2023 | SASAC treats R&D as profit; adds R&D intensity to "one profit, five ratios" | [34][35] |
+| 9 May 2020 | National pilot on ownership or long-term use rights, 40 units | [28] |
+| 27 January 2021 | Patent office orders the end of patent subsidies | [43] |
+| March 2021 | 14th Plan (basic research above 8%); Government Work Report extends open bidding | [73][39] |
+| 16 July 2021 | 国办发〔2021〕26号 on evaluating results | [42] |
+| 24 December 2021 | Progress Law revised, in force 1 January 2022 | [29] |
+| March 2023 | Central Science and Technology Commission created; MOST reorganised; super deduction set at 100% | [52][32] |
+| September 2023; 31 January 2024 | "New quality productive forces" first used; defined by the Politburo | [54][55] |
+| 18 July 2024 | Third Plenum Decision: integrated reform of education, science and talent; separate asset management; R&D reserve system | [53] |
+| 30 April 2025 | Private Economy Promotion Law adopted, in force 20 May 2025 | [21] |
+| 21 August 2025 | State Council "AI+" Opinions | [22] |
+| 23 October 2025 | Fourth Plenum adopts Recommendations for the 15th Plan | [11] |
+| 22 December 2025 | State Council reports on transformation of results to the NPC Standing Committee | [4][5] |
+| 26 December 2025 | National Venture Capital Guidance Fund launched | [20] |
+| March 2026 | Government Work Report (5 March); 15th Five-Year Plan outline adopted | [74][9] |
+| 22 April 2026 | Hubei guides on separate management and use-first-pay-later | [17] |
+| 9 October 2026 | Central Committee and State Council Opinions on developing new quality productive forces | [12] |
+| 21 October 2026 | General Offices' Opinions on deep integration of scientific and industrial innovation | [14][15] |
+| 1 December 2026 | Revised Shanghai regulation on transformation of results in force | [76] |
+| 3 December 2026 | Finance ministry accounting Interpretation No. 8 issued | [16] |
+| 9-10 December 2026 | Central Economic Work Conference repeats the integration, "AI+" and anti-involution lines | [18] |
+
+## 5. Criticism, failures and limits
+
+- **The "two skins" problem (两张皮) persists.** The label, meaning science and the economy run as separate layers, is common in Chinese policy writing; its authoritative origin is **[unverified]**. The substance is in Xi Jinping's speech of 9 June 2014, which called the blocked passage from results to productive forces a chronic ailment [56]. The State Council's 2025 problem list is the same in kind [4], and 2026 commentary in Party media says conversion rates remain low [71].
+- **Supply quality.** Basic research was 250.1 bn yuan in 2024, 6.9% of R&D and less than a quarter of the US amount [4]; 7.21% in 2025 against a target above 8% [1][73].
+- **Universities are marginal in the technology market.** About 3.3% of national contract value in 2024 (my calculation from [4]). In Shanghai, universities, institutes and medical institutions accounted for 9.6% of 649.7 bn yuan of registered contracts in 2025 [76].
+- **Patents were inflated by subsidies and targets.** The patent office had to order subsidies ended [43]. Invention patent grants fell 7.0% in 2025 [3]. About 80,000 of 1.349 million inventoried university and institute patents were industrialised in the 2023-2025 campaign [59].
+- **Gaming of status-based incentives.** Relabelling of 24.2% [64]. Revoked HTE certificates: 889 (2021), 773 (2022), 1,741 (2023), 4,931 (2024), 5,453 (2025); one fraud ring obtained 166 million yuan of subsidies for 169 firms [67].
+- **Misallocation.** IMF: industrial-policy support of about 4% of GDP a year lowers aggregate total factor productivity by about 1.2% [65]. Rhodium: innovation tax benefits grew 28.8% a year in 2018-2022 and guidance funds more than five-fold in 2015-2020, while productivity growth stagnated and local projects duplicated each other [51]. RAND: subsidies, tax breaks and procurement plateaued or fell after about 2022 under fiscal constraint; guidance funds suffer from corruption, short-termism and geographic restrictions [69].
+- **Overcapacity and "involution" (内卷).** MERICS reports solar capacity large enough to meet world demand with about 40% idle in 2025, and says Beijing's campaign avoids the structural causes [68]. The 2026 Government Work Report, the October 2026 Opinions and the December 2026 Central Economic Work Conference all carry instructions against involution-style competition [74][12][18].
+- **Thin intermediation.** University transfer offices typically have 3 to 15 full-time staff [70]; career paths for technology managers are blocked [4].
+- **External pressure.** Dependence persists in advanced chips, high-end machine tools, aircraft and biomedicine [51]. Nikkei Asia reported on 22 December 2026 that the US Congress passed broad controls on chip exports to China [25]; the bill's content and status are **[unverified]**.
+- **Statistics measure activity, not use.** Contract turnover, patent counts, HTE numbers and R&D intensity are inputs or registrations. The only outcome-type series found, patent industrialisation rates, is survey-based [61].
+
+## 6. What this could mean for Uzbekistan
+
+Everything in this section is interpretation. The background on Uzbekistan (about 37-38 million people, a young population, lower-middle income, Academy institutes separate from teaching universities and enterprises, R&D well below 0.5% of GDP, a strong state and SOE role, rapid university expansion since 2017, growing Chinese investment) was supplied to this stream from stream 08 and was not verified here.
+
+**What could transfer**
+
+1. The 2015-2016 legal package: the institution decides, no ministry approval, income stays, a statutory inventor share, a publicity period, an annual public report [26][27]. It costs a statute and model internal rules.
+2. Personal-risk rules written jointly with the finance ministry, the state-asset agency, audit and prosecution bodies from the start: a separate ledger, assessment of equity as a whole, exemption for decisions that followed procedure [17][16]. China has needed from 2015 to 2026 to reach this point and has not finished.
+3. The SOE scorecard: count contract research bought from domestic universities and institutes as profit [34][14], and have a few large state enterprises publish open-bid problem lists with payment on delivery [39]. In China, firm-commissioned development and services carry most of the money, not licensing [4].
+4. A standard deferred-payment licence for small firms [17].
+5. The method: a written three-year pilot in a handful of institutions, published results, then law [28][57].
+
+**Preconditions**
+
+- Firms that pay profit tax and perform some R&D. China's 77.4% enterprise share [1] is the result of decades of manufacturing growth, not of the transfer laws.
+- A tax service able to audit R&D accounts; China's has not prevented relabelling [64][67].
+- A contractual bridge between Academy institutes, universities and firms. In China institutes and universities are also separate performers (11.6% and 8.7% of R&D) [1], and the bridge is mostly firm-paid contracts [4][63].
+- Enforceable licence and deferred-payment contracts.
+- An annual transformation report, without which no reform can be evaluated [27].
+
+**Cheapest first version**
+
+One decree (autonomy, inventor share, exemption, ledger); three to five pilot institutions; one open-bid call from a state enterprise; one standard deferred-payment licence; one annual public report with five numbers (income from firm contracts, licences signed, spin-offs, payouts to inventors, staff on leave in firms). The cost is administrative.
+
+**What would probably fail**
+
+- A certified high-tech status tied to tax rates or subsidies. Relabelling and fraud appeared in China despite a far larger tax administration [64][67].
+- Patent-count targets and filing subsidies. China abolished them [43], and its university patents were 3.9% industrialised in 2022 [60].
+- Expecting inventor shares alone to produce transfer. China has had shares of 50% or more since 2015 [26].
+- Large state guidance funds [69][65].
+- Technology-contract turnover as a target. It is dominated by firm-to-firm deals [4][76].
+- Enterprise-led national projects where firms have no R&D staff. They would become subsidies to state enterprises.
+- Sector-wide capacity subsidies, which produced overcapacity [68].
+
+## 7. Open questions
+
+1. What is the current business-funded share of university R&D? The latest verified value is for 2018 [63].
+2. Has the general super-deduction rate been raised? It was promised three times and no notice was found [11][9][12][13].
+3. Will there be a national rule on separate asset management? Only provincial guides and a 10-unit pilot were found [4][17].
+4. Is a revision of the Transformation Law scheduled? The State Council report mentions promoting revision [4]; a deputy's 2026 motion was seen only in search results **[unverified]**.
+5. How many open-bid projects, consortia and deferred-payment licences exist nationally? No statistics were found.
+6. Why "close to 80%" (2023) and "close to 60%" (2024) for enterprise involvement in national key R&D projects [72][4]?
+7. How much of the rise in university patent industrialisation is behaviour and how much is survey definition [59][60]?
+8. Do ownership pilots raise product launches and firm survival, or only deal counts? No controlled evaluation after [66] was found.
+9. Are the two contract figures in [4] (226.9 bn and 201.1 bn yuan) drawn from the same statistical base? The split between contract research and licensing depends on it.
+10. How will fiscal constraint [69] affect local science budgets, which carry 66.1% of public science spending [1]?
+
+## 8. Sources
+
+All URLs were retrieved on 24 December 2026.
+
+1. National Bureau of Statistics, Ministry of Science and Technology, Ministry of Finance. 2025 Statistical Bulletin on National Science and Technology Expenditure. 16 October 2026. https://www.stats.gov.cn/sj/zxfb/202610/t20261016_1965512.html
+2. National Bureau of Statistics. Interpretation of the 2025 bulletin. 16 October 2026. https://www.stats.gov.cn/sj/zxfbhjd/202610/t20261016_1965511.html
+3. National Bureau of Statistics. Statistical Communiqué on 2025 National Economic and Social Development. 28 February 2026. https://www.stats.gov.cn/sj/zxfbhjd/202602/t20260228_1962662.html
+4. State Council. Report on promoting the transformation of scientific and technological achievements, delivered to the NPC Standing Committee on 22 December 2025. Text on Wikisource. https://zh.wikisource.org/zh-hans/国务院关于促进科技成果转化工作情况的报告
+5. Science and Technology Daily via Xinhua. News report on source 4. 23 December 2025. https://www.news.cn/tech/20251223/d05d5a8104e94deaba11d40b7a3567e7/c.html
+6. Ministry of Science and Technology. Press conference on science and technology in the 14th Plan period. 18 September 2025. https://www.most.gov.cn/xwzx/twzb/fbh2025091801/
+7. Economic Daily via Guangming Online. Data released at the 2026 Torch Forum. 15 December 2026. https://economy.gmw.cn/2026-12/15/content_39153992.htm
+8. People's Daily via Qiushi. Ministry of Industry and Information Technology SME figures. 6 December 2026. https://www.qstheory.cn/20261206/94b0e06ee68c4b51b0b48985100fa879/c.html
+9. Center for Security and Emerging Technology. Translation of the Outline of the 15th Five-Year Plan (original: Xinhua, 13 March 2026). 12 November 2026. https://cset.georgetown.edu/wp-content/uploads/t0674_15th_five_year_plan_EN.pdf
+10. Economic Daily via China Daily. Commentary on the R&D targets of the 15th Plan. 7 May 2026. https://cn.chinadaily.com.cn/a/202605/07/WS69fc8c43a310942cc49ab24c.html
+11. CPC Central Committee. Recommendations for formulating the 15th Five-Year Plan. 28 October 2025. https://www.12371.cn/2025/10/28/ARTI1761640401107119.shtml
+12. CPC Central Committee and State Council. Opinions on developing new quality productive forces. Xinhua, 9 October 2026. https://www.news.cn/politics/20261009/37bc898ce93f4c0899e926039f842891/c.html
+13. Yicai. Report on the planned increase of the R&D super deduction. 10 October 2026. https://www.yicai.com/news/103388506.html
+14. General Offices of the CPC Central Committee and State Council. Opinions on promoting the deep integration of scientific and technological innovation and industrial innovation. State Council Gazette 2026 No. 31. https://www.gov.cn/gongbao/2026/issue_13086/202611/content_7085638.html
+15. China News Service. Report on source 14. 21 October 2026. https://www.chinanews.com.cn/gn/2026/10-21/10718635.shtml
+16. Ministry of Finance. Government Accounting Standards System Interpretation No. 8 (财会〔2026〕16号). 3 December 2026. http://kjs.mof.gov.cn/zhengcefabu/202612/t20261215_4006613.htm
+17. Hubei Provincial Department of Science and Technology and three other departments. Trial guides on separate management and use-first-pay-later (鄂科技规〔2026〕1号). 22 April 2026. https://kjt.hubei.gov.cn/zfxxgk_GK2020/zc2020/gfxwjj/202609/t20260928_6023035.shtml
+18. Xinhua. Central Economic Work Conference report. 11 December 2026. https://www.news.cn/20261211/406286d4e0c745a1a721f120e48d40fe/c.html
+19. Ministry of Finance. Report on fiscal policy implementation, first half of 2026. 9 October 2026. https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202610/t20261009_4002434.htm
+20. Xinhua. Launch of the National Venture Capital Guidance Fund. 26 December 2025. https://www.news.cn/fortune/20251226/be561a7511b04827be8ba488d8406e57/c.html
+21. Private Economy Promotion Law of the PRC (adopted 30 April 2025). Text on the National Bureau of Statistics site. https://www.stats.gov.cn/gk/tjfg/xgfxfg/202506/t20250609_1960123.html
+22. State Council. Opinions on deeply implementing the "AI+" action (国发〔2025〕11号). State Council Gazette, 2025. https://www.gov.cn/gongbao/2025/issue_12266/202509/content_7039598.html
+23. WIPO. Global Innovation Index 2025 press release. 16 September 2025. https://www.wipo.int/pressroom/en/articles/2025/article_0009.html
+24. WIPO. Global Innovation Index 2026 press release. 29 September 2026. https://www.wipo.int/pressroom/en/articles/2026/article_0014.html
+25. Nikkei Asia. Report that the US Congress passed controls on chip exports to China (headline-level information only). 22 December 2026. https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china
+26. Law of the PRC on Promoting the Transformation of Scientific and Technological Achievements (2015 text). National science and technology information portal. https://www.ncsti.gov.cn/zcfg/flfg/202104/t20210402_29490.html
+27. State Council. Provisions on implementing the Transformation Law (国发〔2016〕16号). 2 March 2016. https://www.gov.cn/zhengce/content/2016-03/02/content_5048192.htm
+28. Ministry of Science and Technology and eight other departments. Pilot plan on giving researchers ownership or long-term use rights of job-related results (国科发区〔2020〕128号). 9 May 2020. Text on Wikisource. https://zh.wikisource.org/wiki/科技部等9部门印发《赋予科研人员职务科技成果所有权或长期使用权试点实施方案》的通知
+29. Science and Technology Progress Law of the PRC (2021 revision). Text on the National Bureau of Statistics site. https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250306_1958896.html
+30. Ministry of Science and Technology, Ministry of Finance, State Taxation Administration. Administrative measures for recognising high-tech enterprises (国科发火〔2016〕32号). 29 January 2016. https://www.ncsti.gov.cn/kcfw/cxfzyjs/gxjsqyrd/zcyj1/202206/t20220627_86302.html
+31. Jiangsu Provincial Tax Service. Page on the 15% rate under Art. 28 of the Enterprise Income Tax Law. 20 March 2023. https://jiangsu.chinatax.gov.cn/art/2023/3/20/art_22759_416542.html
+32. Ministry of Finance and State Taxation Administration. Announcement 2023 No. 7 on the super deduction of R&D expenses. 26 March 2023. https://www.gov.cn/zhengce/zhengceku/2023-03/28/content_5748747.htm
+33. Science and Technology Daily. 2023 super-deduction settlement figures. 20 September 2024. https://www.stdaily.com/web/gdxw/2024-09/20/content_232597.html
+34. State Council portal. SASAC's revised performance assessment measures for central enterprise leaders. 7 March 2019. https://www.gov.cn/guowuyuan/2019-03/07/content_5371720.htm
+35. Xinhua. SASAC's "one profit, five ratios" indicators. 6 January 2023. https://www.news.cn/2023-01/06/c_1211715504.htm
+36. Science and Technology Daily. Central SOE R&D in 2025. 28 January 2026. https://www.stdaily.com/web/gdxw/2026-01/28/content_467428.html
+37. Guangming Online. Report on the same SASAC press conference. 29 January 2026. https://economy.gmw.cn/2026-01/29/content_38566480.htm
+38. Science and Technology Daily. Fourth batch of central SOE innovation consortia. 3 December 2026. https://www.stdaily.com/web/gdxw/2026-12/03/content_624010.html
+39. People's Daily commentary via China Daily. On extending open bidding (揭榜挂帅). 19 March 2021. https://cn.chinadaily.com.cn/a/202103/19/WS6053fbfca3101e7ce9744af6.html
+40. Guangming Daily via Qiushi. Article on use-first-pay-later (Li Lan). 23 November 2026. https://www.qstheory.cn/20261123/c618065598844ab3a2f80e6993b6f785/c.html
+41. People's Political Consultative Daily online. Five-department clean-up of the "four onlys". 29 October 2018. https://www.rmzxw.com.cn/c/2018-10-29/2203192.shtml
+42. General Office of the State Council. Guiding opinions on improving the evaluation of scientific and technological achievements (国办发〔2021〕26号). 2 August 2021. https://www.gov.cn/zhengce/content/2021-08/02/content_5628987.htm
+43. China National Intellectual Property Administration. Notice on further strictly regulating patent applications (国知发保字〔2021〕1号). 27 January 2021. https://www.gov.cn/zhengce/zhengceku/2021-01/27/content_5583088.htm
+44. CPC Central Committee. Decision on the reform of the science and technology system. 13 March 1985. Text on Wikisource. https://zh.wikisource.org/wiki/中共中央关于科学技术体制改革的决定
+45. The Paper. Article on the history of the Torch programme (date not recorded). https://www.thepaper.cn/newsDetail_forward_4084716
+46. Xinhua. History of the strategy of revitalising the country through science and education. 30 October 2019. https://www.xinhuanet.com/politics/2019-10/30/c_1125172778.htm
+47. China Education and Research Network. English report on the targets of the Medium- and Long-Term Plan 2006-2020. March 2006. https://www.edu.cn/english/R_D/news/Sciencerd/200603/t20060323_160837.shtml
+48. State Council. Supporting policies for the Medium- and Long-Term Plan (国发〔2006〕6号). 7 February 2006. https://www.gov.cn/gongbao/content/2006/content_240246.htm
+49. CPC Central Committee and State Council. Outline of the National Innovation-Driven Development Strategy. 19 May 2016. https://www.gov.cn/zhengce/2016-05/19/content_5074812.htm
+50. State Council. Notice on issuing "Made in China 2025" (国发〔2015〕28号). 19 May 2015. https://www.gov.cn/zhengce/content/2015-05/19/content_9784.htm
+51. Rhodium Group for the US Chamber of Commerce (Boullenois, Black, Rosen). Was Made in China 2025 Successful? 5 May 2025. https://www.uschamber.com/assets/documents/Was-MIC25-Successful-final.pdf
+52. CPC Central Committee and State Council. Plan for the reform of Party and state institutions. 16 March 2023. https://www.gov.cn/zhengce/2023-03/16/content_5747072.htm
+53. CPC Central Committee. Decision on further comprehensively deepening reform to advance Chinese modernisation (adopted 18 July 2024). https://www.gov.cn/zhengce/202407/content_6963770.htm
+54. Xinhua. Xi Jinping's inspection in Heilongjiang. 10 September 2023. https://www.news.cn/2023-09/10/c_1129855743.htm
+55. State Council portal. 11th collective study session of the Politburo. 1 February 2024. https://www.gov.cn/yaowen/liebiao/202402/content_6929446.htm
+56. State Council portal. Xi Jinping's speech at the conferences of the two academies. 9 June 2014. https://www.gov.cn/xinwen/2014-06/09/content_2697437.htm
+57. Chuanguan News. Sichuan's reform of ownership of job-related results. 5 July 2024. https://cbgc.scol.com.cn/news/5166888
+58. China Securities Journal online. Report on 国办发〔2017〕80号 (page partly garbled when retrieved). 14 September 2017. https://cs.com.cn/xwzx/201709/t20170914_5474948.html
+59. People's Daily. Patent office press conference on the patent conversion campaign. 24 March 2026. http://paper.people.com.cn/rmrb/pc/content/202603/24/content_30147035.html
+60. National science and technology information portal. Report on the 2022 patent survey. 3 January 2023. https://www.ncsti.gov.cn/kjdt/xwjj/202301/t20230103_105850.html
+61. China National Intellectual Property Administration. 2025 China Patent Survey Report. March 2026. https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=205590&colID=88
+62. China National Intellectual Property Administration. Summary page for source 61. 3 April 2026. https://www.cnipa.gov.cn/art/2026/4/3/art_55_205608.html
+63. US National Science Foundation, NCSES. Science and Engineering Indicators, figure URD-18 (OECD MSTI 2020/1 data). https://ncses.nsf.gov/pubs/nsb20213/figure/URD-18
+64. Chen, Liu, Suárez Serrato, Xu. Notching R&D Investment with Corporate Income Tax Cuts in China. American Economic Review 111(7), 2021. https://www.aeaweb.org/doi/10.1257/aer.20191758
+65. Garcia-Macia, Kothari, Tao. Industrial Policy in China: Quantification and Impact on Misallocation. IMF Working Paper 2025/155, August 2025. https://www.imf.org/en/publications/wp/issues/2025/08/07/industrial-policy-in-china-quantification-and-impact-on-misallocation-568888
+66. Wang and Qian. NBER Working Paper 31021 on reforms of university intellectual property in China (IDEAS/RePEc record). https://ideas.repec.org/p/nbr/nberwo/31021.html
+67. Southern Weekly. Report on revoked high-tech enterprise certificates (undated page; URL path indicates February 2026). https://static.nfnews.com/content/202602/12/c12165237.html
+68. MERICS (Goreichy, Pradels, Gunter). Beijing attempts to trim overcapacity, but steers clear of structural issues. 1 October 2026. https://merics.org/en/comment/beijing-attempts-trim-overcapacity-steers-clear-structural-issues
+69. RAND (DiPippo, Sine, Lenain). China's Techno-Industrial Strategy in the Xi Era: Producing Under Pressure. RR-A4012-1, 2026. https://www.rand.org/content/dam/rand/pubs/research_reports/RRA4000/RRA4012-1/RAND_RRA4012-1.pdf
+70. Science and Technology Daily via Qiushi. Article by Liu Ru (Chinese Academy of Science and Technology for Development). 29 January 2026. https://www.qstheory.cn/20260129/3d5ad7af21174d01b029d2985abb1331/c.html
+71. Guangming Daily via Qiushi. Article by Wang Huibin (Chinese Academy of Social Sciences). 31 July 2026. https://www.qstheory.cn/20260731/583dd820962047b097f1a83e1cfe9315/c.html
+72. Huanqiu. State Council Information Office press conference with Vice-Minister Wu Zhaohui. 24 February 2023. https://m.huanqiu.com/article/4BpafTepK6C
+73. Xinhua via the State Council portal. Outline of the 14th Five-Year Plan and Long-Range Objectives through 2035. 13 March 2021. https://www.gov.cn/xinwen/2021-03/13/content_5592681.htm
+74. Xinhua. Report on the Work of the Government, delivered 5 March 2026. 13 March 2026. https://www.news.cn/politics/20260313/9e24773bf14649f59afe2d62550e48ce/c.html
+75. Science and Technology Daily. Jiangsu's revised regulation on promoting the transformation of results. 8 February 2026. https://www.stdaily.com/web/gdxw/2026-02/08/content_471801.html
+76. Science and Technology Daily. Shanghai's revised regulation on promoting the transformation of results. 7 December 2026. https://www.stdaily.com/web/gdxw/2026-12/07/content_625803.html
+77. Xinhua. Explainer on who can use the R&D super deduction. 9 October 2026. https://www.news.cn/fortune/20261009/fb16d03574a44a7983fa8bebf3eb7d84/c.html
