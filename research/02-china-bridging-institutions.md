@@ -11,7 +11,7 @@ Reading note. Amounts are in yuan; dollar figures are my own conversions at abou
 - The signature organisation is the new-type R&D institute (新型研发机构): 2,412 at end-2021, the last official count found [1][4]. A November 2026 investigation says fewer than four in ten operate substantively [1].
 - The best-documented deal structures come from the Jiangsu Industrial Technology Research Institute (JITRI, 江苏省产业技术研究院, founded 2013 [10]): subsidy tied to contract income, team-majority ownership, project managers with budget authority, and grants that convert to equity [12][14][15][16].
 - Assigning inventors most of the ownership in advance raised deal volume. The 40 national pilot units averaged 4.06 billion yuan a year of transfer, licence and equity contracts, double the pre-pilot level (reported December 2025) [23]. The one academic evaluation retrieved also finds a shift toward less creative research [35].
-- Firms pay and steer: enterprises made over 77% of national R&D spending in 2024 [23]. Huawei alone spent 2.7 billion yuan on university cooperation in 2021 [48].
+- Firms pay and steer: enterprises performed 77.7% of national R&D spending in 2024 (77.4% in 2025) [23]. Huawei alone spent 2.7 billion yuan on university cooperation in 2021 [48].
 - State capital acts as venture investor. Hefei's state entities held about 33.1% of memory-chip maker CXMT after its listing on 27 July 2026, about 1.1 trillion yuan on paper on the first day, when the whole company was valued at about 3.3 trillion yuan [57][83]. The same city has recorded losses [59], and in January 2025 the State Council ordered strict control of new county-level funds [60].
 - A national fund now targets the earliest stage: launched on 26 December 2025 with 100 billion yuan of central money, a 20-year life and a 70% floor for seed and start-up companies [63][64].
 - Professional transfer staff are thin: 18,248 full-time staff across 4,059 institutions in 2024 [20]. "Technology manager" (技术经理人) became a recognised occupation only in 2022 [38].
@@ -68,7 +68,7 @@ Reading note. Amounts are in yuan; dollar figures are my own conversions at abou
 - Incubation and markets: over 15,000 incubators with over 500,000 firms and teams; three national exchanges in Beijing, Shanghai and Shenzhen; national technology-contract value of 6.84 trillion yuan in 2024 against 2.83 trillion in 2020 [23].
 - Patents: in a 2023–2025 campaign universities and institutes inventoried their patents; 1.349 million were listed [unverified: figure from search summaries; the page text of [27] was unreadable]. Reported industrialisation rates at end-2025: 10.1% for universities and 17.2% for institutes [25]. "Use first, pay later" licences for small firms are promoted [24].
 
-**Results.** Contract value rose from 108.59 billion yuan (2019) to 226.91 billion (2024) [20][21]. In 2023 the average transfer, licence or equity deal was 639,000 yuan (about USD 90,000), and equity deals fell to 472 from 554 [22].
+**Results.** Contract value rose from 108.59 billion yuan (2019) to 226.91 billion (2024) [20][21]. The 2025 report, released on 23 December 2026, gives 233.85 billion yuan across 4,040 institutions (stream 11, not re-checked). In 2023 the average transfer, licence or equity deal was 639,000 yuan (about USD 90,000), and equity deals fell to 472 from 554 [22].
 
 **Why it works.** (Interpretation.) The working part is service to nearby firms: about 60% of transfer, licence and equity deals stayed local in 2023 [21]. Staff and validation money address the gap a park manager describes: university results sit at maturity level 3 to 5 while firms want 7 or more [43].
 
@@ -78,7 +78,7 @@ Reading note. Amounts are in yuan; dollar figures are my own conversions at abou
 
 ### 2.3 Ownership and reward rules
 
-**The national floor.** Article 45 of the law on promoting the transformation of scientific and technological achievements applies where an institution has no rule or agreement of its own. At least 50% of net income or equity goes to the people who made and transferred the result, or at least 5% of operating profit a year for three to five years if the institution exploits the result itself. Beijing's regulation raises the floor to 70% [31]. (The law was revised in 2015; the year is general knowledge, not stated in [31].) Cash rewards are taxed on half their amount [24].
+**The national floor.** Article 45 of the law on promoting the transformation of scientific and technological achievements applies where an institution has no rule or agreement of its own. At least 50% of net income or equity goes to the people who made and transferred the result, or at least 5% of operating profit a year for three to five years if the institution exploits the result itself. Beijing's regulation raises the floor to 70% [31]. (The law was amended on 29 August 2015 and the amendment has been in force since 1 October 2015; see stream 01, section 2.1.) Cash rewards are taxed on half their amount [24].
 
 **Mixed ownership (职务科技成果混合所有制).** Southwest Jiaotong University began sharing ownership with inventors in 2010 [33] and wrote it into a patent regulation in January 2016 under the principle "confirm rights first, transfer later" (先确权，后转化) [32]. In its best-known case the team holds 70% and the university 30% [33]. University figures: 14 results transferred in 2010–2015; 242 results divided, 24 companies founded and nearly 800 million yuan of investment attracted in 2016–2021 [32]. By end-2018, 45 Sichuan institutions used the policy [33].
 
@@ -102,13 +102,13 @@ Reading note. Amounts are in yuan; dollar figures are my own conversions at abou
 
 **Scale.**
 
-- Enterprises made over 77% of national R&D spending and held 73.7% of valid domestic invention patents in 2024 [23] (the R&D share is 77.7% in the national statistics bulletin; the patent share was not re-confirmed in the 24 December check).
+- Enterprises performed over 77% of national R&D spending and held 73.7% of valid domestic invention patents in 2024 [23] (the R&D share is 77.7% in the national statistics bulletin; the patent share was not re-confirmed in the 24 December check).
 - Firms commissioned 201.07 billion yuan of development, consulting and service contracts from universities and institutes in 2024; the report says this "grew 1.9-fold" on 2020 (增长1.9倍), which can mean 1.9 or 2.9 times the 2020 level [23]. In 2024, 1,329 institutions ran 19,772 joint R&D bodies and platforms with firms [20].
 - Huawei spent 2.7 billion yuan on university cooperation in 2021, about 1.6 billion of it in China [unverified: the China share was not found in the 24 December check], with over 300 universities and 900 research institutes [88]. It publishes "challenge problems" for academics [48].
 - CATL's 21C Innovation Laboratory (2019), one of Fujian's first four provincial laboratories: nearly 30 universities, over 10 institutes, nearly 100 joint projects and over 60 open-fund projects (January 2024) [49].
 - Firm philanthropy, which is not transfer: Tencent's New Cornerstone programme gives 10 billion yuan over 10 years from 2022 to basic research [50]. Glass-maker Cao Dewang's foundation pledged 10 billion yuan for Fuyao University of Science and Technology, approved in early 2025 [51].
-- Postdoctoral system: 4,971 workstations (the first enterprise one at Baosteel in 1994) beside 3,862 mobile stations in universities and institutes; 135,000 postdocs in post (reported November 2025); intake of 42,000 in 2024 against 12,000 in 2012 [52].
-- Innovation consortia: 23, involving 86 central state-owned enterprises and over 1,000 organisations (2026) [24].
+- Postdoctoral system: 4,971 workstations (the first enterprise one at Baosteel in 1994) beside 3,862 mobile stations in universities and institutes; 135,000 postdocs in post (reported November 2025); intake of 42,000 in 2024 against 12,000 in 2012 [52] [unverified: stream 03's check did not find the station and intake figures in search text].
+- Innovation consortia of central state-owned enterprises: 23, involving 86 such enterprises and over 1,000 organisations (State Council report of 27 May 2026) [24]; stream 01 reports 32 consortia led by 27 central SOEs with 1,200+ members after a fourth batch in December 2026 (not reconciled).
 
 **Why it works.** (Interpretation.) The buyer exists before the research starts, and firms hold most of the country's research money.
 
@@ -134,7 +134,7 @@ Reading note. Amounts are in yuan; dollar figures are my own conversions at abou
 
 **Why it works.** (Interpretation.) Hefei backed firms that already had technology and managers, in industries where the city's cheque decided the location. It sold when it could and reinvested.
 
-**Limits.** The CXMT gain is on paper until lock-ups end [57][59]. Imitators lost money: a Wuhan chip project cost the government about 15 billion yuan in 2021 [62]. In June 2026 a Jiangsu city asked local firms to audit their exposure to entities linked to robot-vacuum maker Dreame, whose venture fund manages 41.6 billion yuan, roughly 80% of it from local government funds [62]. Analysts describe duplicated bets across cities [56][62].
+**Limits.** The CXMT gain is on paper until lock-ups end [57][59]. Imitators lost money: a Wuhan chip project cost the government about 15 billion yuan in 2021 [62] (stream 04 reports the Wuhan project HSMC as having received 6.5 billion yuan by early 2019 before collapsing; whether this is the same project and measure is not established). In June 2026 a Jiangsu city asked local firms to audit their exposure to entities linked to robot-vacuum maker Dreame, whose venture fund manages 41.6 billion yuan, roughly 80% of it from local government funds [62]. Analysts describe duplicated bets across cities [56][62].
 
 **Minimum viable version.** (Interpretation.) Not a Hefei-size bet. The small form is the convertible grant of 2.1, or a facility that only co-invests behind a private lead investor, with no location quota. Cost: USD 2–5 million for five to eight projects (my estimate; JITRI tickets run from 8 million to about 100 million yuan [14][15]). Agreement needed: the finance ministry, the audit body and prosecutors, on tolerance of loss.
 
@@ -142,7 +142,7 @@ Reading note. Amounts are in yuan; dollar figures are my own conversions at abou
 
 - National Manufacturing Innovation Centres (国家制造业创新中心): the first two date from 2016; at least 33 existed by March 2025 against a target of about 40 by 2025. Each is a company plus an alliance. Shareholders are typically one or two large state or listed firms, several small technology firms and governments. Budgets are not public [71].
 - National Technology Innovation Centres (国家技术创新中心): 19 approved by March 2022, three comprehensive (Beijing-Tianjin-Hebei, Yangtze Delta, Greater Bay Area) and 16 by field. They are assessed every three years and told not to sell products or compete with universities for academic credit [72]. JITRI's incubation figures are reported inside the Yangtze Delta centre's system [13]. These centres are building 89 concept-validation centres and pilot platforms (2026) [24]. A current total was not found.
-- National high-tech zones (国家高新区): 178 in 2025 (169 in 2020), with 14.3% of GDP, about half of enterprise R&D, 46% of little giants and 70% of manufacturing innovation centres [73].
+- National high-tech zones (国家高新区): 179 in 2025, producing 20.4 trillion yuan or 14.5% of GDP (stream 01); a report of 7 November 2025 counted 178 (169 in 2020), with 14.3% of GDP, about half of enterprise R&D, 46% of little giants and 70% of manufacturing innovation centres [73].
 - National laboratories: no official list or count could be verified.
 
 **Why it works, and limits.** (Interpretation.) These labels give the organisations in 2.1 and 2.2 land, status and a claim on budgets. Their own results are hard to judge because finances are unpublished [71].
@@ -207,7 +207,7 @@ Two sources disagree on STAR Market value: 14.75 trillion yuan on 21 July 2026 [
 - 2008: Hefei backs BOE [53].
 - 2010: Southwest Jiaotong University starts sharing ownership with inventors [33].
 - 2013: JITRI [10], Tsinghua x-lab [78] and CASSTAR [82] founded.
-- 2015: revised national law (year from general knowledge) carries the Article 45 reward floor described in [31].
+- 2015: revised national law (amended 29 August 2015, in force 1 October 2015; stream 01) carries the Article 45 reward floor described in [31].
 - 2016: Southwest Jiaotong patent regulation [32]; first two manufacturing innovation centres [71]; Hefei backs CXMT [53].
 - 2017: JITRI pilots grant-then-equity [14]; Zhijiang Lab unveiled [19].
 - 2018: first university concept-validation centre, at Xi'an Jiaotong [39]; central guidance on reforming university-owned enterprises [46].
@@ -220,7 +220,7 @@ Two sources disagree on STAR Market value: 14.75 trillion yuan on 21 July 2026 [
 - January 2025: JITRI regulation in force [16]; State Council guidance on government investment funds [60].
 - November 2025: MIIT notice on pilot-scale platforms [42].
 - December 2025: State Council report to the legislature on research transfer [23]; National Venture Capital Guidance Fund launched [63].
-- May 2026: State Council follow-up report; revision of the law announced [24].
+- May 2026: State Council follow-up report; revision of the law said to be planned, with no timetable [24].
 - July 2026: CXMT lists on the STAR Market [57].
 - November 2026: The Paper's investigation of new-type R&D institutes [1].
 
@@ -255,7 +255,7 @@ All of this section is interpretation. Facts about Uzbekistan's laws, institutes
 
 **Preconditions China had, to check first.**
 
-- Firms that do R&D and can pay. Chinese enterprises fund over 77% of national R&D [23]. Where industrial R&D is thin, contract research has no buyer. Start in sectors where large firms already buy engineering services (stream 09).
+- Firms that do R&D and can pay. Chinese enterprises perform over 77% of national R&D (77.7% in 2024, 77.4% in 2025) [23]. Where industrial R&D is thin, contract research has no buyer. Start in sectors where large firms already buy engineering services (stream 09).
 - A dense supplier base that makes prototypes cheap, as in Shenzhen, Dongguan and Suzhou.
 - Local governments with money and land, competing with each other.
 - An exit. The STAR Market and trade buyers make equity worth holding [66]. Without an exit, paid R&D and licences matter more than stakes.

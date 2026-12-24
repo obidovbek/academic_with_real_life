@@ -6,17 +6,17 @@
 
 ## 1. Bottom line
 
-- Germany runs a division of labour co-financed by the federal government (Bund) and the states (Länder): 122 universities and 243 universities of applied sciences (Hochschulen für angewandte Wissenschaften, HAW) in 2025 [16] `[unverified]`, plus four non-university organisations with combined 2025 budgets of about €14.4bn (my sum of GWK figures; about €14.5bn if the Leibniz budget is €2.24bn, see 2.1) [14]. Only one of them, Fraunhofer, is built around contract research.
+- Germany runs a division of labour co-financed by the federal government (Bund) and the states (Länder): 122 universities and 243 (239 in the count used by stream 06) universities of applied sciences (Hochschulen für angewandte Wissenschaften, HAW) in 2025 [16] `[unverified]`, plus four non-university organisations with combined 2025 budgets of about €14.4bn (my sum of GWK figures; about €14.5bn if the Leibniz budget is €2.24bn, see 2.1) [14]. Only one of them, Fraunhofer, is built around contract research.
 - The Fraunhofer model (Fraunhofer-Modell) is a funding rule approved by the federal cabinet in 1973: base funding is capped at about one third and passed to institutes according to what they earn outside [1][6]. An institute loses base funding for too little industry income and also for too much [33][34].
 - Results for 2025: 75 institutes, 30,898 staff, €3.57bn business volume and record industrial revenue of €966m, an industry share of 31.0% by Fraunhofer's own measure [1].
 - People are the main transfer channel. Directors hold university chairs (276 joint appointments in 2025) [14]. About 10% of scientists leave each year, and 76% of leavers surveyed in 2024 aimed for industry [3].
 - The best causal evidence says a 1% larger Fraunhofer contract raises a client's sales growth by 1.3 percentage points and productivity growth by 0.8 points [35]. It uses Fraunhofer's internal project data and dates from 2019.
-- 2026 is a stress year. Fraunhofer has a structural deficit of about 2%, plans to cut about 1,200 full-time posts by end-2028 and drew €60m from its licence reserve in 2025 [1][38][39]. On 4 December 2026 Bund and Länder lowered the planned growth of institutional funding from 3% to 2% a year for 2028-2030 [15].
+- 2026 is a stress year. Fraunhofer has a structural deficit of about 2%, plans to cut about 1,200 full-time posts by end-2028 and drew on its licence reserve in 2025 (€231m at end-2025, €97m less than a year earlier according to section 3; a drawdown of €60m is also reported and the two figures are not reconciled) [1][38][39]. On 4 December 2026 Bund and Länder lowered the planned growth of institutional funding from 3% to 2% a year for 2028-2030 [15].
 - The SME layer around Fraunhofer (ZIM, IGF, INNO-KOM, Zuse institutes, Steinbeis) reaches firms that Fraunhofer does not. ZIM evaluates well (leverage 1.9), yet applications were stopped on 7 July 2026 for lack of budget [22][51].
 - Transfer policy at the university end is unstable. The planned transfer agency DATI was cancelled in October 2025 [46]. A narrower funding body for HAW, the Deutsche Anwendungsforschungsgemeinschaft (DAFG), was agreed on 4 December 2026 [15][72]; it bundles existing HAW programmes and is not a successor agency to DATI.
 - The weak side is demand and universities, not Fraunhofer. R&D intensity fell to 3.07% in 2025 on first trend data [19]. The 3.5% target for 2025 was missed and reset to 2030 [49]. Automotive R&D fell 4.7% in 2025 [19]. University IP negotiations average more than 18 months [16] `[unverified]`.
-- Copies hold where the host government keeps paying base funding (Bolzano) and break where self-financing is demanded (Chile) [11][55]. The UK's thirds target is only aspirational [33]. Brazil's EMBRAPII adapted the rule by accrediting existing institutes instead of building new ones [37].
-- Seed corrections. I found no evidence of a Fraunhofer USA wind-down in 2024-25: it was consolidated into three centres in 2020 and is still listed in January 2026 [1][10]. The Forschungscampus figure of €2m a year could not be confirmed.
+- Copies hold where the host government keeps paying base funding (Bolzano) and break where self-financing is demanded (Chile, where the biotechnology centre closed in 2021 although the affiliate survives) [11][55]. The UK's thirds target is only aspirational [33]. Brazil's EMBRAPII adapted the rule by accrediting existing institutes instead of building new ones [37].
+- Seed corrections. I found no evidence of a Fraunhofer USA wind-down in 2024-25: it was consolidated into three centres in 2020 and is still listed in January 2026 [1][10]. The Forschungscampus figure of €2m a year could not be confirmed here; stream 06 gives it from the initiative's homepage (not re-checked).
 
 ## 2. How it works
 
@@ -55,7 +55,7 @@
 - **Rule.** At least two thirds of contract research must be earned from industry contracts, licences and competitive public projects. At most one third is base funding, shared 90:10; buildings are funded 50:50 [1]. Headquarters distributes base funding by formula. In the version documented for the mid-2000s, an institute received 40% of its industry revenue as base funding if that revenue was 25-55% of its budget and only 10% outside that corridor, plus 40% of its EU income and 10% of its operating budget [34]. A UK government review of 2021 describes the same logic: an annual algorithm using staff, industrial income and EU income, in which too much or too little industry work lowers funding [33]. Current parameters are `[unverified]`: no 2025-26 source seen states them. Every five years two industry and two academic experts evaluate each institute; weak ones are put on special measures [33].
 - **Scale and results, 2025** [1]. Business volume €3,574m; contract research €3,152m; industrial revenue €966m (+11%), of which contracts €768m and licences €198m; public project revenue €1,254m (2024: €1,295m). Outside revenue covered 71.1% of the operating budget. Manufacturing supplied 48% of industrial revenue; international industry contracts were €217m. About 830 SMEs became new clients in 2024, with first orders averaging about €30,000; SME revenue was €202m in 2024 against €210m in 2021 [3].
 - **Why it works.** The UK review credits the tuned algorithm and the five-year evaluations [33]. *Interpretation:* the customer, not a ministry, decides which institute grows, and the ceiling stops institutes from becoming engineering offices.
-- **Limits.** Only base funding, about a third of the budget, grows with the Pact [39]. Federal project revenue fell 11% in 2025 [1]. The industry share was 36% in 2005 [40]. See section 5.
+- **Limits.** Only base funding, by rule at most a third and in 2025 about 29% of the operating budget (my calculation from the 71.1% covered by outside revenue), grows with the Pact [39]. Federal project revenue fell 11% in 2025 [1]. The industry share was 36% in 2005 [40]. See section 5.
 
 ### 2.4 People: joint appointments, doctoral researchers, transfer through heads (Transfer über Köpfe)
 
@@ -109,12 +109,12 @@
 - **EXIST** (since 1998, economy ministry): start-up grants for students and researchers. In July 2025 ten Startup Factories were selected, public-private bodies meant to raise at least half their budget privately [16][54]. Germany has 350-400 research-based start-ups a year on a narrow definition and 6,000-7,000 on a broad one [16].
 - **VIP+**: validation grants of up to €1.5m over up to 36 months, under a 2015 guideline [60, search only].
 - **Innovative Hochschule** (decided 2016): up to €550m in two five-year rounds, 2018-2022 and 2023-2027, shared 90:10. It funded 48 universities in round one and 55 in round two; at least half goes to HAW [29].
-- **DATI and DAFG.** The German Agency for Transfer and Innovation (DATI) received a concept in 2024 and a pilot with about 3,000 submissions, then was dropped: the research ministry said the coalition agreement no longer provides for DATI and the concept would not be pursued. This became public in October 2025 ([46] is dated 14 October 2025; the exact day, 9 October, is `[unverified]`), and the government confirmed it to the Bundestag on 11 November 2025 [73]. The DATIpilot funding line is to continue in another form [73]. On 4 December 2026 the GWK agreed the DAFG, which bundles three existing HAW programmes (Forschung an HAW, FH-Personal, Innovative Hochschule) with up to €1.614bn over nine years at 70:30 [15][72]. The DAFG is a separate project for HAW research funding, not a replacement for DATI's transfer mission. That is about €178m a year, or 4.6% of DFG's 2025 awards; HAW calls have single-digit success rates [45].
+- **DATI and DAFG.** The German Agency for Transfer and Innovation (DATI) received a concept in 2024 and a pilot with about 3,000 submissions, then was dropped: the research ministry said the coalition agreement no longer provides for DATI and the concept would not be pursued. This became public in October 2025 ([46] is dated 14 October 2025; the exact day, 9 October, is `[unverified]`), and the government confirmed it to the Bundestag on 11 November 2025 [73]. The DATIpilot funding line is to continue in another form [73]. On 4 December 2026 the GWK agreed the DAFG, which bundles three existing HAW programmes (Forschung an HAW, FH-Personal, Innovative Hochschule) with up to €1.614bn over nine years at 70:30 [15][72]. The DAFG is a separate project for HAW research funding, not a replacement for DATI's transfer mission. That is about €179m a year, or 4.6% of DFG's 2025 awards; HAW calls have single-digit success rates [45].
 - **Limits.** Universities often do not treat transfer as a core task, and transfer offices are under-resourced. About 70% of patent citations to German publications in biotechnology, machinery and aerospace come from foreign applicants, and about 90% in AI [16].
 
 ### 2.11 Long-term public-private platforms
 
-- **Forschungscampus** (since 2013): university, institutes and firms work under one roof for up to 15 years, in five-year phases with an evaluation before each. Nine were selected, eight are still funded, one ended in December 2025 [28].
+- **Forschungscampus** (since 2013; stream 06 dates the start of the initiative to August 2011): university, institutes and firms work under one roof for up to 15 years, in five-year phases with an evaluation before each. Nine were selected, eight are still funded, one ended in December 2025 [28].
 - **Spitzencluster** (2008-2017): 15 clusters, €600m. The 2014 evaluation found funded SMEs raised R&D by €1.36 per public euro; later authors questioned how robust German cluster evaluations are [61, search only].
 - **Zukunftscluster** (since 2019): 14 clusters, up to nine years in three-year phases with jury gates, up to €630m [58, search only].
 - *Interpretation:* the shared design is long duration bought with repeated exit gates.
@@ -159,7 +159,7 @@ High-Tech Strategies have existed since 2006; the first was presented on 30 Augu
 | Fraunhofer budget, GWK definition | €3,181m | 2025 | [14] |
 | Fraunhofer base funding | €1,178m (income statement); €1,035m (GWK); about €850m plus €120m defence (president) | 2025 | [1][14][39] |
 | Fraunhofer industrial revenue | €966m (contracts €768m, licences €198m) | 2025 | [1] |
-| Fraunhofer public project revenue | €1,254m (Bund €755m, Länder €186m, EU €157m) | 2025 | [1] |
+| Fraunhofer public project revenue | €1,254m (of which Bund €755m, Länder €186m, EU €157m; the remaining €156m is not broken down here) | 2025 | [1] |
 | Fraunhofer employees | 30,898 (-3.1%) | end-2025 | [1] |
 | Fraunhofer institutes | 75 (74 as at January 2026) | 2025 | [1] |
 | Fraunhofer priority patent filings | 538 (annual report); 518 (GWK) | 2025 | [1][14] |
@@ -179,7 +179,7 @@ High-Tech Strategies have existed since 2006; the first was presented on 30 Augu
 - 1949: Fraunhofer-Gesellschaft founded, 26 March [5].
 - 1954: first own institute [5].
 - 1973: cabinet approves the Fraunhofer model [6].
-- 1977: 9:1 Bund:Länder agreement [6].
+`- 1977: 9:1 Bund:Länder agreement [6] `[unverified: the year and the agreement could not be re-checked]`.`
 - 1994: Fraunhofer USA [9].
 - 1998: EXIST [16].
 - 2002: IP from university research assigned to the universities [16].
@@ -217,11 +217,11 @@ High-Tech Strategies have existed since 2006; the first was presented on 30 Augu
 
 **Copies and what they teach.**
 - UK Catapults (nine centres, created 2011): the thirds model is aspirational. Only the High Value Manufacturing Catapult comes close, and universities and SMEs say the target makes Catapults compete with them [33].
-- Chile: the centre closed when state co-financing ended [55].
+- Chile: the biotechnology centre closed on 31 December 2021 when state co-financing ended [55]; the affiliate Fraunhofer Chile still exists (section 2.7; stream 07).
 - EMBRAPII (Brazil, created 2013): pays up to one third of a unit's project portfolio, firms pay at least one third. It accredits existing institutes, about one applicant in ten, and removed two units in 2017. By June 2018 it had 504 projects worth R$802m. The authors of this assessment work for EMBRAPII [37]. It had 93 units in 2024 [63, search only].
 - SENAI (Brazil): 25 innovation institutes set up from 2012 with Fraunhofer IPK and MIT as advisers; SENAI added a 26th itself [12].
 - Manufacturing USA: 17 institutes (December 2024) [70, search only]; federal money matched at least 1:1 over 5-7 years [64, search only].
-- JITRI (Jiangsu, 2013): 52 institutes by end-2019 [66, search only] `[unverified: the figure 52 appears on a 2020 university page, the date end-2019 was not confirmed]`. See streams 03 and 07.
+- JITRI (Jiangsu, 2013): 52 institutes by end-2019 [66, search only] `[unverified: the figure 52 appears on a 2020 university page, the date end-2019 was not confirmed]`. See streams 02 and 07 (77 institutes in 2024, over 80 in 2025).
 
 ## 6. What this could mean for Uzbekistan
 
@@ -236,7 +236,7 @@ High-Tech Strategies have existed since 2006; the first was presented on 30 Augu
 6. Collective pre-competitive research through industry associations, as in IGF, for sectors with many small firms.
 
 **Preconditions**
-- Firms that buy R&D with their own money. German firms contract out about €32.7bn a year (2025) [19]; Uzbekistan's R&D is far below 0.5% of GDP.
+- Firms that buy R&D with their own money. German firms contract out about €32.7bn a year (2025) [19]; Uzbekistan's R&D is about 0.1% of GDP (0.08-0.09% in 2025 by stream 08's calculation).
 - Multi-year base funding with carry-over rights and financial autonomy for each institute.
 - A third income leg: competitive public projects.
 - Contract and IP rules that firms trust. Germany itself is slow here [16].
@@ -249,7 +249,7 @@ High-Tech Strategies have existed since 2006; the first was presented on 30 Augu
 - Ask the host region to co-fund, as Bolzano does [11].
 
 **What would probably fail**
-- A "Fraunhofer Uzbekistan" with buildings before demand, or a duty to become self-financing after a fixed number of years [55].
+- A "Fraunhofer Uzbekistan" with buildings before demand, or a duty to become self-financing after a fixed number of years [55]. Fraunhofer signed memoranda in Tashkent on 18 November 2026, without stated funding (stream 09), so the warning applies to a live plan.
 - Counting ministry or state-enterprise orders as industry revenue, or counting patents.
 - A new central transfer agency without agreement between ministries [46].
 - A high industry-share target without a ceiling: institutes become consultancies that compete with private firms [33].
@@ -266,7 +266,7 @@ High-Tech Strategies have existed since 2006; the first was presented on 30 Augu
 7. Is there causal evidence on firm effects after 2019, and for SMEs separately?
 8. What are the finances of each foreign affiliate, especially Fraunhofer USA?
 9. What happens to a Forschungscampus after 15 years?
-10. How do JITRI and other Chinese new-type R&D institutes apply an earned-revenue rule (streams 03 and 07)?
+10. How do JITRI and other Chinese new-type R&D institutes apply an earned-revenue rule (streams 02 and 07)?
 
 ## 8. Sources
 

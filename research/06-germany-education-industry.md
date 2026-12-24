@@ -11,12 +11,12 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 - Firms pay because the alternative costs more. Hiring one skilled worker from outside cost EUR 13,689 on average (2022/23), and firms kept 79% of their own graduates in 2024 [2][3].
 - That base is shrinking. New contracts fell to about 459,500 in 2026, the lowest since reunification and fewer than the 481,600 first-year students [1][18]. Only 18.7% of establishments trained in 2024 [2] [unverified: check found only the 2023 value, 18.8%].
 - Universities of applied sciences (Hochschulen für angewandte Wissenschaften, HAW) teach about 39% of all students (winter 2026/27) [18]. Their professors typically need a doctorate plus five years of professional practice, three of them outside higher education. This rule sits in state law, not federal law [22][23]. It is the cheapest strong instrument found in this stream, and the hardest to staff [25][26].
-- Dual study (duales Studium) pays about 136,000 students a salary while they study (winter 2025/26), 5% of all students [14] [unverified: check could not reach the source or find the figure elsewhere]. Its contracts are weakly regulated [17].
+- Dual study (duales Studium) pays about 136,000 students a salary while they study (winter 2025/26); their share of all students was 5.0% in 2024/25 [14] [unverified: check could not reach the source or find the figure elsewhere]. Its contracts are weakly regulated [17].
 - The engineering doctorate (Dr.-Ing.) is a job. Nearly 90% of engineering doctorates were done as employed research assistants (2012 study) [35] [unverified: check could not open the study], and a university engineering professor raised EUR 715,600 in third-party funds in 2024 [32]. Most doctorate holders later leave academia [37]. Germany transfers knowledge mainly by moving people. (Interpretation.)
 - Business money is smaller than the image suggests. Business paid EUR 1.7 billion of EUR 79.2 billion in higher-education spending in 2024, about 2% [33]. Business-funded endowed chairs were 0.76% of professorships in 2022 and have fallen since 2018 [41].
 - There is causal evidence for applied universities: regional patenting rose 6.8% in Switzerland [57], and in Germany the effect is larger where other research institutions already exist [58].
 - Exporting the system has mostly failed. A 2025 review of 14 countries says employer trust decides the outcome and names Uzbekistan as a case where it is missing [61][62] [unverified: check could not find or open [62]].
-- For Uzbekistan (interpretation): start with rules that cost little (a practice requirement for professors in applied fields, a compulsory practice semester, salaried project doctorates, professor-led transfer units). Leave the full dual system and campus real estate for later.
+- For Uzbekistan (interpretation): start with rules that cost little (a practice requirement for professors in applied fields, a compulsory practice semester, salaried project doctorates, professor-led transfer units). Leave the full dual apprenticeship system and campus real estate for later; note that Uzbekistan has already decreed dual higher education from 2027/28 (PF-209 of 29 September 2026, streams 08 and 09), so the question there is how to implement it.
 
 ## 2. How it works
 
@@ -26,9 +26,9 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 **Who runs it and who pays.** Chambers of industry and commerce (IHK) and chambers of crafts (HWK) are the competent bodies (zuständige Stellen). They register contracts, check that trainers are suitable, supervise training and hold the final examination [8]. Employers, unions and the state agree the training occupations, and the Federal Institute for Vocational Education and Training (Bundesinstitut für Berufsbildung, BIBB) prepares the regulations [8]. On the BIBB board, employers, unions, Länder and the federal government hold eight votes each [9]. Companies pay the apprentice and the trainers. In 2022/23 one apprentice cost EUR 26,210 gross per year and produced work worth EUR 18,124, so 69% of the cost came back during training (survey of about 3,200 firms) [3].
 
-**The rule and the incentive.** The law sets a minimum training allowance: EUR 724 per month in the first year for 2026 starters and EUR 764 for 2027 starters. The average collectively agreed allowance was EUR 1,209 in 2025 [4]. Hiring one external skilled worker cost EUR 13,689 on average in 2022/23, just under 59% of the net cost of a whole three-year apprenticeship [3]. In 2024 firms took on 79% of their graduates, and 86% in firms with 500 or more staff [2].
+**The rule and the incentive.** The law sets a minimum training allowance: EUR 724 per month in the first year for 2026 starters and EUR 764 for 2027 starters. The average collectively agreed allowance was EUR 1,209 in 2025 [4]. Hiring one external skilled worker cost EUR 13,689 on average in 2022/23, just under 59% of the net cost of a whole three-year apprenticeship according to [3] (the yearly figures above give 13,689 of 3 × 8,086 = 24,258, or 56.4%; the basis of the 59% should be checked). In 2024 firms took on 79% of their graduates, and 86% in firms with 500 or more staff [2].
 
-**Scale and results.** There were 1,211,800 apprentices on 31 December 2025 [6]. In 2024, 396,817 establishments trained, 18.7% of all. Of establishments with 250 or more staff, 81.7% trained; of micro firms, 9.7% [2]. In 2025 the unemployment rate was 3.6% for people with a vocational qualification, 3.3% for graduates and 21.3% for people with neither [2][59]. Youth unemployment was 7.6% in October 2026 against 15.9% in the EU [7]. Two official counts of new contracts in 2025 differ: 475,950 (BIBB, year to 30 September) [2] and 461,900 (Destatis, calendar year) [6]. The reference dates differ; the BIBB series is the standard.
+**Scale and results.** There were 1,211,800 apprentices on 31 December 2025 [6]. In 2024, 396,817 establishments trained, 18.7% of all [unverified: check found only the 2023 value, 18.8%]. Of establishments with 250 or more staff, 81.7% trained; of micro firms, 9.7% [2]. In 2025 the unemployment rate was 3.6% for people with a vocational qualification, 3.3% for graduates and 21.3% for people with neither [2][59]. Youth unemployment was 7.6% in October 2026 against 15.9% in the EU [7]. Two official counts of new contracts in 2025 differ: 475,950 (BIBB, year to 30 September) [2] and 461,900 (Destatis, calendar year) [6]. The reference dates differ; the BIBB series is the standard.
 
 **Why it works.** (Interpretation.) The firm trains its own future staff, so it accepts a cost. A body that employers govern sets and tests the standard, so other firms trust the certificate. Euler lists eleven elements behind the system, among them joint funding by state and business and social acceptance [61].
 
@@ -42,7 +42,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 **The rule.** Two types exist. One includes a full chamber apprenticeship (ausbildungsintegrierend). The other has long practice phases without it (praxisintegrierend) [15]. In 2024 there were 990 programmes of the second type and 565 of the first [13]. The German Science and Humanities Council (Wissenschaftsrat) recommended in 2013 that at least half the time be spent at the academic site, that about one third of credits be practice-based, and that only programmes with real coordination between the two sites be called dual [15].
 
-**Scale and results.** There were 136,188 dual students in winter 2025/26 including the vocational academies, the first fall since 2018/19. Their share of all students was 5.0% in 2024/25 [14]. DHBW had about 33,800 students and about 9,600 partner companies in 2024/25 [11]. BIBB's voluntary database listed 1,824 programmes and 113,526 students in 2024 (2004: 512 and 40,982) [13]. The Destatis-based figure is the more reliable; the database undercounts. A 2019 labour-market study found that graduates had a four-point higher chance of employment in their first years, that the advantage fades, and that they earn about as much as other HAW graduates [2]. Firms name practical relevance (78.7%) and early retention of staff (67.2%) as motives [16].
+**Scale and results.** There were 136,188 dual students in winter 2025/26 including the vocational academies, the first fall since 2018/19. Their share of all students was 5.0% in 2024/25 [14] [unverified: check could not reach the source]. DHBW had about 33,800 students and about 9,600 partner companies in 2024/25 [11]. BIBB's voluntary database listed 1,824 programmes and 113,526 students in 2024 (2004: 512 and 40,982) [13]. The Destatis-based figure is the more reliable; the database undercounts. A 2019 labour-market study found that graduates had a four-point higher chance of employment in their first years, that the advantage fades, and that they earn about as much as other HAW graduates [2]. Firms name practical relevance (78.7%) and early retention of staff (67.2%) as motives [16].
 
 **Why it works.** (Interpretation.) The firm pays for three years and gets a graduate who knows its processes. The student gets pay and a likely job. It depends on firms that can plan their staffing three years ahead.
 
@@ -52,7 +52,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 **What they are.** The heads of the Länder governments signed an agreement on 31 October 1968 that created Fachhochschulen as independent higher-education institutions with three-year courses leading to professional work [20]. North Rhine-Westphalia founded 15 on 1 August 1971 out of engineering schools and other colleges. Research was not planned at first [21]. [unverified: first foundings in Schleswig-Holstein in 1969; seen only in search results.]
 
-**Who runs them and who pays.** The Länder. Eurydice counts 239 institutions, over 40% of them non-state (page updated March 2026) [19]. They accounted for EUR 10.3 billion of the EUR 79.2 billion spent by all higher education in 2024 [33].
+**Who runs them and who pays.** The Länder. Eurydice counts 239 institutions, over 40% of them non-state (page updated March 2026) [19]; stream 05 quotes 243 for 2025 from another source (not reconciled). They accounted for EUR 10.3 billion of the EUR 79.2 billion spent by all higher education in 2024 [33].
 
 **The rule.** The federal framework law asks only for several years of professional practice (mehrjährige berufliche Praxis) [22]. The exact rule is in state law. In North Rhine-Westphalia a professor must show special achievements in applying science during at least five years of professional practice, at least three of them outside higher education [23]. The teaching load is 18 hours per week [24]. Courses usually include a semester of practical training [19].
 
@@ -66,7 +66,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 ### 2.4 The engineering doctorate as a job (Dr.-Ing.)
 
-**What it is.** The candidate is employed as a research assistant at a professor's chair, paid from the state budget or from project money, and writes the thesis alongside teaching and project work. A 2012 study by the academy of engineering sciences (acatech) put this path at nearly 90% of engineering doctorates, and doctorates done inside companies at probably under 10% [35].
+**What it is.** The candidate is employed as a research assistant at a professor's chair, paid from the state budget or from project money, and writes the thesis alongside teaching and project work. A 2012 study by the academy of engineering sciences (acatech) put this path at nearly 90% of engineering doctorates, and doctorates done inside companies at probably under 10% [35] [unverified: check].
 
 **Who pays.** Projects pay a large part. Third-party funds per university professor in engineering were EUR 715,600 in 2024, the highest of all subject groups. RWTH Aachen reached EUR 1,160,400 per professor [32]. Of EUR 10.7 billion in third-party funds in 2024, the federal government gave 3.4, the German Research Foundation (DFG) 3.2 and business 1.7 [33].
 
@@ -92,7 +92,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 **RWTH Aachen Campus.** Its websites report (operator's own figures) nearly 400 companies engaged, clusters of research centres on about 800,000 square metres, and buildings financed by private investors chosen by EU-wide tender. A company owned by the university and the city runs it [43].
 
-**Research Campus (Forschungscampus).** A federal initiative since August 2011: nine campuses, each with up to EUR 2 million per year for up to 15 years, in phases reviewed by a jury [45]. ARENA2036 in Stuttgart was founded in July 2013 as an association, has about 60 members and opened a research factory of about 10,000 square metres in 2017 [44].
+**Research Campus (Forschungscampus).** A federal initiative since August 2011: nine campuses selected (eight still funded, one ended in December 2025; stream 05), each with up to EUR 2 million per year [unverified: stream 05 could not confirm the amount] for up to 15 years, in phases reviewed by a jury [45]. ARENA2036 in Stuttgart was founded in July 2013 as an association, has about 60 members and opened a research factory of about 10,000 square metres in 2017 [44].
 
 **TUM and UnternehmerTUM.** UnternehmerTUM, the entrepreneurship centre at the Technical University of Munich (TUM), was founded in 2002 as a non-profit company [46][47]. TUM reported 103 start-ups founded in 2024 and over 1,100 teams supported [46]. The centre's head reported about 140 spin-offs in 2026 that raised about EUR 3 billion. This is self-reported, and the same report names the failures Sono Motors (2023) and Lilium (2024) [47].
 
@@ -173,7 +173,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 ## 5. Criticism, failures and limits
 
-- **The training base is eroding.** Company places fell by about 50,000 between 2024 and 2026 [1]. The share of establishments that train fell from 19.7% (2018) to 18.7% (2024) [2]. In 2026 more people started a degree than an apprenticeship [1][18]. Yet the shortage is mostly vocational: 111,200 of the 166,900 missing STEM workers in October 2026 are vocationally trained [60].
+- **The training base is eroding.** Company places fell by about 50,000 between 2024 and 2026 [1]. The share of establishments that train fell from 19.7% (2018) to 18.7% (2024) [2] [unverified: 2024 value; 18.8% was confirmed for 2023]. In 2026 more people started a degree than an apprenticeship [1][18]. Yet the shortage is mostly vocational: 111,200 of the 166,900 missing STEM workers in October 2026 are vocationally trained [60].
 - **The system leaves many out.** 2.76 million young adults had no qualification in 2024, 29.7% of contracts ended early in 2024, and 16.8% of applicants were still searching in 2026 while places stayed empty [1][2].
 - **Dual study is loosely regulated.** Binding clauses, missing coordination between firm and university, and wide pay gaps are documented [17]. The Wissenschaftsrat already complained in 2013 that the label covers programmes with little integration [15].
 - **The HAW practice rule has a supply problem.** Applicants are scarce and a retirement wave is due [25][26]. Research money per HAW professor is about one sixth of the university level (2024) [32].
@@ -186,7 +186,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 ## 6. What this could mean for Uzbekistan
 
-Everything in this section is interpretation. It assumes a rough picture of Uzbekistan that streams 08 and 09 check: a young population of about 37 to 38 million, academy institutes separate from teaching universities and enterprises, R&D far below 0.5% of GDP, strong state enterprises, and fast university growth since 2017.
+Everything in this section is interpretation. It assumes a rough picture of Uzbekistan that streams 08 and 09 check: a young population of about 37 to 38 million, academy institutes separate from teaching universities and enterprises, R&D of about 0.1% of GDP (stream 08), strong state enterprises, and fast university growth since 2017.
 
 **What could transfer, cheapest first**
 
@@ -210,7 +210,7 @@ One faculty of engineering, three years: the practice semester and enterprise th
 
 **What would probably fail**
 
-- Copying the whole dual apprenticeship system. It has taken hold in few countries, and the 2025 review names Uzbekistan as a place where employers and state do not yet trust each other enough [61][62].
+- Copying the whole dual apprenticeship system. It has taken hold in few countries, and the 2025 review names Uzbekistan as a place where employers and state do not yet trust each other enough [61][62] [unverified: check could not find or open [62]].
 - Building a campus for companies first. Aachen, Munich and Stuttgart added buildings to research strength and industrial density that already existed (section 2.6).
 - Giving applied universities doctoral rights and research targets early. Germany took almost 50 years to reach that point (1968 to 2016), and it may pull them away from practice.
 - Short donor-funded pilots without a domestic owner and budget [62].
