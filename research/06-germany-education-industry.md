@@ -52,7 +52,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 **What they are.** The heads of the Länder governments signed an agreement on 31 October 1968 that created Fachhochschulen as independent higher-education institutions with three-year courses leading to professional work [20]. North Rhine-Westphalia founded 15 on 1 August 1971 out of engineering schools and other colleges. Research was not planned at first [21]. [unverified: first foundings in Schleswig-Holstein in 1969; seen only in search results.]
 
-**Who runs them and who pays.** The Länder. Eurydice counts 239 institutions, over 40% of them non-state (page updated March 2026) [19]; stream 05 quotes 243 for 2025 from another source (not reconciled). They accounted for EUR 10.3 billion of the EUR 79.2 billion spent by all higher education in 2024 [33].
+**Who runs them and who pays.** The Länder. Eurydice counts 239 institutions, over 40% of them non-state (page updated March 2026) [19]; the EFI report of 2026 gives 243 for 2025, read on the page (see stream 05); the two counts are not reconciled. They accounted for EUR 10.3 billion of the EUR 79.2 billion spent by all higher education in 2024 [33].
 
 **The rule.** The federal framework law asks only for several years of professional practice (mehrjährige berufliche Praxis) [22]. The exact rule is in state law. In North Rhine-Westphalia a professor must show special achievements in applying science during at least five years of professional practice, at least three of them outside higher education [23]. The teaching load is 18 hours per week [24]. Courses usually include a semester of practical training [19].
 
@@ -94,7 +94,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 **RWTH Aachen Campus.** Its websites report (operator's own figures) nearly 400 companies engaged, clusters of research centres on about 800,000 square metres, and buildings financed by private investors chosen by EU-wide tender. A company owned by the university and the city runs it [43].
 
-**Research Campus (Forschungscampus).** A federal initiative since August 2011: nine campuses selected (eight still funded, one ended in December 2025; stream 05), each with up to EUR 2 million per year [unverified: stream 05 could not confirm the amount] for up to 15 years, in phases reviewed by a jury [45]. ARENA2036 in Stuttgart was founded in July 2013 as an association, has about 60 members and opened a research factory of about 10,000 square metres in 2017 [44].
+**Research Campus (Forschungscampus).** A federal initiative, dated to August 2011 here and to 2013 in stream 05 (neither date was found on a page that could be opened): nine campuses selected (eight still funded, one ended in December 2025; stream 05), each with up to EUR 2 million per year [unverified: stream 05 could not confirm the amount] for up to 15 years, in phases reviewed by a jury [45]. ARENA2036 in Stuttgart was founded in July 2013 as an association, has about 60 members and opened a research factory of about 10,000 square metres in 2017 [44].
 
 **TUM and UnternehmerTUM.** UnternehmerTUM, the entrepreneurship centre at the Technical University of Munich (TUM), was founded in 2002 as a non-profit company [46][47]. TUM reported 103 start-ups founded in 2024 and over 1,100 teams supported [46]. The centre's head reported about 140 spin-offs in 2026 that raised about EUR 3 billion. This is self-reported, and the same report names the failures Sono Motors (2023) and Lilium (2024) [47].
 
@@ -161,7 +161,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 - 1974: Berufsakademie Stuttgart starts with 122 students in 35 companies [12].
 - 2005: new Vocational Training Act [65].
 - 1 March 2009: DHBW gains university status [12].
-- August 2011: Research Campus initiative starts [45].
+- August 2011: Research Campus initiative starts [45] (stream 05 gives 2013; not settled on a page).
 - 2013: ARENA2036 founded (July) [44]; Wissenschaftsrat paper on dual study (October) [15].
 - 9 April 2014: Baden-Württemberg law first opens a doctoral right to an association of HAW [28].
 - 2016: Hochschule Fulda is the first HAW with its own doctoral right [29].
@@ -188,7 +188,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 ## 6. What this could mean for Uzbekistan
 
-Everything in this section is interpretation. It assumes a rough picture of Uzbekistan that streams 08 and 09 check: a young population of about 37 to 38 million, academy institutes separate from teaching universities and enterprises, R&D of about 0.1% of GDP (stream 08), strong state enterprises, and fast university growth since 2017.
+Everything in this section is interpretation. It assumes a rough picture of Uzbekistan that streams 08 and 09 check: a young population of about 37 to 38 million, academy institutes separate from teaching universities and enterprises, R&D of about 0.1% of GDP (0.08-0.09% in 2025 by stream 08's calculation), strong state enterprises, and fast university growth since 2017.
 
 **What could transfer, cheapest first**
 

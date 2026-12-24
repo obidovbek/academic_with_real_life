@@ -8,7 +8,7 @@
 
 - Germany runs a division of labour co-financed by the federal government (Bund) and the states (Länder): 122 universities and 243 (239 in the count used by stream 06) universities of applied sciences (Hochschulen für angewandte Wissenschaften, HAW) in 2025 [16], plus four non-university organisations with combined 2025 budgets of about €14.4bn (my sum of GWK figures) [14]. Only one of them, Fraunhofer, is built around contract research.
 - The Fraunhofer model (Fraunhofer-Modell) is a funding rule: the federal cabinet approved largely results-dependent base funding in principle in 1973 [6]; today base funding is at most one third and is passed to institutes largely according to what they earn outside [1][3]. An institute loses base funding for too little industry income and also for too much [33][34].
-- Results for 2025: 75 institutes, 30,898 staff, €3.57bn business volume and record industrial revenue of €966m, an industry share of 31.0% by Fraunhofer's own measure [1].
+- Results for 2025: 75 institutes (Annual Report 2025; Fraunhofer's profile page read in December 2026 gives 74 institutes and independent research units, see stream 07), 30,898 staff, €3.57bn business volume and record industrial revenue of €966m, an industry share of 31.0% by Fraunhofer's own measure [1].
 - People are the main transfer channel. Directors hold university chairs (276 joint appointments in 2025) [14]. About 10% of scientists leave each year, and 76% of leavers surveyed in 2024 aimed for industry [3].
 - The best causal evidence says a 1% larger Fraunhofer contract raises a client's sales growth by 1.3 percentage points and productivity growth by 0.8 points [35]. It uses Fraunhofer's internal project data and dates from 2019.
 - 2026 is a stress year. Fraunhofer has a structural deficit of about 2%, plans to cut about 1,200 full-time posts by end-2028 and drew on its licence reserve in 2025 (€231m at end-2025, €97m less than a year earlier, of which €60m went to balance the budget) [1][38][39]. On 4 December 2026 Bund and Länder lowered the planned growth of institutional funding from 3% to 2% a year for 2028-2030 [15].
@@ -140,7 +140,7 @@ High-Tech Strategies have existed since 2006; the first was presented on 30 Augu
 | Metric | Value | Year | Source |
 |---|---|---|---|
 | Gross domestic R&D spending | €137.1bn (+3.8%) | 2024 | [17] |
-| R&D intensity | 3.17% (Destatis); 3.13% (EFI); 3.12% (Stifterverband) | 2024 | [17][16][19] |
+| R&D intensity | 3.13% (EFI report 2026, read on the page); 3.17% (later Destatis release, page could not be opened in the check); 3.12% (Stifterverband) | 2024 | [17][16][19] |
 | R&D intensity, first trend data | 3.07% | 2025 | [19] |
 | National target | 3.5% by 2025 missed; reset to 2030 | 2026 | [17][49] |
 | Business internal R&D | €92.9bn (2024: €92.5bn) | 2025 | [19] |
@@ -221,7 +221,7 @@ High-Tech Strategies have existed since 2006; the first was presented on 30 Augu
 - EMBRAPII (Brazil, created 2013): pays up to one third of a unit's project portfolio, firms pay at least one third. It accredits existing institutes, about one applicant in ten, and removed two units in 2017. By June 2018 it had 504 projects worth R$802m. The authors of this assessment work for EMBRAPII [37]. It had 93 units in 2024 [63, search only].
 - SENAI (Brazil): 25 innovation institutes set up from 2012 with Fraunhofer IPK and MIT as advisers; SENAI added a 26th itself [12].
 - Manufacturing USA: 17 institutes (December 2024) [70, search only]; federal money matched at least 1:1 over 5-7 years [64, search only].
-- JITRI (Jiangsu, 2013): 52 institutes by end-2019 [66, search only] `[unverified: the figure 52 appears on a 2020 university page, the date end-2019 was not confirmed]`. See streams 02 and 07 (77 institutes in 2024, over 80 in 2025).
+- JITRI (Jiangsu, 2013): 52 institutes by end-2019 [66, search only] `[unverified: the figure 52 appears on a 2020 university page, the date end-2019 was not confirmed]`. See streams 02 and 07 (77 institutes in March 2024, read on the page; "over 80" is unverified).
 
 ## 6. What this could mean for Uzbekistan
 
