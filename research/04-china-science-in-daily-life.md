@@ -1,21 +1,21 @@
 # China: science applied to everyday life and the real economy - concrete cases
 
-> Stream 04 | researched 24 December 2026 | status: draft, not yet independently verified
+> Stream 04 | researched 24 December 2026 | status: partially verified 24 December 2026 (33 claims, mostly search-result evidence because source pages could not be opened; see Verification log)
 
 Reading notes. 1 mu = 1/15 ha; yuan figures are nominal. In section 8, (F) = page opened and read in this session; (S) = search-result summary only (page blocked or not opened), so less certain. University-side rules are covered in streams 01-03, Uzbekistan's own system in streams 08-09.
 
 ## 1. Bottom line
 
 - The cheapest well-documented tool is the Science and Technology Backyard (科技小院, STB): agricultural master's students live in a village for most of the degree and write the thesis on the farmers' problem. First opened in 2009 in Quzhou, Hebei; 1,800+ at 157 institutions in all 31 provinces by May 2025 [1].
-- The national rule obliges the university to pay only transport, insurance and at least 50 yuan per student per day on site; the host supplies board and lodging [4][5]. Reported effect: Quzhou county rose from 62.8% to 79.6% of attainable grain yield in five years [9]; a 2005-2015 campaign reached 20.9 million farmers, with yields up 10.8-11.5% and nitrogen use down 15-18% [11][12]. The authors are the programme's founders; no independent evaluation was found.
-- Science and technology commissioners (科技特派员) are the staff version: researchers posted to villages or firms keep salary, post and promotion rights for five years and may hold equity [16]. Last national headcount found: 739,000 (2019) [17].
-- Commercial hardware spreads faster than advice: plant-protection drones rose from 251,000 (2024) to 300,000+ (2025) [28][29]; Xinjiang cotton was 97% mechanised in 2025 [35].
-- Mulched drip irrigation (膜下滴灌) scaled on Xinjiang Production and Construction Corps (XPCC) farms from 26,000 mu (1999) to 6.13 million mu (2006) [33], but plastic residue accumulates and total water use rose because saved water irrigated new land [39][40][41].
+- The national rule obliges the university to pay only transport, insurance and at least 50 yuan per student per day on site [unverified in the 24 December 2026 check: notice not reachable, figure not found by search]; the host supplies board and lodging [4][5]. Reported effect: Quzhou county rose from 62.8% to 79.6% of attainable grain yield in five years [9]; a 2005-2015 campaign reached 20.9 million farmers, with yields up 10.8-11.5% and nitrogen use down 14.7-18.1% [11][12]. The authors are the programme's founders. The one impact evaluation with outside economists (2018 survey of 2,000 smallholders in 135 villages, North China Plain) finds a smaller effect: wheat yield up about 0.23 standard deviation, no significant gain for maize; one co-author is from the founders' university, so it is not fully independent [111].
+- Science and technology commissioners (科技特派员) are the staff version: researchers posted to villages or firms keep salary, post and promotion rights for five years and may hold equity [16]. Last national headcount found: 739,000 (2019) [17] [unverified: figure not found again in the 24 December 2026 check].
+- Commercial hardware spreads faster than advice: plant-protection drones rose from 251,000 (2024; another source says 201,000 [115]) to 300,000+ (2025) [28][29][114]; Xinjiang cotton was 97% mechanised in 2025 [35].
+- Mulched drip irrigation (膜下滴灌) scaled on Xinjiang Production and Construction Corps (XPCC) farms from 26,000 mu (1999) to 6.13 million mu (2006) [33] [unverified: source not opened, figures not found by search], but plastic residue accumulates and total water use rose because saved water irrigated new land [39][40][41].
 - Chinese institutes and firms already run drip and saline-land demonstration sites in Uzbekistan (near Tashkent since 2012; later Kashkadarya, Syrdarya, Muynak), claiming over 50% water saved and doubled cotton yields. Every figure is self-reported; some are inconsistent [44][45][46][48].
 - City models differ: Shenzhen is enterprise-led, Hefei uses municipal state capital as a venture investor, Hangzhou combines fiscal rules with light-touch service, Xi'an has an institute that incubates firms it does not run [57][60][65][69]. Chinese analysts warn that these are hard to copy [60][64].
 - High-speed rail, electric vehicles and solar share a pattern (my synthesis): state-organised consortia of universities, institutes and firms, a very large first market, and two decades of continuity [72][75][79]. The same pattern produced subsidy dependence, overcapacity and frauds [81][101][103].
 - Science in society has a legal base: the Science and Technology Popularisation Law (科学技术普及法) was revised on 25 December 2024 [92]; scientific literacy reached 16.74% in 2025 (rural 12.02%) against targets of 15% for 2025 and 25% for 2035 [93][94].
-- Caution: over 80% of Chinese policy experiments were sited where success was likelier, so pilot results overstate what roll-out delivers [99].
+- Caution: over 80% of Chinese policy experiments were positively selected on local economic development (sited in richer places), so pilot results overstate what roll-out delivers [99].
 
 ## 2. How it works
 
@@ -26,18 +26,18 @@ Reading notes. 1 mu = 1/15 ha; yuan figures are nominal. In section 8, (F) = pag
 **Who runs and pays.** Universities and institutes run them; the Ministry of Education (MOE), the Ministry of Agriculture and Rural Affairs (MARA) and the China Association for Science and Technology (CAST) jointly list and support them [4][5]. The notices state no central budget amount: the training unit funds transport, personal insurance and the student allowance; the host provides board, lodging and safety [4]. The underlying research was paid from national research programmes [9].
 
 **Exact rules.**
-- Allowance of at least 50 yuan per student per day actually spent on site [4][5].
+- Allowance of at least 50 yuan per student per day actually spent on site [4][5] [unverified in the 24 December 2026 check]. The 2022 notice also requires at least 2 agricultural professional-degree students per backyard and at least 120 days of residence a year (People's Daily summary of [5], search result only).
 - Priority in enrolment quota for agricultural professional degrees; backyard training quality is an indicator in degree-programme evaluation; MARA folds backyards into local extension and farmer training [5].
 - Caps per institution by annual professional-master's intake: under 100 students, up to 20 backyards; 100 to 500, up to 80; 500 or more, up to 170. Up to 5 clusters (集群) per institution, each of at least 5 backyards, by region or by industry [4].
 - Work norm (May 2025): each backyard surveys 30 households, monitors 50 plots and runs a demonstration plot of at least 100 mu (6.7 ha), using a shared trial template called "2+X", since widened to "3+X/4+X" [1].
 
 **Scale.** 780 backyards at 68 units in the first national list (July 2022) [6]; 1,000+ by July 2023 [2]; 1,800+ at 157 institutions in 31 provinces plus XPCC by May 2025, with 14 international backyards in 11 countries [1]. A China-Africa programme begun in 2019 had trained 60+ students from 12 African countries by early 2023 [13]; the Food and Agriculture Organization co-hosted a trainers' course in July 2023 [2]. I found no backyard in Central Asia.
 
-**Results.** Zhang et al. (Nature, 2016): 71 lead farmers in Quzhou rose from 67.9% to 97.0% of attainable wheat-maize yield in five years, the county's 93,074 households from 62.8% to 79.6% [9][10]. Cui et al. (Nature, 2018): in 2005-2015, 1,152 researchers and about 200,000 extension and agribusiness staff reached 20.9 million farmers in 452 counties; yields rose 10.8-11.5%, nitrogen use fell 15-18%, stated benefit US$12.2 billion [11][12]. A 2025 Quzhou saline demonstration plot reported yield +40%, water -30%, income +795 yuan per mu [1].
+**Results.** Zhang et al. (Nature, 2016): 71 lead farmers in Quzhou rose from 67.9% to 97.0% of attainable wheat-maize yield in five years, the county's 93,074 households from 62.8% to 79.6% [9][10]. Cui et al. (Nature, 2018): in 2005-2015, 1,152 researchers and about 200,000 extension and agribusiness staff reached 20.9 million farmers in 452 counties; yields rose 10.8-11.5%, nitrogen use fell 14.7-18.1%, stated benefit US$12.2 billion [11][12]. Li et al. (China Agricultural Economic Review 15(1), 2023), using a 2018 survey of 2,000 smallholders in 135 villages of the North China Plain, estimate that backyards raised wheat yield by about 0.23 standard deviation with no significant maize effect; the authors are economists from Huazhong Agricultural, Nanjing Agricultural and Wageningen universities plus Weifeng Zhang of CAU, first author of the 2016 paper [111]. A 2025 Quzhou saline demonstration plot reported yield +40%, water -30%, income +795 yuan per mu [1].
 
 **Why it works (documented).** The degree depends on solving a local problem; residence gives daily contact; backyards serve larger "new business entities" first and neighbours copy; students lease land (one team leased 67 ha in 2023) and start service companies [3]. A reply letter from Xi Jinping to CAU backyard students in May 2023 gave political cover [7].
 
-**Limits.** The 2016 authors state that the model needs substantial personnel and money [9]. I found no cost per backyard and no evaluation by outsiders; a 2025 modelling paper notes that backyards share little of the research cost [14].
+**Limits.** The 2016 authors state that the model needs substantial personnel and money [9]. I found no cost per backyard and no fully independent evaluation (the nearest is [111], with one CAU co-author); a 2025 modelling paper notes that backyards share little of the research cost [14].
 
 ### 2.2 Commissioners (科技特派员) and public extension
 
@@ -51,28 +51,28 @@ Reading notes. 1 mu = 1/15 ha; yuan figures are nominal. In section 8, (F) = pag
 
 **Money and law at provincial level.** Fujian's measures of 30 December 2025 pay 20,000 yuan a year per provincial individual commissioner, half of it as a lump sum for transport, phone and living costs only after a passed assessment; team and legal-entity commissioners get post-subsidies up to 500,000 yuan; whole-chain projects up to 1 million yuan [21]. Fujian's 2026-2028 plan adds order-style and menu-style matching of demand and experts on a cloud platform, three-grade assessment and a separate title-review track [22]. Nanping's regulation, in force since 1 January 2026, is the first local law on commissioners: the sending unit keeps paying salary, budget lines and accident insurance are required, and diligent failure is exempt from liability [23].
 
-**Scale.** 846,000 commissioners in 2017 [19] and 739,000 serving about 65 million farmers in 2019 [17]. The 2019 figure is from a page I read, the 2017 one from a search summary; definitions may differ. A 2019 Xinhua summary credits commissioners with 11,500 enterprises or cooperatives founded and, as of 2017, about 30,000 benefit communities [18].
+**Scale.** 846,000 commissioners in 2017 [19] and 739,000 serving about 65 million farmers in 2019 [17] [unverified: neither headcount was found again in the 24 December 2026 check; only the 65 million farmers figure reappeared, in the 2019 Xinhua text]. The 2019 figure is from a page I read, the 2017 one from a search summary; definitions may differ. A 2019 Xinhua summary credits commissioners with 11,500 enterprises or cooperatives founded and, as of 2017, about 30,000 benefit communities [18].
 
 **Limits.** Chinese commentary reports diminishing returns from pilot to national roll-out, uneven regional results, mismatch between supply and farmers' demand, and commissioners lacking marketing and management skills [17]. Ordinary township extension agents are often diverted to administrative work; a 2020 study finds that one reform cut time spent on extension while the "three rights" reform raised it [24][25].
 
 ### 2.3 Juncao, drones, e-commerce villages
 
 - **Juncao (菌草).** Grass used as mushroom substrate and fodder, developed at Fujian Agriculture and Forestry University by Lin Zhanxi (1986, per a search summary of a UN note) [26]. Reported reach: 107 countries and regions, 403 international courses, 16,738 trainees (September 2025) [27]. A United Nations project has run since 2017, funded through the UN Peace and Development Trust Fund; the UN page lists activities but no outcome evaluation [26].
-- **Drones.** 251,000 plant-protection drones treated 2.67 billion mu-times (about 178 million hectare-treatments) in 2024; one drone covers about 1,000 mu a day against 10-15 mu by hand [28]. Over 300,000 drones and 3 billion mu-times by end-November 2025 [29]. DJI claims 600,000+ of its agricultural drones in use worldwide at end-2025 (company figure) [30]. Diffusion runs through commercial service teams, not public extension (my reading of [28]).
+- **Drones.** 251,000 plant-protection drones treated 2.67 billion mu-times (about 178 million hectare-treatments) in 2024; one drone covers about 1,000 mu a day against 10-15 mu by hand [28]. Sources disagree on 2024: a 2026 commentary gives a fleet of 201,000 [115], and a Farmers' Daily/DJI white paper gives "over 2.6 billion mu-times" (search results only). Over 300,000 drones [29], a fleet figure also given by MARA on 22 January 2026, which states the annual operating area as over 460 million mu (area, not mu-times) [114]; the 3 billion mu-times by end-November 2025 in [29] is [unverified]. DJI claims 600,000+ of its agricultural drones in use worldwide at end-2025 (company figure) [30]. Diffusion runs through commercial service teams, not public extension (my reading of [28]).
 - **E-commerce.** 7,780 "Taobao villages" in 2022 [31]; rural online retail of 3 trillion yuan and farm-product online sales of 783.31 billion yuan in 2025, with 20.074 million rural online merchants [32].
 
 ### 2.4 Water-saving irrigation and Xinjiang cotton
 
-- **Scale-up.** XPCC mulched drip grew from 26,000 mu (1999) to 6.13 million mu (2006), 87% of its cotton area [33]; Xinjiang has over 1.86 million ha (2025 paper) [34]. In 2025 cotton machine-picking exceeded 90% and overall mechanisation reached 97% [35]; Xinjiang produced 6.165 million tonnes of lint, 92.8% of the national total, at 158.6 kg per mu (about 2.4 t/ha) [36].
-- **National.** Irrigation-water effective utilisation coefficient 0.580 in 2024 (0.576 in 2023); water-saving irrigated area 638 million mu in 2024 [37][38].
-- **Limits.** Residual film averages 126 kg/ha in Xinjiang cotton fields and 237 kg/ha in the south (2025 review) [39]. Studies find total water use rose as efficiency improved; one national study attributes about 22% of irrigated-area expansion to efficiency gains, and groundwater fell in the Yanqi basin after drip expansion [40][41]. Xinjiang cotton has faced a US import presumption of forced labour since 21 June 2022, while the Cotton Campaign ended its boycott call on Uzbek cotton on 10 March 2022 [42][43].
+- **Scale-up.** XPCC mulched drip grew from 26,000 mu (1999) to 6.13 million mu (2006), 87% of its cotton area [33] [unverified: source not opened, figures not found by search]; Xinjiang has over 1.86 million ha (2025 paper) [34]. In 2025 cotton machine-picking exceeded 90% and overall mechanisation reached 97% [35]; Xinjiang produced 6.165 million tonnes of lint, 92.8% of the national total, at 158.6 kg per mu (about 2.4 t/ha) [36].
+- **National.** Irrigation-water effective utilisation coefficient 0.580 in 2024 (0.576 in 2023); water-saving irrigated area 638 million mu in 2024 [unverified: area not found by search; the coefficient is confirmed] [37][38].
+- **Limits.** Residual film averages 126 kg/ha in Xinjiang cotton fields and 237 kg/ha in the south (2025 review) [39] [unverified: review not opened; other studies seen in search results give different values, e.g. a survey mean of 216.9 kg/ha and 46-281 kg/ha after 5-30 years of mulching in Alar]. Studies find total water use rose as efficiency improved; one national study attributes about 20% of irrigated-area expansion to efficiency gains [41], and in the Yanqi basin the groundwater table fell by 8-16 m in 2000-2020 as mulched drip and irrigated area expanded, while soil salinity improved [40]. Xinjiang cotton has faced a US import presumption of forced labour since 21 June 2022, while the Cotton Campaign ended its boycott call on Uzbek cotton on 10 March 2022 [42][43].
 
 ### 2.5 Chinese agricultural science in Uzbekistan and Central Asia
 
 - **Institute.** The Xinjiang Institute of Ecology and Geography of the Chinese Academy of Sciences (CAS) has run a drip demonstration of about 5 ha near Tashkent since 2012 with an Uzbek research partner, claiming cotton yields 2-3 times higher and over 50% water saved; it has trained 97 Central Asian master's and doctoral students [44]. Kasan, Kashkadarya, 2021: 105 mu, 404 kg per mu, 140% above flood irrigation [45]. Since 2023 a saline-land package near Muynak: the same page gives 303 kg per mu (about 4.5 t/ha) and also 5 t/ha [46].
 - **Firms.** Xinjiang Tianye Water-Saving installed 7 drip systems on 6,100 mu (about 407 ha) in Bayaut district, Syrdarya, under a December 2019 contract covering equipment, planters and sprayers, and Chinese technicians; no price was published [48]. A Shanghai Cooperation Organisation (SCO) demonstration park opened in Syrdarya in 2021 [49]. A Shouguang greenhouse builder reports about 100 ha of greenhouses in Uzbekistan [54].
 - **Universities.** Northwest A&F University (Yangling) reports 8 overseas parks in Central Asia, including a water-saving park with Tashkent State Agrarian University (claimed +50% yield, -50% water, -40% investment cost) [50][51]; the SCO training base in Yangling counted 2,400+ trainees by June 2025 [52]. In October 2026 Tashkent State Agrarian University and the Andijan Institute of Agriculture and Agrotechnologies signed memoranda with it [53].
-- **Limits.** All figures come from implementers. A journalistic account treats the work as environmental diplomacy and says only about 5% of Uzbek arable land used water-saving technology [47], against an official Uzbek claim of 61% of irrigated area by end-2025 [55] [unverified: embassy page not opened; definitions differ]. Uzbek farmers reportedly complain of coercion and debt in the domestic drip roll-out [56] [unverified: page blocked].
+- **Limits.** All figures come from implementers. A journalistic account treats the work as environmental diplomacy and says only about 5% of Uzbek arable land used water-saving technology (no year or source given in the search summary of the article) [47], against an official Uzbek claim of 61% of irrigated area by end-2025 [55] [unverified: embassy page not opened]. Other official releases give 2.6 million ha or 60% (early 2026) [112] and 2.8 million ha or nearly 65% (November 2026) [113]. The gap is largely one of definition: the official total counts laser land levelling, flexible pipes, film-lined furrows and similar measures; an Uzbek foreign-ministry page (search summary only) gives for 2019-2025 drip on 664,000 ha, sprinklers on 124,000 ha and laser levelling on 1.6 million ha. Drip alone is thus about 15% of roughly 4.3 million irrigated ha (my arithmetic). No independent measurement was found for either figure. Uzbek farmers reportedly complain of coercion and debt in the domestic drip roll-out [56] [unverified: page blocked].
 
 ### 2.6 City ecosystems: seven short cases
 
@@ -97,7 +97,7 @@ Reading notes. 1 mu = 1/15 ha; yuan figures are nominal. In section 8, (F) = pag
 ### 2.8 Science in society
 
 - **Law.** Revised 25 December 2024, 60 articles (previously 34): popularisation is equal in importance to innovation (Art. 4); September is national science popularisation month (Art. 7); CAST is the main social force (Art. 17); institutes and universities must support staff who do it (Art. 22); it counts in professional-title evaluation (Art. 43) [92].
-- **Measurement.** Share of citizens with scientific literacy (公民具备科学素质的比例): 15.37% in 2024 [109]; 16.74% in 2025, with urban 19.36%, rural 12.02%, farmers 10.42% and the elderly 6.45% [93]. Targets: over 15% by 2025, 25% by 2035 [94].
+- **Measurement.** Share of citizens with scientific literacy (公民具备科学素质的比例): 15.37% in 2024 [109]; 16.74% in 2025 (ages 18-69), with urban 19.36%, rural 12.02%, farmers 10.42% and the elderly 6.45% [93] (the farmer and elderly figures were not re-checked). Targets: over 15% by 2025, 25% by 2035 [94].
 - **Infrastructure, 2025.** 24.4 billion yuan of funding, 79.74% from government; 2.25 million staff, 311,200 of them full-time; 1,988 venues with 338 million visits; 9,562 institutes and universities opened to the public, with 29.1 million visits [95].
 - **Schools.** A January 2025 MOE guideline requires each primary and secondary school to have at least one science vice-principal (科学副校长) from universities, institutes, museums or technology firms [96]. No national count was found.
 
@@ -105,7 +105,7 @@ Reading notes. 1 mu = 1/15 ha; yuan figures are nominal. In section 8, (F) = pag
 
 **Documented facts.**
 - Leadership background: technocrats were 2% of full Central Committee members in 1982, over 50% in 1997 and 17.6% in 2017; in the Politburo 18 of 24 in 2002 and 2 of 25 in 2017 (Cheng Li) [97]. The "engineers rule" explanation is therefore weak for recent years (my inference).
-- Method: local pilots under central oversight, then extension ("experimentation under hierarchy", Heilmann) [98]. Wang and Yang find that over 80% of experiments were sited where success was likelier, with local effort that does not carry over [99].
+- Method: local pilots under central oversight, then extension ("experimentation under hierarchy", Heilmann) [98]. Wang and Yang (633 experiments, 1980-2020) find that over 80% show positive selection on a locality's economic development, with local effort that does not carry over [99].
 - Cadre incentives: the claim that officials are promoted for growth is contested; Shih, Adolph and Liu (2012) find that factional ties matter more [100].
 - Career rules tie application to advancement: backyard quality in degree evaluation [5], five-year job retention and a separate title review for commissioners [16][22], popularisation in title evaluation [92], explicit loss tolerance for state funds [62].
 
@@ -121,14 +121,16 @@ Reading notes. 1 mu = 1/15 ha; yuan figures are nominal. In section 8, (F) = pag
 | Metric | Value | Year | Source |
 |---|---|---|---|
 | Backyards nationally | 1,800+ at 157 institutions | May 2025 | [1] |
-| Minimum resident-student allowance | 50 yuan per day | rules of 2022, 2024 | [4][5] |
+| Minimum resident-student allowance | 50 yuan per day [unverified] | rules of 2022, 2024 | [4][5] |
 | Quzhou share of attainable yield | 62.8% to 79.6% | five years, published 2016 | [9] |
 | National campaign | 20.9 million farmers; yield +10.8-11.5% | 2005-2015 | [11][12] |
-| Commissioners nationally | 846,000; 739,000 | 2017; 2019 | [19]; [17] |
-| Plant-protection drones | 251,000; 300,000+ | 2024; Jan-Nov 2025 | [28]; [29] |
+| Backyard effect, outside-led evaluation | wheat +0.23 standard deviation; maize not significant | survey 2018, published 2023 | [111] |
+| Commissioners nationally | 846,000; 739,000 [both unverified] | 2017; 2019 | [19]; [17] |
+| Plant-protection drones | 251,000 (or 201,000); 300,000+ | 2024; 2025 | [28] ([115]); [29][114] |
 | Xinjiang lint cotton | 6.165 million t; 92.8% of national | 2025 | [36] |
 | Irrigation-water utilisation coefficient | 0.580 | 2024 | [37] |
-| Residual film, Xinjiang cotton fields | 126 kg/ha mean | 2025 review | [39] |
+| Residual film, Xinjiang cotton fields | 126 kg/ha mean [unverified] | 2025 review | [39] |
+| Uzbekistan, area under "water-saving technologies" (official) | 2.6 million ha, 60%; 2.8 million ha, nearly 65% | early 2026; November 2026 | [112]; [113] |
 | CAS demonstration near Tashkent | about 5 ha; claimed >50% water saved | since 2012 | [44] |
 | Tianye drip project, Syrdarya | 6,100 mu (about 407 ha) | 2020 | [48] |
 | Shenzhen research intensity | 6.46% or 6.67% | 2024 | [58]; [59] |
@@ -160,10 +162,10 @@ Reading notes. 1 mu = 1/15 ha; yuan figures are nominal. In section 8, (F) = pag
 
 ## 5. Criticism, failures and limits
 
-- **Evidence is produced by implementers.** Backyard results, commissioner statistics and every Uzbek demonstration figure are self-reported; favourable site selection is systematic in Chinese pilots [99]. Chinese commentary reports diminishing returns when the commissioner pilot was generalised [17].
+- **Evidence is produced by implementers.** Backyard results (apart from one outside-led evaluation with smaller effects [111]), commissioner statistics and every Uzbek demonstration figure are self-reported; favourable site selection is systematic in Chinese pilots [99]. Chinese commentary reports diminishing returns when the commissioner pilot was generalised [17].
 - **Regular extension remains weak.** Township agents are pulled into administrative work and reform effects are mixed [24][25]. Backyards and commissioners are workarounds, not a repaired extension service (my reading).
 - **Irrigation side effects.** Plastic residue in soil, rebound in total water use, groundwater decline [39][40][41].
-- **Subsidy scale.** Kiel Institute estimate: 221 billion euros of industrial subsidies in 2019, 1.73% of GDP, three to nine times the level of large OECD economies; BYD received 2.1 billion euros in 2022 [103].
+- **Subsidy scale.** Kiel Institute estimate: 221 billion euros of industrial subsidies in 2019, 1.73% of GDP, at least three to four times the level of large EU and OECD economies relative to GDP, and up to nine times in a broader study measured against company sales; BYD received 2.1 billion euros in 2022 [103].
 - **Overcapacity.** Solar makers lost billions of yuan in 2024 (Longi 8.6 billion, TCL Zhonghuan 9.8 billion, Tongwei 7.04 billion) and a capacity buy-out plan stalled [81]. Car-industry margins fell to roughly 4% in 2024-2025 amid regulator interventions against price wars [105].
 - **Failed bets and fraud.** Wuhan's HSMC chip project, founded in 2017 with a district-government stake by people without chip experience, received 6.5 billion yuan by early 2019 and collapsed; similar failures occurred in Chengdu and Nanjing [101]. The former head of Tsinghua Unigroup received a suspended death sentence for corruption in May 2025 [102].
 - **Copying city models.** A Luoyang party research report and a Jinan report, cited by analysts, warn that Hefei's and Hangzhou's approaches failed or would fail elsewhere [60][64]. In January 2025 the State Council told local guidance funds not to serve investment attraction and told counties to limit new funds [104].
@@ -201,9 +203,9 @@ Interpretation, not fact. It rests on the Chinese evidence above; Uzbek conditio
 
 - Current national number of commissioners after the move to MARA, and whether registration has replaced selection.
 - Full cost per backyard and per student, and who pays for supervisors' time.
-- Any independent or randomised evaluation of backyards; status of a 2020 review article that one fetch reported as retracted [unverified: not confirmed by a second source].
+- Any fully independent or randomised evaluation of backyards (so far only [111]); status of a 2020 review article that one fetch reported as retracted [unverified: not confirmed by a second source; a search on 24 December 2026 found no retraction notice].
 - Third-party yield and water results of Chinese demonstration sites in Uzbekistan, and the price per hectare of the drip packages.
-- Why Uzbek water-saving coverage is given as 5% in one source and 61% in another [47][55].
+- Why Uzbek water-saving coverage is given as 5% in one source and 60-65% in others [47][55][112][113]: the official definition is broad (see 2.5), but the 5% figure has no stated source or year, and nobody has measured actual water saved.
 - Exact definition of the "2+X" trial template [unverified: not read in a primary source].
 - National count of science vice-principals and any evidence of effect on pupils.
 - State funding of the 863 electric-vehicle projects (sources seen conflict; none reported here).
@@ -253,8 +255,8 @@ Titles in quotation marks are verbatim; other entries describe the page.
 37. Xinhua, irrigation-water coefficient, 22 July 2025. https://www.news.cn/politics/20250722/5021b68625584ddf81f24b774f2bc836/c.html (S)
 38. Guangming Online, water-saving irrigation area, 29 September 2025. https://economy.gmw.cn/2025-09/29/content_38319797.htm (S)
 39. ScienceDirect, review of residual film in Xinjiang cotton fields, 2025. https://www.sciencedirect.com/science/article/pii/S2667010025002823 (S)
-40. PubMed Central, irrigation efficiency and irrigated-area expansion in China. https://pmc.ncbi.nlm.nih.gov/articles/PMC12038004/ (S)
-41. Environmental Research Letters, irrigation-efficiency paradox, 2022. https://iopscience.iop.org/article/10.1088/1748-9326/ac8606 (S)
+40. Scientific Reports, 2025, "Study on the evolution of ecological environment and irrigation behavior since mulched drip irrigation in Yanqi basin, Xinjiang" (PubMed Central; description corrected and full text read on 24 December 2026). https://pmc.ncbi.nlm.nih.gov/articles/PMC12038004/ (F)
+41. Zhang et al., "Divergent trends in irrigation-water withdrawal and consumption over mainland China", Environmental Research Letters 17:094001, 2022 (national study; about 20% figure). https://iopscience.iop.org/article/10.1088/1748-9326/ac8606 (S)
 42. CSIS, Uyghur Forced Labor Prevention Act analysis, June 2022. https://www.csis.org/analysis/uyghur-forced-labor-prevention-act-goes-effect (S)
 43. Business and Human Rights Resource Centre, Cotton Campaign ends Uzbek boycott call, March 2022. https://business-humanrights.org/en/latest-news/uzbekistan-cotton-campaign-ends-call-for-global-boycott-of-uzbek-cotton (S)
 44. Chinese Academy of Sciences (Xinhua text), water-saving cooperation in Central Asia, 3 September 2025. https://english.cas.cn/newsroom/cas_media/202509/t20250903_1052684.shtml (F)
@@ -312,7 +314,7 @@ Titles in quotation marks are verbatim; other entries describe the page.
 96. China Education Online, MOE《中小学科学教育工作指南》, 22 January 2025. https://news.eol.cn/yaowen/202501/t20250122_2653098.shtml (F)
 97. Cheng Li, China-US Focus, technocrats in the Xi and Jiang-Hu eras, 6 September 2022. https://www.chinausfocus.com/2022-CPC-congress/chinese-technocrats-20-how-technocrats-differ-between-the-xi-era-and-jiang-hu-eras (F)
 98. Sebastian Heilmann, "Experimentation under Hierarchy: Policy Experiments in the Reorganization of China's State Sector, 1978-2008", Harvard CID Working Paper 172, 2008. https://www.hks.harvard.edu/centers/cid/publications/faculty-working-papers/cid-working-paper-no.-172 (F)
-99. Shaoda Wang, David Y. Yang, "Policy Experimentation in China: The Political Economy of Policy Learning", NBER Working Paper 29402. https://nber.org/papers/w29402 (S)
+99. Shaoda Wang, David Y. Yang, "Policy Experimentation in China: The Political Economy of Policy Learning", NBER Working Paper 29402 (the 80% figure is in the working paper; published in Journal of Political Economy 133(7), 2025). https://nber.org/papers/w29402 (S)
 100. Shih, Adolph, Liu, "Getting Ahead in the Communist Party", American Political Science Review 106(1), 2012. https://www.cambridge.org/core/product/B22B6ACD187AD664CCCD6497E6A165BE (S)
 101. ChinaTalk, 36Kr investigation of HSMC (translation), 30 March 2021. https://www.chinatalk.media/p/billion-dollar-heist-how-scammers (F)
 102. Caixin Global, sentencing of former Tsinghua Unigroup chairman, 15 May 2025. https://www.caixinglobal.com/2025-05-15/china-sentences-former-chip-magnate-to-death-with-reprieve-for-corruption-102319727.html (S)
@@ -324,3 +326,55 @@ Titles in quotation marks are verbatim; other entries describe the page.
 108. National Bureau of Statistics, household income 2025, 19 January 2026. https://www.stats.gov.cn/xxgk/jd/sjjd2020/202601/t20260119_1962340.html (S)
 109. Xinhua, 2024 scientific literacy result, 27 May 2025. https://www.news.cn/tech/20250527/bcd4f1ea3e3a4e64bd047609f66c35fb/c.html (S)
 110. US Trade Representative, Section 301 fact sheet, March 2018. https://ustr.gov/about-us/policy-offices/press-office/fact-sheets/2018/march/section-301-fact-sheet (S)
+111. Li F., Feng S., Zhang W., Heerink N. and others, "Improving smallholder farmer's soil nutrient management: the effect of science and technology backyards in the North China plain", China Agricultural Economic Review 15(1):134-158, 2023. https://www.emerald.com/insight/content/doi/10.1108/CAER-10-2021-0197/full/xml (S; added 24 December 2026)
+112. Government of Uzbekistan, "Issues of enhancing water-use efficiency discussed" (2.6 million ha, 60%). https://gov.uz/en/news/view/127613 (S; added 24 December 2026)
+113. Daryo, Uzbekistan water conservation (2.8 million ha, nearly 65%), 11 November 2026. https://daryo.uz/en/2026/11/11/uzbekistan-steps-up-water-conservation-saves-10-69bn-cubic-meters/ (S; added 24 December 2026)
+114. People's Daily Online, MARA: agricultural drone fleet over 300,000, annual operating area over 460 million mu, 22 January 2026. https://finance.people.com.cn/n1/2026/0122/c1004-40650671.html (S; added 24 December 2026)
+115. Eastmoney commentary on agricultural drones in the 14th Five-Year Plan (201,000 plant-protection drones as of 2024), 3 February 2026. https://caifuhao.eastmoney.com/news/20260203201112166582770 (S; added 24 December 2026)
+
+## Verification log
+
+Independent spot-check, 24 December 2026. Important limit: the page-fetch tool could not reach any host tried (gov.cn, moe.gov.cn, stdaily.com, ideas.repec.org, finance.sina.com.cn, gov.uz, globalvoices.org, nber.org), so apart from rows marked "read" (PubMed abstracts and one PubMed Central full text) every verdict rests on search-result summaries of the named page. That is weak evidence.
+
+| # | Claim (short) | Verdict | Evidence (source URL, what it says) | Change made |
+|---|---|---|---|---|
+| 1 | Zhang 2016: 71 lead farmers 67.9% to 97.0%, county 62.8% to 79.6%, 93,074 households | confirmed | Read: PubMed abstract, https://doi.org/10.1038/nature19368, same figures | none |
+| 2 | Cui 2018: 1,152 researchers, 20.9 million farmers, 452 counties, yield +10.8-11.5%, US$12.2 billion | confirmed | Read: PubMed abstract, https://doi.org/10.1038/nature25785. The abstract says "numerous" extension and agribusiness staff; the "about 200,000" was not checked | none |
+| 3 | Nitrogen use down 15-18% | corrected | Same abstract: "decreased by 14.7-18.1%" | 15-18% changed to 14.7-18.1% (sections 1, 2.1) |
+| 4 | No independent evaluation of backyards exists | corrected | Search summary of https://www.emerald.com/insight/content/doi/10.1108/CAER-10-2021-0197/full/xml: 2,000 smallholders, 135 villages, wheat +0.23 standard deviation, maize not significant; co-author Weifeng Zhang is at CAU | Sections 1, 2.1, 3, 5, 7 now cite [111] and say "not fully independent" |
+| 5 | 780 backyards at 68 units, first list 2022 | confirmed | Search summary of Xinhua text at https://kjt.nmg.gov.cn/kjdt/mtjj/202208/t20220824_2110060.html: 780 backyards, 68 training units, 31 provinces and XPCC | none |
+| 6 | Allowance of at least 50 yuan per student per day | unconfirmed | gov.cn and moe.gov.cn unreachable; two searches found no text with the figure. People's Daily on the 2022 notice (https://paper.people.com.cn/rmrbwap/html/2022-03/25/nw.D110000renmrb_20220325_3-07.htm) gives other rules: at least 2 students, at least 120 days a year | Marked [unverified] (sections 1, 2.1, 3); the two 2022 rules added |
+| 7 | 846,000 commissioners in 2017 | unconfirmed | Two searches found no source with the figure; cited page was already a 404 | Marked [unverified] (2.2, 3) |
+| 8 | 739,000 commissioners serving 65 million farmers in 2019 | unconfirmed | Headcount not found; "about 65 million farmers" appears in the 2019 Xinhua text (https://www.chinanews.com/gn/2019/10-20/8984473.shtml) | Marked [unverified] (1, 2.2, 3) |
+| 9 | 11,500 enterprises or cooperatives; 30,000 benefit communities as of 2017 | confirmed | Search summary of the same Xinhua text | none |
+| 10 | 251,000 plant-protection drones, 2.67 billion mu-times in 2024 | contradicted | Neither figure found; https://caifuhao.eastmoney.com/news/20260203201112166582770 gives 201,000 as of 2024; Farmers' Daily/DJI white paper gives "over 2.6 billion mu-times" (https://news.mydrivers.com/1/1070/1070591.htm) | Both fleet figures now stated (1, 2.3, 3) |
+| 11 | Over 300,000 drones in 2025 | confirmed | Search summary of https://finance.people.com.cn/n1/2026/0122/c1004-40650671.html (MARA vice-minister, 22 January 2026) | [114] added |
+| 12 | 3 billion mu-times by end-November 2025 | unconfirmed | Not found; MARA gives "annual operating area over 460 million mu", a different unit | Marked [unverified]; MARA figure added |
+| 13 | Xinjiang cotton 2025: 6.165 million t, 92.8%, 158.6 kg per mu | confirmed | Search summary of https://www.stats.gov.cn/sj/sjjd/202512/t20251226_1962155.html: 38.875 million mu at 158.6 kg per mu (product 6.166 million t); national 6.641 million t; press reports give 6.165 million t and 92.8% | none |
+| 14 | Xinjiang cotton 2025: 97% mechanised, machine picking over 90% | confirmed | Search summary of https://www.yzwb.net/news/yw/202604/t20260427_346814.html (secondary) | none |
+| 15 | XPCC mulched drip 26,000 mu (1999) to 6.13 million mu (2006), 87% of cotton | unconfirmed | One search, nothing found; NDRC page not reachable | Marked [unverified] (1, 2.4) |
+| 16 | Irrigation-water coefficient 0.580 in 2024 | confirmed | Search summary of https://paper.people.com.cn/rmrbhwb/pc/content/202507/22/content_30089335.html (Ministry of Water Resources reports) | none |
+| 17 | Water-saving irrigated area 638 million mu in 2024 | unconfirmed | Not found; only the 2024 addition of 16.358 million mu of high-efficiency area | Marked [unverified] (2.4) |
+| 18 | Residual film 126 kg/ha mean, 237 kg/ha in southern Xinjiang | unconfirmed | Not found; other studies give 216.9 kg/ha (survey mean) and 46-281 kg/ha (https://journal.hep.com.cn/fase/EN/10.15302/J-FASE-2025627) | Marked [unverified] (2.4, 3) |
+| 19 | About 22% of irrigated-area expansion due to efficiency gains | corrected | Search summary of https://iopscience.iop.org/article/10.1088/1748-9326/ac8606: "nonnegligible contribution (about 20%)" | 22% changed to 20%; source [41] title corrected |
+| 20 | Groundwater fell in the Yanqi basin after drip expansion | confirmed | Read: full text, https://doi.org/10.1038/s41598-025-97991-4: table dropped 8-16 m in 2000-2020, "irrigation paradox", salinity improved | Detail added; source [40] was mislabelled as the national study and is corrected |
+| 21 | Cotton Campaign ended its Uzbek boycott call on 10 March 2022 | confirmed | Search summary of https://www.cottoncampaign.org/news/cotton-campaign-ends-its-call-for-a-global-boycott-of-cotton-from-uzbekistan and ILO | none |
+| 22 | Uzbek water-saving coverage: 5% (journalistic) against 61% (official) | contradicted | 5%: search summary of https://globalvoices.org/2025/09/17/china-is-helping-uzbekistan-save-the-aral-sea/ ("only five percent of the arable land", no source or year). Official: https://gov.uz/en/news/view/127613 (2.6 million ha, 60%); https://daryo.uz/en/2026/11/11/uzbekistan-steps-up-water-conservation-saves-10-69bn-cubic-meters/ (2.8 million ha, nearly 65%). Exact 61% embassy figure not found. Official total includes laser levelling (1.6 million ha) and other measures; drip 664,000 ha | 2.5, 3 and 7 now give all figures and the definitional explanation; [112][113] added |
+| 23 | Uzbek farmers complain of coercion and debt (The Diplomat) | unconfirmed | Two searches did not find the article at all | Existing [unverified] marks kept |
+| 24 | Scientific literacy 16.74% in 2025; urban 19.36%, rural 12.02% | confirmed | Search summary of https://www.stdaily.com/web/gdxw/2026-09/29/content_590022.html and Xinhua-based reports. Farmers 10.42% and elderly 6.45% not found | Note added in 2.8 |
+| 25 | Literacy 15.37% in 2024; target over 15% by 2025 | confirmed | Search summary of https://www.news.cn/tech/20250527/bcd4f1ea3e3a4e64bd047609f66c35fb/c.html. The 25% target for 2035 was not seen | none |
+| 26 | Popularisation law revised 25 December 2024; 60 articles (was 34); September month | confirmed | Search summary of https://www.stdaily.com/web/gdxw/2024-12/25/content_278768.html and Xinhua text. Article numbers and the title-evaluation clause not checked | none |
+| 27 | Over 80% of experiments "sited where success was likelier" | corrected | Search summary of https://nber.org/papers/w29402: "more than 80% ... positive sample selection in terms of a locality's economic development"; 633 experiments, 1980-2020 | Wording made exact (1, 2.9); journal publication noted in [99] |
+| 28 | Kiel: 221 billion euros, 1.73% of GDP (2019), "three to nine times" OECD | corrected | Search summary of https://www.ifw-kiel.de/publications/foul-play-on-the-scale-and-scope-of-industrial-subsidies-in-china-32738: figures confirmed; "at least three to four times" relative to GDP, up to nine relative to company sales. 2.1 billion euros in 2022 seen, BYD not named in the summary | Ratio wording corrected (5) |
+| 29 | New-energy vehicles 2025: 16.49 million, 47.9%, 2.62 million exported | confirmed | Search summary of https://www.jetro.go.jp/biznews/2026/01/801411bcbc15f719.html and China Daily (exports 2.615 million) | none |
+| 30 | Solar: 317 GW added in 2025 | confirmed | Search summary of https://m.gmw.cn/2026-02/21/content_1304350363.htm: 316.574 GW newly grid-connected | none |
+| 31 | High-speed rail 50,000 km at end-2025 | confirmed | Search summary of https://www.chinanews.com.cn/cj/2026/06-22/10645076.shtml and Xinhua (50,400 km) | none |
+| 32 | Urban-rural income ratio 2.31 in 2025 | confirmed | Search summary of https://www.stats.gov.cn/sj/zxfbhjd/202601/t20260119_1962340.html (down from 2.34) | none |
+| 33 | A 2020 backyard review article was retracted | unconfirmed | One search found no such retraction notice | Existing [unverified] mark kept, note added |
+
+- Checked: 33 claims. Confirmed 17, corrected 5, unconfirmed 9, contradicted 2.
+- Evidence quality: 4 rows rest on text actually read (1-3 from PubMed abstracts, 20 from a PubMed Central full text); all others on search summaries, because no cited page could be opened in this session. "Confirmed" there means "a search summary of the named page gives the same figure".
+- Could not check at all: the 2024 backyard notice [4] (allowance, caps, clusters); the count of 1,800+ backyards at 157 institutions [1]; the commissioner opinion's five-year rules [16]; the Fujian and Nanping rules [21]-[23]; every Chinese demonstration figure in Uzbekistan [44]-[54]; city cases (2.6); the US import presumption date of 21 June 2022 [42]; the 2035 literacy target. The hosts were unreachable and the search budget was spent on higher-priority items.
+- Systematic weakness: figures in 2.2-2.4 that rest on search-only sources (commissioner headcounts, drone counts, XPCC drip areas, residual film, water-saving area) failed re-checking most often; six of the nine "unconfirmed" verdicts are there. Two source entries ([40], [41]) described the wrong paper, which suggests other "(S)" entries may also be mislabelled.
+- The transferable core for Uzbekistan (backyard model, section 6) depends on rules in [4] and [16] that this check could not open; they should be read in the original before a guide is written from this dossier.
+

@@ -1,21 +1,21 @@
 # Germany: how education and research careers weave companies into academic life
 
-> Stream 06 | researched 24 December 2026 | status: draft, not yet independently verified
+> Stream 06 | researched 24 December 2026 | status: partially verified 24 December 2026 (29 claims, checked from search-result snippets only because the source pages could not be opened; see Verification log)
 
-Reading note. [unverified] marks an item seen only in search results. Lines marked Interpretation are my reading, not a finding. Fraunhofer and contract research are in stream 05, the China comparison in stream 07, Uzbekistan's dual-training projects in stream 09.
+Reading note. [unverified] marks an item seen only in search results. Lines marked Interpretation are my reading, not a finding. A mark of the form [unverified: check ...] was added by the independent check of 24 December 2026 and means the checker could not confirm the item; see the Verification log. Fraunhofer and contract research are in stream 05, the China comparison in stream 07, Uzbekistan's dual-training projects in stream 09.
 
 ## 1. Bottom line
 
 - Germany has no single academia-industry programme. It has a chain of rules, one at each level of education, that put a company into a learner's timetable or a researcher's pay slip: apprenticeship, dual study, universities of applied sciences, the salaried engineering doctorate, and company buildings on campus. (Interpretation.)
 - The base is dual vocational training: 1.21 million apprentices at the end of 2025 [6] in 324 recognised occupations (2026) [5]. Companies pay for it. The net cost was EUR 8,086 per apprentice per year in 2022/23, about EUR 9.7 billion in total [2][3].
 - Firms pay because the alternative costs more. Hiring one skilled worker from outside cost EUR 13,689 on average (2022/23), and firms kept 79% of their own graduates in 2024 [2][3].
-- That base is shrinking. New contracts fell to about 459,500 in 2026, the lowest since reunification and fewer than the 481,600 first-year students [1][18]. Only 18.7% of establishments trained in 2024 [2].
+- That base is shrinking. New contracts fell to about 459,500 in 2026, the lowest since reunification and fewer than the 481,600 first-year students [1][18]. Only 18.7% of establishments trained in 2024 [2] [unverified: check found only the 2023 value, 18.8%].
 - Universities of applied sciences (Hochschulen für angewandte Wissenschaften, HAW) teach about 39% of all students (winter 2026/27) [18]. Their professors typically need a doctorate plus five years of professional practice, three of them outside higher education. This rule sits in state law, not federal law [22][23]. It is the cheapest strong instrument found in this stream, and the hardest to staff [25][26].
-- Dual study (duales Studium) pays about 136,000 students a salary while they study (winter 2025/26), 5% of all students [14]. Its contracts are weakly regulated [17].
-- The engineering doctorate (Dr.-Ing.) is a job. Nearly 90% of engineering doctorates were done as employed research assistants (2012 study) [35], and a university engineering professor raised EUR 715,600 in third-party funds in 2024 [32]. Most doctorate holders later leave academia [37]. Germany transfers knowledge mainly by moving people. (Interpretation.)
+- Dual study (duales Studium) pays about 136,000 students a salary while they study (winter 2025/26), 5% of all students [14] [unverified: check could not reach the source or find the figure elsewhere]. Its contracts are weakly regulated [17].
+- The engineering doctorate (Dr.-Ing.) is a job. Nearly 90% of engineering doctorates were done as employed research assistants (2012 study) [35] [unverified: check could not open the study], and a university engineering professor raised EUR 715,600 in third-party funds in 2024 [32]. Most doctorate holders later leave academia [37]. Germany transfers knowledge mainly by moving people. (Interpretation.)
 - Business money is smaller than the image suggests. Business paid EUR 1.7 billion of EUR 79.2 billion in higher-education spending in 2024, about 2% [33]. Business-funded endowed chairs were 0.76% of professorships in 2022 and have fallen since 2018 [41].
 - There is causal evidence for applied universities: regional patenting rose 6.8% in Switzerland [57], and in Germany the effect is larger where other research institutions already exist [58].
-- Exporting the system has mostly failed. A 2025 review of 14 countries says employer trust decides the outcome and names Uzbekistan as a case where it is missing [61][62].
+- Exporting the system has mostly failed. A 2025 review of 14 countries says employer trust decides the outcome and names Uzbekistan as a case where it is missing [61][62] [unverified: check could not find or open [62]].
 - For Uzbekistan (interpretation): start with rules that cost little (a practice requirement for professors in applied fields, a compulsory practice semester, salaried project doctorates, professor-led transfer units). Leave the full dual system and campus real estate for later.
 
 ## 2. How it works
@@ -58,7 +58,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 **Scale and results.** Fachhochschulen had 1,110,300 of 2,859,800 students in winter 2026/27 (38.8%; 40.8% with the colleges of public administration) [18]. In 2022, 43.5% of the 51,161 professorships were at HAW [24]. In a 2015 survey, over 90% of HAW deans in mechanical and electrical engineering said that at least three quarters of their professors came from industry [26]. Swiss data show regional patent counts 6.8% higher after an applied university opened [57]. A German study finds a positive effect that is much larger where other research institutions already exist [58].
 
-**Research and doctorates.** The federal programme for HAW research grew from EUR 10.5 million (2005) to EUR 60 million (2024), and federation and Länder fund it jointly for 2024 to 2030 [31]. An HAW professor raised EUR 53,300 in third-party funds in 2024, against EUR 325,400 at universities [32]. Hochschule Fulda was the first HAW with its own doctoral right, in 2016 [29]. By January 2026 thirteen of 16 Länder had opened this route [28], and Mecklenburg-Vorpommern passed its law in June 2026 [30].
+**Research and doctorates.** The federal programme for HAW research grew from EUR 10.5 million (2005) to EUR 60 million (2024), and federation and Länder fund it jointly for 2024 to 2030 [31]. An HAW professor raised EUR 53,300 in third-party funds in 2024, against EUR 325,400 at universities [32]. Hochschule Fulda was the first HAW with its own doctoral right, in 2016 [29]. By January 2026 thirteen of 16 Länder had opened this route [28], and Mecklenburg-Vorpommern passed its law in June 2026 [30] [unverified: check confirmed the passage from a dpa report, not the month].
 
 **Why it works.** (Interpretation.) The link to industry is the professor's own career, so no office or programme has to maintain it.
 
@@ -104,13 +104,13 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 **Working students.** 63% of students had a job in 2021 [52]. A social-insurance rule (Werkstudentenprivileg) exempts students who work up to 20 hours a week in term time from health, long-term-care and unemployment insurance. Pension contributions remain [53]. (Interpretation: a student is cheaper than a regular part-time employee, and the firm gets years to assess a future engineer.)
 
-**Practice semester and thesis in a company.** A practice semester is usual at HAW [19]. I found no national figure for the share of theses written in companies.
+**Practice semester and thesis in a company.** A practice semester is usual at HAW [19]. I found no national figure for the share of theses written in companies. The check of 24 December 2026 searched again (four queries) and also found none; graduate surveys of the Länder (Baden-Württemberg statistical office, NRW "Studium und Beruf", Bavarian BAP) are the likeliest place, but no figure was visible.
 
 **Deutschlandstipendium.** A scholarship of EUR 300 per month, half from the federal government and half from private sponsors whom each university recruits. In 2025 it had 33,500 recipients (1.2% of students), EUR 35 million of private money and about 7,500 sponsors [51].
 
 ### 2.8 The Mittelstand link
 
-**Steinbeis.** A foundation re-established in 1971 runs a network of small transfer enterprises. Most sit at universities with their own accounts, and many are headed part-time by professors. In 2025 there were 969 enterprises with EUR 151.9 million turnover and 470 professors involved (2024: 1,037 enterprises and EUR 163.8 million) [54].
+**Steinbeis.** A foundation re-established in 1971 runs a network of small transfer enterprises. Most sit at universities with their own accounts, and many are headed part-time by professors. In 2025 there were 969 enterprises with EUR 151.9 million turnover and 470 professors involved [unverified: check found only the 2024 figures] (2024: 1,037 enterprises, EUR 163.8 million and 507 professors) [54].
 
 **Cooperation in general.** Among firms that do R&D, 40.1% cooperated with scientific institutions in 2018 to 2022, up from 34.2% in 2012 to 2016. Cooperating firms were 41.7% more likely to launch market novelties. Firms named lack of funding, the institutions' administrative and legal rules, and conflicts over intellectual property as the main barriers [55].
 
@@ -120,7 +120,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 
 **How it is done.** German chambers of commerce abroad (AHK) advise firms, examine to German chamber standards, issue certificates and train company trainers. A programme called Skills Experts has supported this since 2017 [63].
 
-**What the record shows.** Euler's 2013 review found that most evaluations of export attempts show little lasting effect, and advised transferring single elements [61]. A 2025 review of 14 countries found that the visible parts (company placements, joint curricula) transfer, while employer co-funding, trainer training and governance reform do not. It lists four recurring problems: fragmented donors, short project cycles, symbolic adoption and weak state capacity. It concludes that "where mistrust dominates, as in Uzbekistan, dual elements remain fragile" [62].
+**What the record shows.** Euler's 2013 review found that most evaluations of export attempts show little lasting effect, and advised transferring single elements [61]. A 2025 review of 14 countries found that the visible parts (company placements, joint curricula) transfer, while employer co-funding, trainer training and governance reform do not. It lists four recurring problems: fragmented donors, short project cycles, symbolic adoption and weak state capacity. It concludes that "where mistrust dominates, as in Uzbekistan, dual elements remain fragile" [62] [unverified: check could not find or open [62]; the quotation is not confirmed].
 
 ## 3. Key numbers
 
@@ -129,7 +129,7 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 | Apprentices in dual training | 1,211,800 | 31 Dec 2025 | [6] |
 | New training contracts, BIBB count | 475,950, then about 459,500 | 2025, 2026 | [2][1] |
 | Company places unfilled / applicants still searching | 9.8% / 16.8% | 2026 | [1] |
-| Establishments that train | 396,817 = 18.7% (2018: 19.7%) | 2024 | [2] |
+| Establishments that train | 396,817 = 18.7% (2018: 19.7%) [unverified: check; 2023 was 18.8%] | 2024 | [2] |
 | Training rate, micro firms / 250 or more staff | 9.7% / 81.7% | 2024 | [2] |
 | Cost per apprentice-year: gross / returns / net | EUR 26,210 / 18,124 / 8,086 | 2022/23 | [3] |
 | Firms' total net training cost | about EUR 9.7 billion | 2022/23 | [2] |
@@ -141,15 +141,15 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 | Youth unemployment, Germany / EU | 7.6% / 15.9% | Oct 2026 | [7] |
 | Students, all / at Fachhochschulen | 2,859,800 / 1,110,300 (38.8%) | winter 2026/27 | [18] |
 | First-year students | 481,600 | 2026 | [18] |
-| Dual students, official statistics | 136,188 | winter 2025/26 | [14] |
+| Dual students, official statistics | 136,188 [unverified: check] | winter 2025/26 | [14] |
 | Third-party funds per professor: university / engineering / FH | EUR 325,400 / 715,600 / 53,300 | 2024 | [32] |
 | Higher-education spending / third-party funds / from business | EUR 79.2 / 10.7 / 1.7 billion | 2024 | [33] |
-| Engineering doctorates on the assistant path | nearly 90% | 2012 study | [35] |
+| Engineering doctorates on the assistant path | nearly 90% [unverified: check] | 2012 study | [35] |
 | Doctorate holders still in science after seven years | under 25% (48% in private business) | 2025 report | [37] |
 | Endowed chairs, all / business-funded | 732 / 387 | 2022 | [41] |
 | Länder with a doctoral right for HAW | 13 of 16, plus one law passed June 2026 | Jan 2026 | [28][30] |
 | STEM skills gap, all / vocationally trained | 166,900 / 111,200 | Oct 2026 | [60] |
-| Unemployed graduates | about 360,000 (Sept 2021: about 208,000) | Sept 2026 | [59] |
+| Unemployed graduates | about 360,000 [unverified: check found 372,000 for Aug 2026, a record, in the same release] (Sept 2021: about 208,000) | Sept 2026 | [59] |
 
 ## 4. Timeline
 
@@ -178,10 +178,10 @@ Reading note. [unverified] marks an item seen only in search results. Lines mark
 - **Dual study is loosely regulated.** Binding clauses, missing coordination between firm and university, and wide pay gaps are documented [17]. The Wissenschaftsrat already complained in 2013 that the label covers programmes with little integration [15].
 - **The HAW practice rule has a supply problem.** Applicants are scarce and a retirement wave is due [25][26]. Research money per HAW professor is about one sixth of the university level (2024) [32].
 - **The salaried doctorate rests on fixed-term project money.** Candidates do much non-thesis work [35][37]. TU9 criticises company control and secrecy in industry doctorates [36], and the 2026 reform of fixed-term contracts is contested [38].
-- **Business engagement is thin and falling at the edges.** Endowed chairs fell from 830 (2018) to 732 (2022) [41]. Steinbeis fell from 1,107 enterprises (2020) to 969 (2025) [54]. Third-party funds per university professor fell by 2.1% in 2024, the first fall since 2016 [32]. Firms complain about universities' administrative and legal rules and about intellectual property [55].
+- **Business engagement is thin and falling at the edges.** Endowed chairs fell from 830 (2018) to 732 (2022) [41]. Steinbeis fell from 1,107 enterprises (2020) to 969 (2025) [54] [unverified: check confirmed only 1,037 for 2024]. Third-party funds per university professor fell by 2.1% in 2024, the first fall since 2016 [32]. Firms complain about universities' administrative and legal rules and about intellectual property [55].
 - **Flagship campuses are concentrated, and their numbers are self-reported.** I retrieved no independent evaluation of Aachen or Munich [43][47].
 - **The evidence is conditional.** The German effect of applied universities on innovation is larger where other research institutions exist [58]. Low youth unemployment reflects the whole economy and system, not one programme. (Interpretation.)
-- **Graduates are not immune.** About 360,000 graduates were unemployed in September 2026, against about 208,000 in September 2021 [59].
+- **Graduates are not immune.** About 360,000 graduates were unemployed in September 2026 [unverified: check saw only the record 372,000 for August 2026 in the same release], against about 208,000 in September 2021 [59].
 - **The export record is weak.** BIBB's president called the act a blueprint for other countries in 2019 [64]. Euler's review of evaluations argues that it cannot be imported as one [61], and the 2025 review agrees [62]. The reviews are the more reliable sources, because they rest on evaluations.
 
 ## 6. What this could mean for Uzbekistan
@@ -303,3 +303,47 @@ All URLs were retrieved in this session (by 24 December 2026). Entries without a
 - Schlegel and co-authors, Journal of Technology Transfer, 2022, on regional conditions for the German innovation effect (HTTP 503): https://link.springer.com/article/10.1007/s10961-020-09839-w
 - The full CHE/f-bb study (HTTP 404); only [16] was read.
 - Mecklenburg-Vorpommern: [30] dates the adoption 3 June 2026; a search summary of the state portal said 12 June.
+
+## Verification log
+
+Independent spot-check, 24 December 2026. Method: WebFetch could not open any source page in this session (bibb.de, destatis.de, forschung-und-lehre.de and che.de did not resolve; outside the session's allowed network). All evidence below is therefore WEAK: text shown in web-search results, mostly snippets of the cited primary page or of outlets reporting it. No page was read in full.
+
+| # | Claim (short) | Verdict | Evidence (source URL, what it says) | Change made |
+|---|---|---|---|---|
+| 1 | New apprenticeship contracts 2026 about 459,500, lowest since reunification (author's doubt 1) | confirmed (weak) | Search snippet of https://www.bibb.de/de/pressemitteilung_231959.php (PM 39/2026, 9 Dec 2026): about 459,500, down about 16,600 (-3.5%), below the 2020 level; survey date 30 Sept 2026. A second search summary attributes "lowest since reunification" to BIBB; bildungsserver.de and gew.de are reported to give the exact count 459,459. | none |
+| 2 | Company places down about 50,000 since 2024; 9.8% unfilled; 492,100 places (-4.9%); 16.8% still searching | confirmed in part (weak) | Same BIBB snippets: places fell by about 50,000 in two years; unfilled share 9.8%, under 10% for the first time since 2019. The figures 492,100, -4.9% and 16.8% were not visible. | none |
+| 3 | Students winter 2026/27: 2,859,800; Fachhochschulen 1,110,300; first-year 481,600 | confirmed (weak) | Snippets of https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_413_21.html and reports on it: 2,859,800 (-0.2%), FH 1,110,300, universities 1,656,000, first-year 481,600 (-2.1%). | none |
+| 4 | 1,211,800 apprentices on 31 Dec 2025; 461,900 new contracts (Destatis) | confirmed (weak) | Snippet of https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_275_212.html: 1,211,800 (-0.5%); 461,900 (-2.8%). | none |
+| 5 | Higher-education spending 2024 EUR 79.2 bn; third-party 10.7 bn; federal 3.4, DFG 3.2, business 1.7 | confirmed (weak, secondary) | Reports of the Destatis release of 26 Mar 2026 (https://www.presseportal.de/pm/32102/6243612 and news outlets): 79.2 bn (+5%), third-party 10.7 bn (+0.5%), federal 3.4, DFG 3.2, business 1.7. Note: 10.7 bn is also the 2023 figure. FH share EUR 10.3 bn not seen. | none |
+| 6 | Third-party funds per professor 2024: 325,400 / 715,600 / 53,300; RWTH 1,160,400; -2.1%, first fall since 2016 | confirmed (weak) | Snippets of https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_340_213.html and of [32]: all five figures; engineering -0.3% from 718,600 in 2023. | none |
+| 7 | Cost per apprentice 2022/23: 26,210 / 18,124 / 8,086; 69% returned; about 3,200 firms | confirmed (weak) | Snippet of BIBB table (https://www.bibb.de/dokumente/pdf/Ausbildungsberufe_2022_23.pdf): 26,210, 18,124, 8,086, n = 3,207; BIBB heading "69 Prozent der Bruttokosten". | none |
+| 8 | External hire costs EUR 13,689 (2022/23) | confirmed (weak) | Snippet of a BIBB page (https://www.bibb.de/de/11060.php): "im Durchschnitt 13.689 EUR je neu eingestellte Fachkraft"; press release rounds to 13,700 (+65%). | none |
+| 9 | Firms kept 79% of graduates in 2024 | confirmed (weak) | Search summary of BIBB Datenreport 2026 material: 79% in 2024, a record. 86% for large firms not seen. | none |
+| 10 | 2.76 million aged 20-34 without qualification, 18.8% (2024) | confirmed (weak) | Same search: 2.76 million in 2024 (2023: 2.79 million), share 18.8%; age group not visible. | none |
+| 11 | 29.7% of contracts dissolved early (2024) | confirmed (weak, secondary) | DGB Ausbildungsreport 2026 and KOFA Kompakt 2/2026 (https://www.kofa.de/media/Publikationen/KOFA_Kompakt/KOFA_Kompakt_2-2026_Vertragsloesungen_und_Engpaesse.pdf): 29.7%, a record. | none |
+| 12 | 18.7% of establishments trained in 2024 (396,817; 81.7% large, 9.7% micro) | unconfirmed | Only the 2023 values were visible (https://www.bibb.de/de/9674.php): 18.8%, and 81.8% for firms with 250+ staff. The 2024 values are plausible but were not seen. | marked in sections 1 and 3 |
+| 13 | 136,188 dual students winter 2025/26; 5.0% share | unconfirmed | che.de not reachable; two searches found no page with the figure. | marked in sections 1 and 3 |
+| 14 | NRW: HAW professor needs five years of practice, three outside higher education | confirmed (weak) | Snippets of [23] and of HS Düsseldorf's information sheet: section 36(1) no. 5 HG NRW, five years, at least three outside higher education. The version quoted is that of 2014; the current text was not checked. | none |
+| 15 | Nearly 90% of engineering doctorates on the assistant path; 4.4 years (acatech 2012) | unconfirmed | Search shows the study exists at [35]; the numbers were not visible and the PDF could not be opened. | marked in sections 1 and 3 |
+| 16 | 24% of doctorate holders in academia after seven years, 48% in private business; contracts 29.6 months (2019); 99.7% fixed-term | confirmed in part (weak) | BuWiK 2025 key results (https://www.uni-wuerzburg.de/fileadmin/99121900/buwik-2025-keyresults.pdf, snippet): 24% academia, 48% private sector, 24% hospitals/practices, 4% other public service. https://www.bmftr.bund.de/buwik snippet: 29.6 months for doctoral candidates in 2019. 99.7% not seen. | none |
+| 17 | Endowed chairs: 732 in 2022, 387 from business; 830 in 2018 | confirmed (weak) | Snippet of [41]: 732 in 2022, 387 business and 345 foundations; 2019 study: 830 in 2018 (492 business, 338 foundations). | none |
+| 18 | 13 of 16 Länder with a doctoral route for HAW; Fulda first in 2016 | confirmed (weak, secondary) | HTWK Leipzig 2026 paper: "dreizehn von sechzehn Bundesländern"; Frankfurt UAS news on ten years: Fulda started in 2016. The hlb sheet [28] itself was not seen. | none |
+| 19 | Mecklenburg-Vorpommern passed its law in June 2026 | unconfirmed (date) | A dpa report (news.de) says the Schwerin Landtag passed the amendment giving HAW a doctoral right; the bill is Drucksache 8/6163 of 13 Jan 2026. No snippet showed the date. | marked in section 2.3 |
+| 20 | Swiss applied universities: regional patenting +6.8% | confirmed (weak) | Abstract in https://ideas.repec.org/a/eee/respol/v50y2021i4s0048733321000019.html: 6.8% more patenting, patent quality up to +9.7%. | none |
+| 21 | WissZeitVG reform: Bundestag 12 Nov 2026, Bundesrat 18 Dec 2026, three-year minimum before the doctorate | confirmed (weak) | GEW and Forschung & Lehre report the Bundestag vote of 12 Nov; Haufe reports the Bundesrat did not call the mediation committee on 18 Dec 2026, in force from mid-2027; three years before and two after the doctorate. | none |
+| 22 | Minimum allowance EUR 724 (2026) and 764 (2027); average agreed allowance EUR 1,209 (2025) | confirmed (weak) | Snippets of [4] and of BIBB's allowance analysis: 764 for 2027 (+5.6%), 724 for 2026, 1,209 in 2025 (+76 on 2024). | none |
+| 23 | Youth unemployment Oct 2026: Germany 7.6%, EU 15.9% | confirmed (weak) | Snippet of the Destatis page in [7]: EU 15.9%, lowest in Germany (7.6%). | none |
+| 24 | Unemployment 2025: 3.3% graduates, 3.6% vocational, 21.3% none; about 360,000 unemployed graduates Sept 2026 (208,000 in Sept 2021) | confirmed in part; 360,000 unconfirmed | Snippets of [59]: 3.3% and 3.6% for 2025; about 208,000 in Sept 2021; record 372,000 in August 2026. The September 2026 figure and 21.3% were cut off or not visible. | 360,000 marked in sections 3 and 5 |
+| 25 | Steinbeis 2025: 969 enterprises, EUR 151.9 m, 470 professors | unconfirmed | Steinbeis pages in search (https://www.steinbeis.de/en/foundation/facts-and-figures/, sheet dated 17 Nov 2025) show only 2024: 1,037 enterprises, EUR 163.8 m, 507 professors. No 2025 figures found. | marked in sections 2.8 and 5; 507 professors (2024) added |
+| 26 | Deutschlandstipendium 2025: 33,500 recipients, EUR 35 m private money, 1.2% of students | confirmed (weak) | Snippet of https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_218_21.html: 33,500 (+1.5%), EUR 35 m. The share was not legible (one search summary said 1.9%, which does not fit 33,500 of 2.86 million = 1.2%). | none |
+| 27 | Startup Factories: ten chosen 10 July 2025, up to EUR 10 m each with equal private money, 126 institutions, 144 business partners | confirmed (weak) | Snippet of [48]: all four elements. | none |
+| 28 | FH-Personal: up to EUR 431.5 m, 98 HAW | confirmed in part (weak) | Länder press releases and the ministry page: up to 431.5 m, until 2028; 64 institutions in round one. The total of 98 was not seen. | none |
+| 29 | 2025 DC dVET review of 14 countries names Uzbekistan ("where mistrust dominates...") | unconfirmed | Two searches did not surface the document, its author or the quotation; dcdualvet.org could not be opened. | marked in sections 1 and 2.9 |
+
+Summary
+
+- 29 claims checked: 22 confirmed (3 of them only in part), 7 unconfirmed (2 of those, items 19 and 24, confirmed except for one date or figure), 0 corrected, 0 contradicted. No figure in the dossier was shown to be wrong.
+- Every verdict rests on search-result text, not on an opened page, so "confirmed" here is weaker than the word suggests. The status line says "partially verified" for this reason. A re-check with bibb.de, destatis.de, che.de, acatech.de, steinbeis.de and dcdualvet.org reachable would settle most open items.
+- Not checkable in this session: Berufsbildungsbericht 2026 details (18.7%, size classes, 51% entitled to train), CHE dual-study figures, the acatech study, the DGB dual-study report [17], the VDMA survey [26], the DC dVET paper [62], Steinbeis 2025 figures, the exact Mecklenburg-Vorpommern date, Niedersachsen (still open; one 2026 source says planned for the second half of 2026).
+- Author's doubt 2 (share of theses written in companies): four further searches found no national figure. Still open.
+- Systematic weakness: the Uzbekistan conclusion in sections 1, 2.9 and 6 leans on one draft paper [62] that could not be located by search, and the 2025/2026 figures (Steinbeis, graduates' unemployment) come from single pages. The official 2026 statistics (BIBB, Destatis) held up wherever a snippet was visible.

@@ -1,6 +1,6 @@
 # China: strategy, laws and governance that push science into the economy
 
-> Stream 01 | researched 24 December 2026 | status: draft, not yet independently verified
+> Stream 01 | researched 24 December 2026 | status: partially verified 24 December 2026 (36 claims, search-result evidence only, no source page could be opened; see Verification log)
 
 Reading note. Yuan figures are converted from official 亿元 values (1 亿元 = 100 million yuan). **[unverified]** marks an item not confirmed in a page opened in this session. Lines marked Interpretation are my reading, not a finding. Institutions and deal structures are in stream 02, education, evaluation and talent in stream 03, cases in stream 04, Germany in streams 05-06, the comparison in stream 07.
 
@@ -9,13 +9,13 @@ Reading note. Yuan figures are converted from official 亿元 values (1 亿元 =
 - **Firm-centred by spending.** China spent 3.93 trillion yuan on R&D in 2025, 2.80% of GDP, above the OECD average (2.72%) for the first time. Enterprises performed 77.4%, government institutes 11.6%, universities 8.7% [1][2].
 - **Development-heavy.** Experimental development took 81.5%, applied research 11.3%, basic research 7.21%. The 14th Five-Year Plan target for basic research (above 8% by 2025) was missed [1][73].
 - **The legal core took a decade.** The 2015 revision of the Transformation Law let public universities and institutes dispose of results and keep the income, with a default inventor share of at least 50% [26]. State Council rules of 2016 removed ministry approval and allowed leave to found companies [27]. A 2020 pilot let 40 institutions give researchers ownership or use rights of 10 years or more, endorsed by the 2021 Science and Technology Progress Law [28][29].
-- **Measured change is real but starts from a low base.** The industrialisation rate of university invention patents rose from 3.9% (2022) to 10.1% (end-2025); enterprises stand at 54.0% [59][60][61]. The 40 pilot units doubled their annual deal value [4].
-- **Contract research, not licensing, carries the money.** Universities and institutes signed 226.9 bn yuan of contracts in 2024; firm-commissioned development, consulting and services were 201.1 bn [4] (comparability of the two figures not confirmed). The 226.9 bn is about 3.3% of national technology-contract turnover of 6.84 trillion yuan (my calculation from [4]).
+- **Measured change is real but starts from a low base.** The industrialisation rate of university invention patents rose from 3.9% (2022) to 10.1% (end-2025); enterprises stand at 54.0% [59][60][61]. The 3.9% comes from the 2022 sample survey and the 10.1% from a March 2026 press conference on the conversion campaign; that both use the same method is **[unverified]**. The 40 pilot units doubled their annual deal value [4].
+- **Contract research, not licensing, carries the money.** Universities and institutes signed 226.9 bn yuan of contracts in 2024; firm-commissioned development, consulting and services were 201.1 bn [4]. Press summaries of the report define the 226.9 bn as transfer, licensing and equity investment plus technology development, consulting and services, so the 201.1 bn appears to be a component of it (report text not opened in verification). The 226.9 bn is about 3.3% of national technology-contract turnover of 6.84 trillion yuan (my calculation from [4]).
 - **Universities depend on firms for money more than German or US ones.** Business funded 26.56% of higher-education R&D in 2018 (Germany 13.50%, US 5.42%); no newer verified figure was found [63].
 - **Enterprise incentives are tax entitlements.** An extra 100% deduction of R&D costs (a standing rule since 2023; 120% for chip and machine-tool makers) and a 15% income-tax rate for certified high-tech enterprises [32][4][31]. For tax year 2023, 629,000 firms claimed 3.45 trillion yuan of extra deductions [33].
 - **Since 2024 project leadership is being moved to firms.** The October 2026 Opinions say national projects with clear industrial goals are in principle led by enterprises, open the National Natural Science Foundation to private firms as a pilot, and give state-owned enterprises (SOEs) R&D reserve funds exempt from asset-preservation assessment [14].
 - **Governance is Party-led, locally financed and pilot-based.** A Central Science and Technology Commission was created in 2023 [52]; local governments paid 66.1% of fiscal science spending in 2025 [1]; reforms travel from local pilot to national pilot to statute [57][28][29].
-- **The official verdict is critical, and outside evidence shows gaming and waste.** The State Council's December 2025 report lists too few high-quality results, a weak enterprise role in conversion, evaluation that underweights conversion, thin professional services and too little early-stage capital [4]. Tax records show that 24.2% of the R&D response to the high-tech threshold was relabelling [64]; the IMF puts the cost of industrial policy at about 4% of GDP a year [65].
+- **The official verdict is critical, and outside evidence shows gaming and waste.** The State Council's December 2025 report lists too few high-quality results, a weak enterprise role in conversion, evaluation that underweights conversion, thin professional services and too little early-stage capital [4]. Tax records show that relabelling accounts for 24.2% of the R&D reported around the high-tech threshold [64]; the IMF puts the cost of industrial policy at about 4% of GDP a year [65].
 - **New in 2025-2026:** "AI+" Opinions and the Private Economy Promotion Law (2025), the 15th Five-Year Plan outline (March 2026), two central opinions (October 2026), an accounting rule for job-related results (December 2026), revised Jiangsu and Shanghai regulations [22][21][9][12][14][16][75][76]. No amendment of the national Transformation Law and no notice raising the general super-deduction rate was found **[unverified: absence in searches up to 24 December 2026]**.
 
 ## 2. How it works
@@ -55,13 +55,13 @@ Reading note. Yuan figures are converted from official 亿元 values (1 亿元 =
 
 ### 2.5 Making enterprises the main body, part 1: tax rules
 
-- **Super deduction (研发费用加计扣除).** Announcement 2023 No. 7 of the finance ministry and tax administration: from 1 January 2023 expensed R&D gets an extra 100% deduction and capitalised R&D is amortised at 200%, as a long-term arrangement (previously 75%) [32]. Integrated-circuit and industrial machine-tool firms get 120% [4]. The rule covers resident enterprises generally, minus an industry negative list [77].
+- **Super deduction (研发费用加计扣除).** Announcement 2023 No. 7 of the finance ministry and tax administration: from 1 January 2023 expensed R&D gets an extra 100% deduction and capitalised R&D is amortised at 200%, as a long-term arrangement (previously 75% for most firms; manufacturers and science-based SMEs already had 100% under 2021-2022 notices that No. 7 replaced) [32]. Integrated-circuit and industrial machine-tool firms get 120% [4]. The rule covers resident enterprises generally, minus an industry negative list [77].
 - **High-tech enterprise status (高新技术企业, HTE).** 国科发火〔2016〕32号: registered for at least one year; science and technology staff at least 10% of employees; R&D-to-sales over three years at least 5% (sales up to 50 million yuan), 4% (50-200 million) or 3% (above 200 million); at least 60% of R&D spent in China; high-tech products at least 60% of revenue; valid three years [30]. Holders pay enterprise income tax at 15% [31].
 - **Who runs and pays.** The cost is forgone tax revenue. Tax bureaux administer; science, finance and tax authorities certify [30].
 - **Scale.** Tax year 2023: 629,000 firms claimed 3.45 trillion yuan of extra deductions, of which HTEs 2.83 trillion and private firms 2.59 trillion [33]. First half of 2026: 659.6 bn yuan of relief under the deduction and related innovation measures [13][77]. HTEs: over 500,000 in 2024 (+83% on 2020) [6]; 504,000 valid certificates reported in December 2026 [7].
-- **Evidence.** Firms raise reported R&D to reach the HTE threshold; 24.2% of the increase is relabelled administrative cost; doubling R&D raises productivity by about 9% [64].
+- **Evidence.** Firms raise reported R&D to reach the HTE threshold; relabelled expenses account for 24.2% of reported R&D; doubling R&D raises productivity by about 9% [64].
 - **Why it works (interpretation).** Entitlement by rule: no project selection, and the benefit grows with the firm's own spending. It presupposes profitable taxpaying firms and a tax service able to audit R&D ledgers.
-- **Limits.** 5,453 certificates were revoked in 2025 [67]. The reported HTE count has stopped growing since 2024 [6][7]. A higher deduction rate was promised in October 2025, March 2026 and October 2026, but no implementing notice was found [11][9][12][13].
+- **Limits.** 5,453 certificates were revoked in 2025 [67]; other counts differ (see section 5). The reported HTE count has stopped growing since 2024 [6][7]. A higher deduction rate was promised in October 2025, March 2026 and October 2026, but no implementing notice was found [11][9][12][13].
 
 ### 2.6 Making enterprises the main body, part 2: project leadership, open bidding, consortia
 
@@ -76,7 +76,7 @@ Reading note. Yuan figures are converted from official 亿元 values (1 亿元 =
 ### 2.7 SOE assessment rules
 
 - **What, since when.** The state-asset regulator (国资委, SASAC) rates SOE leaders by formula. Its 2019 measures treat R&D investment as profit, adding it back in net profit and economic value added [34]. Since January 2023 the "one profit, five ratios" set (一利五率) includes R&D intensity [35]. Art. 46 of the Progress Law requires assessment of innovation input, capability and results [29]. October 2026 Opinions: SOE R&D reserve funds that are separately accounted, exempt from value-preservation assessment and error-tolerant; a larger share of joint R&D spending with universities and institutes counted back as profit [14].
-- **Scale.** Central SOE R&D was 1.1 trillion yuan in 2025, above 1 trillion for the fourth year running, with intensity of 2.86% and 1.44 million R&D staff [36][37]. Central SOE basic research of 102.4 bn yuan in 2025, with a goal to double by 2030, is **[unverified: seen only in a search summary]**.
+- **Scale.** Central SOE R&D was 1.1 trillion yuan in 2025, above 1 trillion for the fourth year running, with intensity of 2.86% and 1.44 million R&D staff [36][37]. Central SOE basic research was 102.4 bn yuan in 2025 (56.5 bn in 2021), 9.4% of their R&D [80] **[unverified: search summary of a Xinhua report only]**; a goal to double it by 2030 was not found **[unverified]**.
 - **Why it works (interpretation).** Where the state owns the large firms, the manager's scorecard is a more direct lever than tax.
 - **Limits.** Spending targets invite reclassification, by analogy with [64] (interpretation). RAND observes a shift from subsidies to mandates as fiscal room shrinks [69].
 
@@ -107,7 +107,7 @@ This subsection is my inference from the evidence above.
 
 1. Tax entitlements have the strongest evidence: a measurable response in enterprise R&D, part real and part relabelled [64][33].
 2. Devolving disposal and income rights (2015) raised licensing [66]. Ownership pilots doubled deal value in pilot units, without a control group [4].
-3. The 2023-2025 inventory-and-matching campaign coincides with the rise in university patent industrialisation from 3.9% to 10.1% [59][60]. A change in survey method cannot be excluded **[unverified]**.
+3. The 2023-2025 inventory-and-matching campaign coincides with the rise in university patent industrialisation from 3.9% to 10.1% [59][60]. The 3.9% is a sample-survey estimate (2022 Patent Survey; 3.0% in 2021); the 10.1% was announced "as of end-2025" at the campaign press conference without a stated method. A change in method cannot be excluded **[unverified]**.
 4. SOE scorecards moved spending [36]; the effect on output is unknown.
 5. Evaluation of universities and researchers is the weakest lever so far, by the government's own account [4].
 6. Common pattern: each lever that worked removed a veto or a personal risk for a named decision-maker (ministry approval, asset-loss liability, profit target). None was a new funding programme.
@@ -123,11 +123,11 @@ This subsection is my inference from the evidence above.
 | Basic; applied; experimental development | 7.21%; 11.3%; 81.5% | 2025 | [1] |
 | Basic research share, target and comparators | target above 8% by 2025; 6.9% in 2024; US 14.4%, Japan 11.6%, France 20.6% | 2021-2025 | [73][4][10] |
 | Fiscal science and technology spending | 1.32 trillion yuan; central 33.9%, local 66.1% | 2025 | [1] |
-| Technology contract turnover (技术合同成交额) | 7.57 trillion yuan, 1.04 million contracts (6.84 trillion in 2024; 2.83 trillion in 2020) | 2025 | [3][4] |
+| Technology contract turnover (技术合同成交额) | 7.57 trillion yuan (75,734 亿元, +10.8%), 1.04 million contracts (6.84 trillion in 2024; 2.83 trillion in 2020) | 2025 | [3][4] |
 | Contracts transforming results of universities and institutes | 226.9 bn yuan (125.4 bn in 2020) | 2024 | [4] |
 | Firm-commissioned contracts with universities and institutes | 201.1 bn yuan | 2024 | [4] |
 | Business-funded share of higher-education R&D | 26.56% (Germany 13.50%, South Korea 14.25%, US 5.42%, Japan 3.25%) | 2018 | [63] |
-| Invention-patent industrialisation rate, universities; institutes | 10.1%; 17.2% (universities 3.9% in 2022) | end-2025 | [59][60] |
+| Invention-patent industrialisation rate, universities; institutes | 10.1%; 17.2% (universities 3.9% in 2022; same method not confirmed) | end-2025 | [59][60] |
 | Invention-patent industrialisation rate, enterprises | 54.0% (HTEs 60.2%) | 2025 survey | [61][62] |
 | Enterprises cooperating with universities or institutes | 43.8% | 2025 survey | [61] |
 | Valid HTE certificates | 504,000 (over 500,000 in 2024) | reported December 2026 | [7][6] |
@@ -136,13 +136,14 @@ This subsection is my inference from the evidence above.
 | Innovation-related tax and fee relief | 659.6 bn yuan | first half of 2026 | [13][77] |
 | Central SOE R&D | 1.1 trillion yuan, intensity 2.86% | 2025 | [36][37] |
 | Enterprise involvement in national key R&D programme projects | "close to 60%"; earlier statement "close to 80%" | 2024; February 2023 | [4][72] |
-| HTE certificates revoked | 5,453 (889 in 2021) | 2025 | [67] |
+| HTE certificates revoked | 5,453 (889 in 2021); another count 5,440 | 2025 | [67][81] |
 | Global Innovation Index rank | 10th of 139 (10th in 2025, first time in the top 10) | 2026 | [24][23] |
 | 15th Plan targets | R&D growth above 7% a year; high-value invention patents per 10,000 people from 16 to 22 | 2026-2030 | [9] |
 
 Where sources disagree:
 
 - **2025 R&D.** The preliminary communiqué of February 2026 gave 39,262 亿元 and basic research at 7.08% [3]; the final bulletin of October 2026 gives 39,288.2 亿元 and 7.21% [1]. The bulletin is the completed annual survey and is more reliable.
+- **2025 technology contracts.** The communiqué gives 75,734 亿元, +10.8% [3]. Ministry figures for January-September 2025 were 4.8 trillion yuan, +18.3% [78], and stamp-duty data put full-year growth of contract value at 19.1% [79]. The bases differ (registered contracts against tax filings); the gap between +18.3% after nine months and +10.8% for the year is unexplained **[unverified: search summaries only]**.
 - **2024 intensity.** 2.68% at the September 2025 press conference [6]; 2.69% implied by the final bulletin [1].
 - **Business-funded share of university R&D.** Only the 2018 OECD-based figure was verified, and China's components in that table do not sum to 100% [63]. A 32.61% figure for 2023 on a commercial data site is **[unverified]**.
 
@@ -194,7 +195,7 @@ Where sources disagree:
 - **Supply quality.** Basic research was 250.1 bn yuan in 2024, 6.9% of R&D and less than a quarter of the US amount [4]; 7.21% in 2025 against a target above 8% [1][73].
 - **Universities are marginal in the technology market.** About 3.3% of national contract value in 2024 (my calculation from [4]). In Shanghai, universities, institutes and medical institutions accounted for 9.6% of 649.7 bn yuan of registered contracts in 2025 [76].
 - **Patents were inflated by subsidies and targets.** The patent office had to order subsidies ended [43]. Invention patent grants fell 7.0% in 2025 [3]. About 80,000 of 1.349 million inventoried university and institute patents were industrialised in the 2023-2025 campaign [59].
-- **Gaming of status-based incentives.** Relabelling of 24.2% [64]. Revoked HTE certificates: 889 (2021), 773 (2022), 1,741 (2023), 4,931 (2024), 5,453 (2025); one fraud ring obtained 166 million yuan of subsidies for 169 firms [67].
+- **Gaming of status-based incentives.** Relabelling of 24.2% of reported R&D [64]. Revoked HTE certificates: 889 (2021), 773 (2022), 1,741 (2023), 4,931 (2024), 5,453 (2025) [67]; the 889, 4,931 and 5,453 are also quoted by Jiemian from a law firm's tally of official notices, while another media count gives 5,440 for 2025, so these are compilations, not an official series [81]; one fraud ring obtained 166 million yuan of subsidies for 169 firms [67].
 - **Misallocation.** IMF: industrial-policy support of about 4% of GDP a year lowers aggregate total factor productivity by about 1.2% [65]. Rhodium: innovation tax benefits grew 28.8% a year in 2018-2022 and guidance funds more than five-fold in 2015-2020, while productivity growth stagnated and local projects duplicated each other [51]. RAND: subsidies, tax breaks and procurement plateaued or fell after about 2022 under fiscal constraint; guidance funds suffer from corruption, short-termism and geographic restrictions [69].
 - **Overcapacity and "involution" (内卷).** MERICS reports solar capacity large enough to meet world demand with about 40% idle in 2025, and says Beijing's campaign avoids the structural causes [68]. The 2026 Government Work Report, the October 2026 Opinions and the December 2026 Central Economic Work Conference all carry instructions against involution-style competition [74][12][18].
 - **Thin intermediation.** University transfer offices typically have 3 to 15 full-time staff [70]; career paths for technology managers are blocked [4].
@@ -329,3 +330,57 @@ All URLs were retrieved on 24 December 2026.
 75. Science and Technology Daily. Jiangsu's revised regulation on promoting the transformation of results. 8 February 2026. https://www.stdaily.com/web/gdxw/2026-02/08/content_471801.html
 76. Science and Technology Daily. Shanghai's revised regulation on promoting the transformation of results. 7 December 2026. https://www.stdaily.com/web/gdxw/2026-12/07/content_625803.html
 77. Xinhua. Explainer on who can use the R&D super deduction. 9 October 2026. https://www.news.cn/fortune/20261009/fb16d03574a44a7983fa8bebf3eb7d84/c.html
+78. Yangzi Evening News (yzwb.net). Report quoting industry-ministry technology-contract figures for January-September 2025 (search result summary only; page not opened). 8 November 2025. https://www.yzwb.net/news/yw/202511/t20251108_286894.html
+79. Guangming Daily via Xinhua. Report on tax data showing technology-contract value up 19.1% in 2025 (search result summary only; page not opened). 28 January 2026. https://www.news.cn/tech/20260128/1721e218f0bc4d63ac10e66b9e44f561/c.html
+80. Xinhua. Central SOE basic research share rose to 9.4% in 2025 (search result summary only; page not opened). 29 May 2026. https://www.news.cn/fortune/20260529/7e5ca1103b7242db8fd731a8693f6067/c.html
+81. Jiemian News. Article on faster revocation of high-tech enterprise status (search result summary only; page not opened; date not recorded). https://m.jiemian.com/article/15320693.html
+
+## Verification log
+
+Independent spot-check, 24 December 2026. WebFetch could not open any source page (every host tried failed to resolve: stats.gov.cn, zh.wikisource.org, paper.people.com.cn, ncsti.gov.cn, cnipa.gov.cn). All evidence below is therefore **search-result summaries and snippets**, which is weak evidence. "Confirmed" here means "a search summary of the named page states the same figure", not "read in the page".
+
+| # | Claim (short) | Verdict | Evidence (source URL, what it says) | Change made |
+|---|---|---|---|---|
+| 1 | R&D 2025: 39,288.2 亿元, +8.2%, 2.80% of GDP (+0.11 pt, so 2.69% in 2024) | confirmed | https://www.stats.gov.cn/zwfwck/sjfb/202610/t20261016_1965512.html and Xinhua copy: same figures | none |
+| 2 | Performers: enterprises 77.4%, institutes 11.6%, universities 8.7% | confirmed | same bulletin, snippet quotes the three shares; enterprises 30,394.4 亿元 | none |
+| 3 | Basic research 7.21% (2025) | confirmed | same bulletin: 2,834.6 亿元, 7.21%, +0.33 pt. Applied 11.3% and development 81.5% not seen | none |
+| 4 | Fiscal S&T spending 1.32 tn; central 33.9%, local 66.1% | confirmed | same bulletin: 13,184.5 亿元; 4,473.2 and 8,711.2 亿元 | none |
+| 5 | Intensity above OECD average (2.72%) for the first time | confirmed | https://www.stats.gov.cn/sj/zxfbhjd/202610/t20261016_1965511.html snippet: 12th in the world, first time above OECD average (2.72%). US, Japan, Germany comparators not seen | none |
+| 6 | Preliminary 39,262 亿元 / 7.08% vs final 39,288.2 / 7.21% | confirmed | media summaries of early-2026 reports give 39,262 and 7.08% | none |
+| 7 | Technology contracts 2025: 7.57 tn yuan, 1.04 million (flagged doubt) | confirmed | 2025 Statistical Communiqué (stats.gov.cn t20260228_1962662, copies in People's Daily, Guangming Daily, Sina): 104 万项, 75,734 亿元, +10.8%; data from the industry ministry | exact value and growth added; new "where sources disagree" bullet on +18.3% (Jan-Sep) and +19.1% (tax data); sources 78, 79 added |
+| 8 | Technology contracts 2.83 tn (2020) to 6.84 tn (2024) | confirmed | https://www.gov.cn/yaowen/liebiao/202512/content_7052447.htm: 2.83 to 6.84 万亿元, +141.7% | none |
+| 9 | University/institute contracts 226.9 bn (2024), 125.4 bn (2020); comparability with 201.1 bn | corrected | same page and Xinhua 22 Dec 2025: 2,269.1 亿元 vs 1,253.5 亿元 (+81%), defined as transfer, licensing, equity plus development, consulting, services | bottom-line bullet now states the definition instead of "comparability not confirmed" |
+| 10 | Firm-commissioned contracts 201.1 bn, 1.9 times growth on 2020 | confirmed | same: 2,010.7 亿元, 增长1.9倍 | none |
+| 11 | Transfer institutions 2,364 (1,953 in 2020) | confirmed | same: 2,364 vs 1,953, +21% | none |
+| 12 | 40 pilot units: 4.06 bn a year, double pre-pilot | confirmed | https://www.ncsti.gov.cn/kjdt/kjrd/qtrd_kjrd/202512/t20251223_233066.html snippet: 年均40.6亿元, 比试点前翻一番 | none |
+| 13 | State Council problem list (five problems) | confirmed | gov.cn summary lists the same five | none |
+| 14 | End-2025 industrialisation rate: universities 10.1%, institutes 17.2%; 1.349 m patents, 2,700+ units, 680,000, 460,000 firms, about 80,000 | confirmed | https://cpc.people.com.cn/n1/2026/0324/c64387-40687579.html, China Daily, CNIPA: all figures, press conference of 23 March 2026 | none |
+| 15 | University rate 3.9% in 2022 | confirmed | 2022 China Patent Survey Report (CNIPA PDF), gov.cn 5 Jan 2023: 3.9%, +0.9 pt on 2021 (3.0%); enterprises 48.1% | 2021 value added in 2.11 |
+| 16 | 3.9% and 10.1% are comparable (flagged doubt) | unconfirmed | 3.9% is a sample survey (about 920 university questionnaires). 10.1% was given at the campaign press conference "as of end-2025"; no method statement found; summaries of the 2025 Patent Survey show only enterprise rates | mark kept; origin of both figures stated in sections 1, 2.11 and 3 |
+| 17 | Enterprise rate 54.0% (2025 survey) | confirmed | https://www.cnipa.gov.cn/art/2026/4/3/art_55_205608.html snippet: 54.0%, +0.7 pt; report released 1 April 2026 | none |
+| 18 | Super deduction, tax year 2023: 629,000 firms, 3.45 tn; HTEs 2.83 tn; private 2.59 tn | confirmed | https://cs.com.cn/xwzx/hg/202409/t20240920_6441008.html and People's Daily 21 Sep 2024: same | none |
+| 19 | Announcement 2023 No. 7: 100% / 200% from 1 Jan 2023, "previously 75%" | corrected | https://www.gov.cn/zhengce/zhengceku/2023-03/28/content_5748747.htm and tax-administration Q&A: rule confirmed; No. 7 unified the rate and repealed the separate manufacturing and science-SME notices | "previously 75%" qualified |
+| 20 | 24.2% "of the increase" is relabelling; doubling R&D raises productivity 9% | corrected | https://www.aeaweb.org/doi/10.1257/aer.20191758 abstract: relabelling accounts for 24.2% of reported R&D; 9% confirmed | wording fixed in sections 1, 2.5 and 5 |
+| 21 | IMF: industrial policy about 4% of GDP a year; TFP minus 1.2% | confirmed | IMF WP/25/155 page: fiscal cost about 4% of GDP; TFP loss about 1.2% | none |
+| 22 | Central SOE R&D 1.1 tn in 2025, fourth year above 1 tn, intensity 2.86% | confirmed | https://finance.people.com.cn/BIG5/n1/2026/0202/c1004-40657880.html and Huanqiu: same | none |
+| 23 | Central SOE basic research 102.4 bn (2025), doubling goal by 2030 | unconfirmed | Xinhua 29 May 2026 summary: 565 to 1,024 亿元, 6% to 9.4%. No doubling goal found | figure given with source 80, both parts still marked |
+| 24 | GII 2026: 10th of 139; 10th in 2025 for the first time | confirmed | WIPO press release of 29 Sep 2026 (139 economies); Yicai Global and Bastille Post: 10th for the second year | none |
+| 25 | HTE certificates revoked: 5,453 in 2025 (889 in 2021, 4,931 in 2024) | contradicted | https://m.jiemian.com/article/15320693.html quotes the same three figures from a law firm's tally; another media count gives 5,440 for 2025; Yicai counted at least 6,649 from provincial notices over a longer period (URL not identified). Source 67 not found in search | both counts stated in sections 3 and 5; source 81 added |
+| 26 | 504,000 valid HTEs; 179 zones, 20.4 tn yuan, 14.5% of GDP; 600,000+ science SMEs | confirmed | https://www.stdaily.com/web/gdxw/2026-11/30/content_621408.html and Xinhua 10 April 2026: same | none |
+| 27 | General Offices' Opinions on integrating scientific and industrial innovation, 21 October 2026 | confirmed (existence, date, enterprise-led emphasis) | https://www.gov.cn/zhengce/202610/content_7083930.htm, Xinhua 21 Oct 2026. NSFC pilot for private firms and SOE reserve-fund clauses not visible in summaries | none |
+| 28 | Opinions on new quality productive forces, 9 October 2026 | confirmed | https://www.news.cn/20261009/f55b6a82c5bf414389036cbf662200ab/c.html: TFP as core marker, anti-involution, R&D reserve system, higher super deduction. "19 measures" not checked | none |
+| 29 | 15th Plan: patents per 10,000 people 16 to 22; R&D growth above 7% | confirmed | https://www.cnipa.gov.cn/art/2026/3/11/art_3637_205253.html: 16 to above 22; commentary says the 7% target is unchanged from the 14th Plan | none |
+| 30 | Central Science and Technology Commission created March 2023, MOST as its office | confirmed | https://www.gov.cn/zhengce/2023-03/16/content_5747072.htm summary. Detailed transfer of MOST functions not checked | none |
+| 31 | 2020 pilot: nine departments, 9 May 2020, 40 units, approved by the reform commission | confirmed | JETRO copy of 国科发区〔2020〕128号: 40 units, approved 14 Feb 2020. "3 years" and "10 years or more" not visible (10 years appears in university rules) | none |
+| 32 | Transformation Law Art. 45 defaults (50%, 50%, 5% for 3-5 years) | unconfirmed (could not check) | two searches returned copies of the law but not Art. 45 | none; text left as the author read it |
+| 33 | HTE criteria (10% staff, 5/4/3% R&D, 60% revenue) | unconfirmed (could not check) | only the 3% tier above 200 million yuan and the issue date 29 Jan 2016 were visible | none |
+| 34 | Business-funded share of university R&D 26.56% (2018) | unconfirmed (could not check) | NSF figure URD-18 exists (2018, OECD data); only the US 5.42% was visible | none |
+| 35 | "Close to 60%" enterprise involvement; 10-unit separate-management pilot; 200+ proof-of-concept centres, 2,400+ pilot platforms | unconfirmed (could not check) | three searches of report coverage did not show these figures | none |
+| 36 | Jiangsu regulation: in force 1 January 2026; inventor reward floor 70% | unconfirmed (could not check the 70%) | Science and Technology Daily summaries: in force 1 Jan 2026, 8 chapters, 62 articles, first local law on ownership reform; 70% not visible | none |
+
+- Checked: 36 claims. Confirmed 25; corrected 3 (rows 9, 19, 20); contradicted 1 (row 25); unconfirmed 7, of which 2 keep or carry an `[unverified]` mark (rows 16, 23) and 5 could not be checked at all (rows 32-36).
+- Rows 32-36 were not marked `[unverified]` in the text: the author reports having opened those pages and nothing found contradicts them; the verifier simply could not see them. They remain unverified by a second reader.
+- Not checked at all: the German and US comparators, the 2016 State Council rules, the Hubei guide, accounting Interpretation No. 8, SASAC measures, Made in China 2025 targets, Rhodium, RAND and MERICS findings, the Sichuan figures, and the whole timeline before 2020.
+- The status line says "partially verified" although more than 15 claims were checked, because no source page could be opened. A full check needs the hosts stats.gov.cn, gov.cn, cnipa.gov.cn, ncsti.gov.cn, zh.wikisource.org and news.cn to be reachable.
+- Systematic weakness: most figures on conversion of results rest on one document (the State Council report, source 4), read from a Wikisource copy. The two outcome claims that matter most for the argument, the rise in university patent industrialisation and the revoked-certificate series, rest on a press conference without a method note and on a media compilation.
+
